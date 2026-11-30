@@ -15,10 +15,10 @@ QR_DIR = ROOT / "qr_codes"
 
 # Selected Subject and Chapter
 SUBJECT = "Physics"
-CHAPTER_ID = "chapter_02"
+CHAPTER_ID = "chapter_03"
 
 # Chapter title
-CHAPTER_TITLE = "Human Eye and Colourful World"
+CHAPTER_TITLE = "ELECTRICITY"
 
 # JSON file path
 json_file = DATA_DIR / SUBJECT / f"{CHAPTER_ID}.json"
@@ -84,7 +84,7 @@ else:
         draw.text((x, y), text, fill="black", font=font)
 
     draw_centered("GLOBAL MINDS INSTITUTE", height + 10, font_subject)
-    draw_centered("PHYSICS - CHAPTER 02", height + 55, font_chapter)
+    draw_centered("PHYSICS - CHAPTER 03", height + 55, font_chapter)
     draw_centered(CHAPTER_TITLE, height + 100, font_title)
 
     # Save QR Code
