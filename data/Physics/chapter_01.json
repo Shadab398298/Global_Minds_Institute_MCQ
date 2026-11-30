@@ -1,0 +1,1310 @@
+{
+  "subject": "Physics",
+  "chapter_id": "chapter_01",
+  "chapter_title": "प्रकाश का परावर्तन तथा अपवर्तन (Reflection & Refraction of Light)",
+  "total_questions": 100,
+  "theory_questions": 60,
+  "numerical_questions": 40,
+  "questions": [
+    {
+      "id": 1,
+      "type": "theory",
+      "question": "प्रकाश ऊर्जा का कौन-सा रूप है? (What form of energy is light?)",
+      "options": {
+        "A": "यांत्रिक ऊर्जा (Mechanical energy)",
+        "B": "विद्युत-चुम्बकीय ऊर्जा (Electromagnetic energy)",
+        "C": "रासायनिक ऊर्जा (Chemical energy)",
+        "D": "नाभिकीय ऊर्जा (Nuclear energy)"
+      },
+      "answer": "B",
+      "explanation": "प्रकाश विद्युत-चुम्बकीय तरंग है।"
+    },
+    {
+      "id": 2,
+      "type": "theory",
+      "question": "निर्वात में प्रकाश की चाल कितनी होती है? (What is the speed of light in vacuum?)",
+      "options": {
+        "A": "3 × 10⁶ m/s",
+        "B": "3 × 10⁷ m/s",
+        "C": "3 × 10⁸ m/s",
+        "D": "3 × 10⁹ m/s"
+      },
+      "answer": "C",
+      "explanation": "निर्वात में प्रकाश की चाल 3 × 10⁸ m/s होती है।"
+    },
+    {
+      "id": 3,
+      "type": "theory",
+      "question": "प्रकाश की किरण किसे कहते हैं? (What is a ray of light?)",
+      "options": {
+        "A": "किरणों का समूह",
+        "B": "प्रकाश के गमन पथ की दिशा",
+        "C": "प्रकाश का रंग",
+        "D": "प्रकाश का स्रोत"
+      },
+      "answer": "B",
+      "explanation": "प्रकाश के गमन पथ की दिशा को किरण कहते हैं।"
+    },
+    {
+      "id": 4,
+      "type": "theory",
+      "question": "किरणों के समूह को क्या कहते हैं? (What is a group of light rays called?)",
+      "options": {
+        "A": "प्रकाशपुंज (Beam)",
+        "B": "छाया (Shadow)",
+        "C": "प्रतिबिम्ब (Image)",
+        "D": "अभिलंब (Normal)"
+      },
+      "answer": "A",
+      "explanation": "किरणों के समूह को प्रकाशपुंज कहते हैं।"
+    },
+    {
+      "id": 5,
+      "type": "theory",
+      "question": "समानांतर प्रकाशपुंज में किरणें कैसी होती हैं? (How are rays in a parallel beam?)",
+      "options": {
+        "A": "एक बिंदु पर मिलती हैं",
+        "B": "एक बिंदु से फैलती हैं",
+        "C": "एक-दूसरे के समानांतर होती हैं",
+        "D": "अनियमित होती हैं"
+      },
+      "answer": "C",
+      "explanation": "समानांतर प्रकाशपुंज की सभी किरणें समानांतर होती हैं।"
+    },
+    {
+      "id": 6,
+      "type": "theory",
+      "question": "अभिसारी प्रकाशपुंज की किरणें क्या करती हैं? (What do rays of a convergent beam do?)",
+      "options": {
+        "A": "एक बिंदु पर मिलती हैं",
+        "B": "अलग-अलग फैलती हैं",
+        "C": "समानांतर रहती हैं",
+        "D": "रुक जाती हैं"
+      },
+      "answer": "A",
+      "explanation": "अभिसारी किरणें एक निश्चित बिंदु पर मिलती हैं।"
+    },
+    {
+      "id": 7,
+      "type": "theory",
+      "question": "अपसारी प्रकाशपुंज की किरणें किस प्रकार चलती हैं? (How do rays in a divergent beam travel?)",
+      "options": {
+        "A": "एक बिंदु पर मिलती हैं",
+        "B": "एक बिंदु से फैलती हैं",
+        "C": "समानांतर रहती हैं",
+        "D": "परावर्तित नहीं होतीं"
+      },
+      "answer": "B",
+      "explanation": "अपसारी किरणें एक स्रोत बिंदु से अलग-अलग दिशाओं में फैलती हैं।"
+    },
+    {
+      "id": 8,
+      "type": "theory",
+      "question": "स्वयं प्रकाश उत्सर्जित करने वाले पदार्थ क्या कहलाते हैं? (What are objects that emit their own light called?)",
+      "options": {
+        "A": "अदीप्त",
+        "B": "पारदर्शी",
+        "C": "आत्मदीप्त",
+        "D": "पारभासी"
+      },
+      "answer": "C",
+      "explanation": "सूर्य और दीपक आत्मदीप्त पदार्थ हैं।"
+    },
+    {
+      "id": 9,
+      "type": "theory",
+      "question": "पत्थर किस प्रकार का पदार्थ है? (What type of object is a stone?)",
+      "options": {
+        "A": "आत्मदीप्त",
+        "B": "अदीप्त",
+        "C": "प्रकाश स्रोत",
+        "D": "पारदर्शी"
+      },
+      "answer": "B",
+      "explanation": "पत्थर स्वयं प्रकाश नहीं देता, इसलिए अदीप्त है।"
+    },
+    {
+      "id": 10,
+      "type": "theory",
+      "question": "जिस पदार्थ से प्रकाश लगभग पूरा गुजरता है, वह क्या है? (Which material allows light to pass through almost completely?)",
+      "options": {
+        "A": "अपारदर्शी",
+        "B": "पारभासी",
+        "C": "पारदर्शी",
+        "D": "अदीप्त"
+      },
+      "answer": "C",
+      "explanation": "काँच, जल और हवा पारदर्शी पदार्थों के उदाहरण हैं।"
+    },
+    {
+      "id": 11,
+      "type": "theory",
+      "question": "जिस पदार्थ से प्रकाश बिल्कुल नहीं गुजरता, वह क्या कहलाता है? (What is a material that does not transmit light called?)",
+      "options": {
+        "A": "पारदर्शी",
+        "B": "अपारदर्शी",
+        "C": "पारभासी",
+        "D": "समांगी"
+      },
+      "answer": "B",
+      "explanation": "अपारदर्शी पदार्थ प्रकाश को पार नहीं होने देते।"
+    },
+    {
+      "id": 12,
+      "type": "theory",
+      "question": "तेल लगा कागज किसका उदाहरण है? (Oiled paper is an example of what?)",
+      "options": {
+        "A": "पारदर्शी",
+        "B": "अपारदर्शी",
+        "C": "पारभासी",
+        "D": "आत्मदीप्त"
+      },
+      "answer": "C",
+      "explanation": "पारभासी पदार्थ प्रकाश के कुछ अंश को गुजरने देते हैं।"
+    },
+    {
+      "id": 13,
+      "type": "theory",
+      "question": "प्रकाश के मार्ग में अपारदर्शी वस्तु रखने पर क्या बनता है? (What forms when an opaque object blocks light?)",
+      "options": {
+        "A": "प्रतिबिम्ब",
+        "B": "छाया",
+        "C": "फोकस",
+        "D": "अपवर्तन"
+      },
+      "answer": "B",
+      "explanation": "अपारदर्शी वस्तु प्रकाश रोकती है और छाया बनती है।"
+    },
+    {
+      "id": 14,
+      "type": "theory",
+      "question": "प्रकाश का परावर्तन क्या है? (What is reflection of light?)",
+      "options": {
+        "A": "दूसरे माध्यम में जाना",
+        "B": "पहले माध्यम में वापस लौटना",
+        "C": "प्रकाश का रुकना",
+        "D": "प्रकाश का रंग बदलना"
+      },
+      "answer": "B",
+      "explanation": "सतह से टकराकर प्रकाश का उसी माध्यम में लौटना परावर्तन है।"
+    },
+    {
+      "id": 15,
+      "type": "theory",
+      "question": "नियमित परावर्तन किस सतह से होता है? (Regular reflection occurs from which surface?)",
+      "options": {
+        "A": "खुरदरी सतह",
+        "B": "चिकनी और चमकीली सतह",
+        "C": "काली सतह ही",
+        "D": "पारभासी सतह"
+      },
+      "answer": "B",
+      "explanation": "चिकनी चमकीली सतह पर किरणें नियमित रूप से परावर्तित होती हैं।"
+    },
+    {
+      "id": 16,
+      "type": "theory",
+      "question": "अनियमित परावर्तन किस सतह पर होता है? (Irregular reflection occurs on which surface?)",
+      "options": {
+        "A": "समतल दर्पण",
+        "B": "चिकनी सतह",
+        "C": "खुरदरी सतह",
+        "D": "पॉलिश की सतह"
+      },
+      "answer": "C",
+      "explanation": "खुरदरी सतह से किरणें अलग-अलग दिशाओं में बिखरती हैं।"
+    },
+    {
+      "id": 17,
+      "type": "theory",
+      "question": "परावर्तन के दूसरे नियम के अनुसार क्या सही है? (What does the second law of reflection state?)",
+      "options": {
+        "A": "i = 2r",
+        "B": "i = r",
+        "C": "i + r = 90°",
+        "D": "i = 0°"
+      },
+      "answer": "B",
+      "explanation": "आपतन कोण और परावर्तन कोण बराबर होते हैं।"
+    },
+    {
+      "id": 18,
+      "type": "theory",
+      "question": "आपतन कोण किसके बीच मापा जाता है? (Between which two lines is the angle of incidence measured?)",
+      "options": {
+        "A": "किरण और सतह",
+        "B": "आपतित किरण और अभिलंब",
+        "C": "परावर्तित किरण और सतह",
+        "D": "दोनों किरणों के बीच"
+      },
+      "answer": "B",
+      "explanation": "आपतन कोण आपतित किरण और अभिलंब के बीच का कोण है।"
+    },
+    {
+      "id": 19,
+      "type": "theory",
+      "question": "अभिलंब सतह के साथ कितना कोण बनाता है? (What angle does the normal make with the surface?)",
+      "options": {
+        "A": "0°",
+        "B": "30°",
+        "C": "45°",
+        "D": "90°"
+      },
+      "answer": "D",
+      "explanation": "अभिलंब सतह पर लंबवत होता है।"
+    },
+    {
+      "id": 20,
+      "type": "theory",
+      "question": "परावर्तन के प्रथम नियम में कौन एक ही तल में होते हैं? (Which lie in the same plane under the first law of reflection?)",
+      "options": {
+        "A": "आपतित किरण, परावर्तित किरण और अभिलंब",
+        "B": "केवल दोनों किरणें",
+        "C": "वस्तु और प्रतिबिम्ब",
+        "D": "फोकस और ध्रुव"
+      },
+      "answer": "A",
+      "explanation": "तीनों एक ही तल में होते हैं।"
+    },
+    {
+      "id": 21,
+      "type": "theory",
+      "question": "वास्तविक प्रतिबिम्ब कैसे बनता है? (How is a real image formed?)",
+      "options": {
+        "A": "किरणों के वास्तविक मिलने से",
+        "B": "किरणों के काल्पनिक मिलने से",
+        "C": "केवल दर्पण के पीछे",
+        "D": "बिना किरणों के"
+      },
+      "answer": "A",
+      "explanation": "वास्तविक प्रतिबिम्ब किरणों के वास्तविक कटान से बनता है।"
+    },
+    {
+      "id": 22,
+      "type": "theory",
+      "question": "वास्तविक प्रतिबिम्ब को कहाँ प्राप्त किया जा सकता है? (Where can a real image be obtained?)",
+      "options": {
+        "A": "केवल आँख में",
+        "B": "पर्दे पर",
+        "C": "कहीं नहीं",
+        "D": "केवल दर्पण के पीछे"
+      },
+      "answer": "B",
+      "explanation": "वास्तविक प्रतिबिम्ब पर्दे पर प्राप्त किया जा सकता है।"
+    },
+    {
+      "id": 23,
+      "type": "theory",
+      "question": "काल्पनिक प्रतिबिम्ब की सामान्य प्रकृति क्या होती है? (What is the usual nature of a virtual image?)",
+      "options": {
+        "A": "उल्टा",
+        "B": "सीधा",
+        "C": "हमेशा छोटा",
+        "D": "हमेशा पर्दे पर"
+      },
+      "answer": "B",
+      "explanation": "काल्पनिक प्रतिबिम्ब सीधा होता है।"
+    },
+    {
+      "id": 24,
+      "type": "theory",
+      "question": "समतल दर्पण में प्रतिबिम्ब का आकार कैसा होता है? (What is the size of an image in a plane mirror?)",
+      "options": {
+        "A": "बड़ा",
+        "B": "छोटा",
+        "C": "वस्तु के बराबर",
+        "D": "शून्य"
+      },
+      "answer": "C",
+      "explanation": "समतल दर्पण में प्रतिबिम्ब वस्तु के समान आकार का होता है।"
+    },
+    {
+      "id": 25,
+      "type": "theory",
+      "question": "समतल दर्पण में प्रतिबिम्ब की दूरी कैसी होती है? (How does image distance compare in a plane mirror?)",
+      "options": {
+        "A": "वस्तु दूरी की आधी",
+        "B": "वस्तु दूरी के बराबर",
+        "C": "दोगुनी",
+        "D": "शून्य"
+      },
+      "answer": "B",
+      "explanation": "दर्पण के पीछे प्रतिबिम्ब उतनी ही दूरी पर बनता है जितनी दूरी पर वस्तु सामने है।"
+    },
+    {
+      "id": 26,
+      "type": "theory",
+      "question": "समतल दर्पण में कौन-सी घटना दिखाई देती है? (Which phenomenon is seen in a plane mirror?)",
+      "options": {
+        "A": "विवर्तन",
+        "B": "पार्श्व विपर्यय",
+        "C": "पूर्ण आंतरिक परावर्तन",
+        "D": "व्यतिकरण"
+      },
+      "answer": "B",
+      "explanation": "समतल दर्पण दाएँ-बाएँ का आभासी परिवर्तन दिखाता है।"
+    },
+    {
+      "id": 27,
+      "type": "theory",
+      "question": "गोलीय दर्पण की परावर्तक सतह किसका भाग होती है? (A spherical mirror is a part of which surface?)",
+      "options": {
+        "A": "समतल",
+        "B": "खोखले गोले",
+        "C": "बेलन",
+        "D": "शंकु"
+      },
+      "answer": "B",
+      "explanation": "गोलीय दर्पण की परावर्तक सतह खोखले गोले का भाग होती है।"
+    },
+    {
+      "id": 28,
+      "type": "theory",
+      "question": "अवतल दर्पण की परावर्तक सतह कैसी होती है? (What is the reflecting surface of a concave mirror?)",
+      "options": {
+        "A": "उभरी हुई",
+        "B": "धँसी हुई",
+        "C": "समतल",
+        "D": "खुरदरी"
+      },
+      "answer": "B",
+      "explanation": "अवतल दर्पण की परावर्तक सतह अंदर की ओर धँसी होती है।"
+    },
+    {
+      "id": 29,
+      "type": "theory",
+      "question": "उत्तल दर्पण की परावर्तक सतह कैसी होती है? (What is the reflecting surface of a convex mirror?)",
+      "options": {
+        "A": "धँसी हुई",
+        "B": "उभरी हुई",
+        "C": "समतल",
+        "D": "छिद्रयुक्त"
+      },
+      "answer": "B",
+      "explanation": "उत्तल दर्पण की परावर्तक सतह बाहर की ओर उभरी होती है।"
+    },
+    {
+      "id": 30,
+      "type": "theory",
+      "question": "अवतल दर्पण को किस प्रकार का दर्पण कहते हैं? (A concave mirror is also called what?)",
+      "options": {
+        "A": "अपसारी",
+        "B": "अभिसारी",
+        "C": "समतल",
+        "D": "पारभासी"
+      },
+      "answer": "B",
+      "explanation": "अवतल दर्पण समानांतर किरणों को फोकस पर मिलाता है।"
+    },
+    {
+      "id": 31,
+      "type": "theory",
+      "question": "उत्तल दर्पण को किस प्रकार का दर्पण कहते हैं? (A convex mirror is also called what?)",
+      "options": {
+        "A": "अभिसारी",
+        "B": "अपसारी",
+        "C": "समतल",
+        "D": "वास्तविक"
+      },
+      "answer": "B",
+      "explanation": "उत्तल दर्पण परावर्तित किरणों को फैलाता है।"
+    },
+    {
+      "id": 32,
+      "type": "theory",
+      "question": "गोलीय दर्पण के मध्य बिंदु को क्या कहते हैं? (What is the midpoint of a spherical mirror called?)",
+      "options": {
+        "A": "फोकस",
+        "B": "ध्रुव",
+        "C": "वक्रता केंद्र",
+        "D": "मुख्य अक्ष"
+      },
+      "answer": "B",
+      "explanation": "परावर्तक सतह के मध्य बिंदु को ध्रुव कहते हैं।"
+    },
+    {
+      "id": 33,
+      "type": "theory",
+      "question": "गोलीय दर्पण जिस गोले का भाग है, उसके केंद्र को क्या कहते हैं? (What is the centre of the sphere of a spherical mirror called?)",
+      "options": {
+        "A": "ध्रुव",
+        "B": "मुख्य फोकस",
+        "C": "वक्रता केंद्र",
+        "D": "प्रतिबिम्ब केंद्र"
+      },
+      "answer": "C",
+      "explanation": "इसे C से दर्शाते हैं।"
+    },
+    {
+      "id": 34,
+      "type": "theory",
+      "question": "ध्रुव और वक्रता केंद्र के बीच की दूरी क्या कहलाती है? (What is the distance between pole and centre of curvature called?)",
+      "options": {
+        "A": "फोकस दूरी",
+        "B": "वक्रता त्रिज्या",
+        "C": "आवर्धन",
+        "D": "शक्ति"
+      },
+      "answer": "B",
+      "explanation": "ध्रुव से वक्रता केंद्र की दूरी वक्रता त्रिज्या R है।"
+    },
+    {
+      "id": 35,
+      "type": "theory",
+      "question": "मुख्य अक्ष किससे होकर गुजरती है? (Through which points does the principal axis pass?)",
+      "options": {
+        "A": "केवल फोकस",
+        "B": "ध्रुव और वक्रता केंद्र",
+        "C": "केवल प्रतिबिम्ब",
+        "D": "केवल वस्तु"
+      },
+      "answer": "B",
+      "explanation": "मुख्य अक्ष ध्रुव और वक्रता केंद्र से गुजरती है।"
+    },
+    {
+      "id": 36,
+      "type": "theory",
+      "question": "गोलीय दर्पण के लिए फोकस दूरी और वक्रता त्रिज्या का संबंध क्या है? (What is the relation between focal length and radius of curvature?)",
+      "options": {
+        "A": "f = R",
+        "B": "f = 2R",
+        "C": "f = R/2",
+        "D": "f = R²"
+      },
+      "answer": "C",
+      "explanation": "पराक्षीय किरणों के लिए f = R/2 होता है।"
+    },
+    {
+      "id": 37,
+      "type": "theory",
+      "question": "उत्तल दर्पण में प्रतिबिम्ब सामान्यतः कैसा बनता है? (What image is generally formed by a convex mirror?)",
+      "options": {
+        "A": "वास्तविक, उल्टा",
+        "B": "काल्पनिक, सीधा और छोटा",
+        "C": "वास्तविक, बड़ा",
+        "D": "काल्पनिक, उल्टा"
+      },
+      "answer": "B",
+      "explanation": "उत्तल दर्पण हमेशा छोटा, सीधा और काल्पनिक प्रतिबिम्ब देता है।"
+    },
+    {
+      "id": 38,
+      "type": "theory",
+      "question": "वाहनों में पीछे देखने के लिए कौन-सा दर्पण उपयोग होता है? (Which mirror is used as a rear-view mirror in vehicles?)",
+      "options": {
+        "A": "अवतल",
+        "B": "समतल",
+        "C": "उत्तल",
+        "D": "परवलयिक"
+      },
+      "answer": "C",
+      "explanation": "उत्तल दर्पण विस्तृत दृश्य क्षेत्र देता है।"
+    },
+    {
+      "id": 39,
+      "type": "theory",
+      "question": "दंत चिकित्सक बड़ा प्रतिबिम्ब देखने के लिए कौन-सा दर्पण उपयोग करता है? (Which mirror does a dentist use for a magnified image?)",
+      "options": {
+        "A": "उत्तल",
+        "B": "अवतल",
+        "C": "समतल",
+        "D": "कोई नहीं"
+      },
+      "answer": "B",
+      "explanation": "वस्तु को फोकस दूरी के भीतर रखने पर अवतल दर्पण बड़ा सीधा प्रतिबिम्ब देता है।"
+    },
+    {
+      "id": 40,
+      "type": "theory",
+      "question": "अवतल दर्पण में वस्तु फोकस और ध्रुव के बीच हो तो प्रतिबिम्ब कैसा होता है? (If an object is between focus and pole of a concave mirror, what is the image?)",
+      "options": {
+        "A": "वास्तविक और उल्टा",
+        "B": "काल्पनिक, सीधा और बड़ा",
+        "C": "वास्तविक और छोटा",
+        "D": "काल्पनिक और छोटा"
+      },
+      "answer": "B",
+      "explanation": "इस स्थिति में परावर्तित किरणें पीछे से आती हुई प्रतीत होती हैं।"
+    },
+    {
+      "id": 41,
+      "type": "theory",
+      "question": "प्रकाश का अपवर्तन क्या है? (What is refraction of light?)",
+      "options": {
+        "A": "उसी माध्यम में लौटना",
+        "B": "एक माध्यम से दूसरे में जाने पर दिशा बदलना",
+        "C": "प्रकाश का अवशोषण",
+        "D": "छाया बनना"
+      },
+      "answer": "B",
+      "explanation": "माध्यम बदलने पर चाल बदलने के कारण प्रकाश की दिशा बदल सकती है।"
+    },
+    {
+      "id": 42,
+      "type": "theory",
+      "question": "अपवर्तन का मुख्य कारण क्या है? (What is the main cause of refraction?)",
+      "options": {
+        "A": "प्रकाश का रंग",
+        "B": "विभिन्न माध्यमों में प्रकाश की चाल का बदलना",
+        "C": "दर्पण की चमक",
+        "D": "वस्तु का आकार"
+      },
+      "answer": "B",
+      "explanation": "माध्यम बदलने पर प्रकाश की चाल बदलती है।"
+    },
+    {
+      "id": 43,
+      "type": "theory",
+      "question": "विरल माध्यम से सघन माध्यम में जाने पर किरण सामान्यतः किस ओर मुड़ती है? (From rarer to denser medium, which way does light bend?)",
+      "options": {
+        "A": "अभिलंब से दूर",
+        "B": "अभिलंब की ओर",
+        "C": "सतह के समानांतर",
+        "D": "पीछे लौटती है"
+      },
+      "answer": "B",
+      "explanation": "प्रकाश सघन माध्यम में प्रवेश करते समय अभिलंब की ओर मुड़ता है।"
+    },
+    {
+      "id": 44,
+      "type": "theory",
+      "question": "सघन माध्यम से विरल माध्यम में जाने पर किरण सामान्यतः किस ओर मुड़ती है? (From denser to rarer medium, which way does light bend?)",
+      "options": {
+        "A": "अभिलंब की ओर",
+        "B": "अभिलंब से दूर",
+        "C": "बिना मुड़े हमेशा",
+        "D": "सतह में समा जाती है"
+      },
+      "answer": "B",
+      "explanation": "विरल माध्यम में जाने पर किरण अभिलंब से दूर मुड़ती है।"
+    },
+    {
+      "id": 45,
+      "type": "theory",
+      "question": "अपवर्तन के प्रथम नियम के अनुसार कौन एक ही तल में होते हैं? (Which lie in the same plane under the first law of refraction?)",
+      "options": {
+        "A": "आपतित किरण, अपवर्तित किरण और अभिलंब",
+        "B": "केवल दोनों माध्यम",
+        "C": "वस्तु और लेंस",
+        "D": "फोकस और ध्रुव"
+      },
+      "answer": "A",
+      "explanation": "आपतित किरण, अपवर्तित किरण और अभिलंब एक ही तल में होते हैं।"
+    },
+    {
+      "id": 46,
+      "type": "theory",
+      "question": "स्नेल के नियम में किस अनुपात का मान नियत रहता है? (Which ratio remains constant in Snell's law?)",
+      "options": {
+        "A": "cos i/cos r",
+        "B": "sin i/sin r",
+        "C": "tan i/tan r",
+        "D": "i/r"
+      },
+      "answer": "B",
+      "explanation": "एक निश्चित रंग और माध्यमों के लिए sin i/sin r नियत रहता है।"
+    },
+    {
+      "id": 47,
+      "type": "theory",
+      "question": "अपवर्तनांक का प्रतीक क्या है? (What is the symbol of refractive index?)",
+      "options": {
+        "A": "R",
+        "B": "P",
+        "C": "μ",
+        "D": "f"
+      },
+      "answer": "C",
+      "explanation": "अपवर्तनांक को प्रायः μ या n से दर्शाते हैं।"
+    },
+    {
+      "id": 48,
+      "type": "theory",
+      "question": "किस माध्यम में प्रकाश की चाल अधिक होती है? (In which medium is light generally faster?)",
+      "options": {
+        "A": "काँच",
+        "B": "हवा",
+        "C": "पानी",
+        "D": "हीरा"
+      },
+      "answer": "B",
+      "explanation": "इन विकल्पों में हवा में प्रकाश की चाल अधिक है।"
+    },
+    {
+      "id": 49,
+      "type": "theory",
+      "question": "काँच की पट्टी से निकलने वाली किरण की दिशा आपतित किरण के सापेक्ष कैसी होती है? (How is the emergent ray from a glass slab oriented relative to incident ray?)",
+      "options": {
+        "A": "हमेशा लंबवत",
+        "B": "समानांतर",
+        "C": "हमेशा विपरीत",
+        "D": "हमेशा अभिलंब के साथ"
+      },
+      "answer": "B",
+      "explanation": "समांतर फलकों वाली काँच पट्टी से निर्गत किरण आपतित किरण के समानांतर होती है।"
+    },
+    {
+      "id": 50,
+      "type": "theory",
+      "question": "काँच की पट्टी में पार्श्विक विस्थापन किसे कहते हैं? (What is lateral displacement in a glass slab?)",
+      "options": {
+        "A": "किरण की चाल",
+        "B": "निर्गत किरण और आपतित किरण के मूल पथ के बीच लंबवत दूरी",
+        "C": "अपवर्तनांक",
+        "D": "फोकस दूरी"
+      },
+      "answer": "B",
+      "explanation": "यह दोनों समानांतर किरण पथों के बीच लंबवत दूरी है।"
+    },
+    {
+      "id": 51,
+      "type": "theory",
+      "question": "पार्श्विक विस्थापन किसके साथ बढ़ता है? (Lateral displacement increases with which factor?)",
+      "options": {
+        "A": "पट्टी की मोटाई",
+        "B": "प्रकाश का स्रोत नाम",
+        "C": "दर्पण का रंग",
+        "D": "लेंस की शक्ति मात्र"
+      },
+      "answer": "A",
+      "explanation": "अध्याय के अनुसार मोटाई बढ़ने पर पार्श्विक विस्थापन बढ़ता है।"
+    },
+    {
+      "id": 52,
+      "type": "theory",
+      "question": "लेंस किससे बनाया जा सकता है? (Which material can be used to make a lens?)",
+      "options": {
+        "A": "मिट्टी",
+        "B": "काँच",
+        "C": "ईंट",
+        "D": "लकड़ी का ठोस टुकड़ा"
+      },
+      "answer": "B",
+      "explanation": "पारदर्शी पदार्थ जैसे काँच, जल और प्लास्टिक से लेंस बनाए जा सकते हैं।"
+    },
+    {
+      "id": 53,
+      "type": "theory",
+      "question": "उत्तल लेंस बीच में कैसा होता है? (What is a convex lens like at the centre?)",
+      "options": {
+        "A": "किनारों से पतला",
+        "B": "किनारों से मोटा",
+        "C": "समान मोटाई का",
+        "D": "अपारदर्शी"
+      },
+      "answer": "B",
+      "explanation": "उत्तल लेंस बीच में मोटा और किनारों पर पतला होता है।"
+    },
+    {
+      "id": 54,
+      "type": "theory",
+      "question": "अवतल लेंस बीच में कैसा होता है? (What is a concave lens like at the centre?)",
+      "options": {
+        "A": "किनारों से मोटा",
+        "B": "किनारों से पतला",
+        "C": "हमेशा समतल",
+        "D": "बीच में ठोस नहीं"
+      },
+      "answer": "B",
+      "explanation": "अवतल लेंस बीच में पतला और किनारों पर मोटा होता है।"
+    },
+    {
+      "id": 55,
+      "type": "theory",
+      "question": "उत्तल लेंस को क्या कहते हैं? (A convex lens is also called what?)",
+      "options": {
+        "A": "अपसारी लेंस",
+        "B": "अभिसारी लेंस",
+        "C": "समतल लेंस",
+        "D": "परावर्तक लेंस"
+      },
+      "answer": "B",
+      "explanation": "उत्तल लेंस समानांतर किरणों को अभिसरित करता है।"
+    },
+    {
+      "id": 56,
+      "type": "theory",
+      "question": "अवतल लेंस को क्या कहते हैं? (A concave lens is also called what?)",
+      "options": {
+        "A": "अभिसारी लेंस",
+        "B": "अपसारी लेंस",
+        "C": "समतल लेंस",
+        "D": "गोलीय दर्पण"
+      },
+      "answer": "B",
+      "explanation": "अवतल लेंस प्रकाश किरणों को अपसारित करता है।"
+    },
+    {
+      "id": 57,
+      "type": "theory",
+      "question": "उत्तल लेंस की फोकस दूरी का चिह्न क्या होता है? (What is the sign of focal length of a convex lens?)",
+      "options": {
+        "A": "ऋणात्मक",
+        "B": "धनात्मक",
+        "C": "शून्य",
+        "D": "अनंत"
+      },
+      "answer": "B",
+      "explanation": "कार्तीय चिह्न परिपाटी में उत्तल लेंस की फोकस दूरी धनात्मक होती है।"
+    },
+    {
+      "id": 58,
+      "type": "theory",
+      "question": "अवतल लेंस की फोकस दूरी का चिह्न क्या होता है? (What is the sign of focal length of a concave lens?)",
+      "options": {
+        "A": "धनात्मक",
+        "B": "ऋणात्मक",
+        "C": "शून्य",
+        "D": "अनंत"
+      },
+      "answer": "B",
+      "explanation": "अवतल लेंस की फोकस दूरी ऋणात्मक होती है।"
+    },
+    {
+      "id": 59,
+      "type": "theory",
+      "question": "लेंस की शक्ति का SI मात्रक क्या है? (What is the SI unit of power of a lens?)",
+      "options": {
+        "A": "मीटर",
+        "B": "डायोप्टर",
+        "C": "न्यूटन",
+        "D": "जूल"
+      },
+      "answer": "B",
+      "explanation": "लेंस की शक्ति का मात्रक डायोप्टर (D) है।"
+    },
+    {
+      "id": 60,
+      "type": "theory",
+      "question": "लेंस की शक्ति किसके व्युत्क्रमानुपाती होती है? (Lens power is inversely proportional to what?)",
+      "options": {
+        "A": "वक्रता त्रिज्या",
+        "B": "मीटर में फोकस दूरी",
+        "C": "वस्तु की ऊँचाई",
+        "D": "अपवर्तन कोण"
+      },
+      "answer": "B",
+      "explanation": "P = 1/f, जहाँ f मीटर में है।"
+    },
+    {
+      "id": 61,
+      "type": "numerical",
+      "question": "यदि आपतन कोण 35° है, तो परावर्तन कोण कितना होगा? (If the angle of incidence is 35°, what is the angle of reflection?)",
+      "options": {
+        "A": "25°",
+        "B": "35°",
+        "C": "55°",
+        "D": "70°"
+      },
+      "answer": "B",
+      "explanation": "परावर्तन नियम के अनुसार i = r = 35°।"
+    },
+    {
+      "id": 62,
+      "type": "numerical",
+      "question": "आपतन कोण 0° हो, तो परावर्तन कोण कितना होगा? (If the angle of incidence is 0°, what is the angle of reflection?)",
+      "options": {
+        "A": "0°",
+        "B": "30°",
+        "C": "45°",
+        "D": "90°"
+      },
+      "answer": "A",
+      "explanation": "i = r, इसलिए परावर्तन कोण 0° है।"
+    },
+    {
+      "id": 63,
+      "type": "numerical",
+      "question": "आपतित किरण और अभिलंब के बीच 50° कोण है। परावर्तित किरण और अभिलंब का कोण कितना होगा? (Incident ray makes 50° with normal. Find reflection angle.)",
+      "options": {
+        "A": "40°",
+        "B": "50°",
+        "C": "90°",
+        "D": "100°"
+      },
+      "answer": "B",
+      "explanation": "परावर्तन कोण आपतन कोण के बराबर होता है।"
+    },
+    {
+      "id": 64,
+      "type": "numerical",
+      "question": "समतल दर्पण से वस्तु 2 m दूर है। प्रतिबिम्ब दर्पण से कितनी दूर बनेगा? (An object is 2 m from a plane mirror. How far behind the mirror is its image?)",
+      "options": {
+        "A": "1 m",
+        "B": "2 m",
+        "C": "3 m",
+        "D": "4 m"
+      },
+      "answer": "B",
+      "explanation": "समतल दर्पण में वस्तु और प्रतिबिम्ब की दूरी बराबर होती है।"
+    },
+    {
+      "id": 65,
+      "type": "numerical",
+      "question": "समतल दर्पण में वस्तु दर्पण से 3 m दूर है। वस्तु और प्रतिबिम्ब के बीच दूरी कितनी होगी? (Object is 3 m from a plane mirror. Find object-image separation.)",
+      "options": {
+        "A": "3 m",
+        "B": "6 m",
+        "C": "9 m",
+        "D": "1.5 m"
+      },
+      "answer": "B",
+      "explanation": "कुल दूरी = 3 + 3 = 6 m।"
+    },
+    {
+      "id": 66,
+      "type": "numerical",
+      "question": "अवतल दर्पण की वक्रता त्रिज्या 40 cm है। फोकस दूरी का परिमाण कितना है? (A concave mirror has radius 40 cm. Find magnitude of focal length.)",
+      "options": {
+        "A": "10 cm",
+        "B": "20 cm",
+        "C": "40 cm",
+        "D": "80 cm"
+      },
+      "answer": "B",
+      "explanation": "f = R/2 = 40/2 = 20 cm।"
+    },
+    {
+      "id": 67,
+      "type": "numerical",
+      "question": "उत्तल दर्पण की वक्रता त्रिज्या 60 cm है। फोकस दूरी का परिमाण कितना है? (A convex mirror has radius 60 cm. Find magnitude of focal length.)",
+      "options": {
+        "A": "15 cm",
+        "B": "20 cm",
+        "C": "30 cm",
+        "D": "60 cm"
+      },
+      "answer": "C",
+      "explanation": "f = R/2 = 60/2 = 30 cm।"
+    },
+    {
+      "id": 68,
+      "type": "numerical",
+      "question": "दर्पण की फोकस दूरी 15 cm है। वक्रता त्रिज्या कितनी होगी? (A mirror has focal length 15 cm. Find radius of curvature.)",
+      "options": {
+        "A": "7.5 cm",
+        "B": "15 cm",
+        "C": "30 cm",
+        "D": "45 cm"
+      },
+      "answer": "C",
+      "explanation": "R = 2f = 30 cm।"
+    },
+    {
+      "id": 69,
+      "type": "numerical",
+      "question": "एक अवतल दर्पण की फोकस दूरी का परिमाण 10 cm है। उसकी वक्रता त्रिज्या कितनी है? (Magnitude of concave mirror focal length is 10 cm. Find R.)",
+      "options": {
+        "A": "5 cm",
+        "B": "10 cm",
+        "C": "20 cm",
+        "D": "40 cm"
+      },
+      "answer": "C",
+      "explanation": "R = 2f = 20 cm।"
+    },
+    {
+      "id": 70,
+      "type": "numerical",
+      "question": "किसी माध्यम में प्रकाश की चाल 2 × 10⁸ m/s है। निर्वात के सापेक्ष अपवर्तनांक कितना है? (Light speed in a medium is 2 × 10⁸ m/s. Find refractive index.)",
+      "options": {
+        "A": "1.0",
+        "B": "1.2",
+        "C": "1.5",
+        "D": "2.0"
+      },
+      "answer": "C",
+      "explanation": "μ = c/v = 3×10⁸ / 2×10⁸ = 1.5।"
+    },
+    {
+      "id": 71,
+      "type": "numerical",
+      "question": "काँच में प्रकाश की चाल 1.5 × 10⁸ m/s है। अपवर्तनांक कितना होगा? (Speed of light in glass is 1.5 × 10⁸ m/s. Find refractive index.)",
+      "options": {
+        "A": "1.5",
+        "B": "2",
+        "C": "0.5",
+        "D": "3"
+      },
+      "answer": "B",
+      "explanation": "μ = 3×10⁸ / 1.5×10⁸ = 2।"
+    },
+    {
+      "id": 72,
+      "type": "numerical",
+      "question": "किसी माध्यम का अपवर्तनांक 1.5 है। उसमें प्रकाश की चाल कितनी होगी? (Refractive index is 1.5. Find speed of light in the medium.)",
+      "options": {
+        "A": "1 × 10⁸ m/s",
+        "B": "2 × 10⁸ m/s",
+        "C": "3 × 10⁸ m/s",
+        "D": "4.5 × 10⁸ m/s"
+      },
+      "answer": "B",
+      "explanation": "v = c/μ = 3×10⁸/1.5 = 2×10⁸ m/s।"
+    },
+    {
+      "id": 73,
+      "type": "numerical",
+      "question": "यदि sin i = 0.6 और sin r = 0.4 है, तो μ कितना होगा? (If sin i = 0.6 and sin r = 0.4, find μ.)",
+      "options": {
+        "A": "0.67",
+        "B": "1.0",
+        "C": "1.5",
+        "D": "2.0"
+      },
+      "answer": "C",
+      "explanation": "μ = sin i/sin r = 0.6/0.4 = 1.5।"
+    },
+    {
+      "id": 74,
+      "type": "numerical",
+      "question": "यदि sin i = 0.8 और sin r = 0.5 है, तो अनुपात कितना होगा? (If sin i = 0.8 and sin r = 0.5, find the ratio.)",
+      "options": {
+        "A": "1.3",
+        "B": "1.5",
+        "C": "1.6",
+        "D": "2.0"
+      },
+      "answer": "C",
+      "explanation": "0.8/0.5 = 1.6।"
+    },
+    {
+      "id": 75,
+      "type": "numerical",
+      "question": "लेंस की फोकस दूरी 0.5 m है। शक्ति कितनी होगी? (A lens has focal length 0.5 m. Find its power.)",
+      "options": {
+        "A": "+0.5 D",
+        "B": "+1 D",
+        "C": "+2 D",
+        "D": "+5 D"
+      },
+      "answer": "C",
+      "explanation": "P = 1/f = 1/0.5 = +2 D।"
+    },
+    {
+      "id": 76,
+      "type": "numerical",
+      "question": "उत्तल लेंस की फोकस दूरी 25 cm है। शक्ति कितनी होगी? (A convex lens has focal length 25 cm. Find its power.)",
+      "options": {
+        "A": "+2 D",
+        "B": "+4 D",
+        "C": "−2 D",
+        "D": "−4 D"
+      },
+      "answer": "B",
+      "explanation": "f = 0.25 m, P = 1/0.25 = +4 D।"
+    },
+    {
+      "id": 77,
+      "type": "numerical",
+      "question": "अवतल लेंस की फोकस दूरी −50 cm है। शक्ति कितनी होगी? (A concave lens has focal length −50 cm. Find its power.)",
+      "options": {
+        "A": "+2 D",
+        "B": "−2 D",
+        "C": "+0.5 D",
+        "D": "−0.5 D"
+      },
+      "answer": "B",
+      "explanation": "f = −0.5 m, P = 1/f = −2 D।"
+    },
+    {
+      "id": 78,
+      "type": "numerical",
+      "question": "लेंस की शक्ति +5 D है। फोकस दूरी कितनी होगी? (Lens power is +5 D. Find focal length.)",
+      "options": {
+        "A": "+5 m",
+        "B": "+0.2 m",
+        "C": "−0.2 m",
+        "D": "+2 m"
+      },
+      "answer": "B",
+      "explanation": "f = 1/P = 1/5 = 0.2 m।"
+    },
+    {
+      "id": 79,
+      "type": "numerical",
+      "question": "लेंस की शक्ति −4 D है। फोकस दूरी कितनी होगी? (Lens power is −4 D. Find focal length.)",
+      "options": {
+        "A": "−0.25 m",
+        "B": "+0.25 m",
+        "C": "−4 m",
+        "D": "+4 m"
+      },
+      "answer": "A",
+      "explanation": "f = 1/P = −1/4 = −0.25 m।"
+    },
+    {
+      "id": 80,
+      "type": "numerical",
+      "question": "फोकस दूरी 20 cm वाले उत्तल लेंस की शक्ति कितनी है? (Find power of a convex lens with f = 20 cm.)",
+      "options": {
+        "A": "+2 D",
+        "B": "+5 D",
+        "C": "−5 D",
+        "D": "+0.2 D"
+      },
+      "answer": "B",
+      "explanation": "f = 0.20 m, इसलिए P = +1/0.20 = +5 D।"
+    },
+    {
+      "id": 81,
+      "type": "numerical",
+      "question": "दर्पण सूत्र में u = −30 cm और f = −15 cm है। v कितना होगा? (For a mirror, u = −30 cm and f = −15 cm. Find v.)",
+      "options": {
+        "A": "−30 cm",
+        "B": "−15 cm",
+        "C": "+30 cm",
+        "D": "+15 cm"
+      },
+      "answer": "A",
+      "explanation": "1/f = 1/v + 1/u; 1/v = −1/15 + 1/30 = −1/30, अतः v = −30 cm।"
+    },
+    {
+      "id": 82,
+      "type": "numerical",
+      "question": "अवतल दर्पण के लिए u = −30 cm और v = −60 cm है। आवर्धन कितना होगा? (For a concave mirror u = −30 cm, v = −60 cm. Find magnification.)",
+      "options": {
+        "A": "−2",
+        "B": "−0.5",
+        "C": "+2",
+        "D": "+0.5"
+      },
+      "answer": "A",
+      "explanation": "m = −v/u = −(−60)/(−30) = −2।"
+    },
+    {
+      "id": 83,
+      "type": "numerical",
+      "question": "लेंस के लिए u = −30 cm और v = +60 cm है। आवर्धन कितना होगा? (For a lens u = −30 cm and v = +60 cm. Find magnification.)",
+      "options": {
+        "A": "−2",
+        "B": "+2",
+        "C": "−0.5",
+        "D": "+0.5"
+      },
+      "answer": "A",
+      "explanation": "लेंस के लिए m = v/u = 60/(−30) = −2।"
+    },
+    {
+      "id": 84,
+      "type": "numerical",
+      "question": "लेंस के लिए u = −20 cm और v = +40 cm है। आवर्धन कितना होगा? (For a lens u = −20 cm and v = +40 cm. Find magnification.)",
+      "options": {
+        "A": "−2",
+        "B": "+2",
+        "C": "−0.5",
+        "D": "+0.5"
+      },
+      "answer": "A",
+      "explanation": "m = v/u = 40/(−20) = −2।"
+    },
+    {
+      "id": 85,
+      "type": "numerical",
+      "question": "उत्तल लेंस की f = +10 cm और u = −15 cm है। लेंस सूत्र से v कितना है? (Convex lens f = +10 cm, u = −15 cm. Find v.)",
+      "options": {
+        "A": "+30 cm",
+        "B": "−30 cm",
+        "C": "+6 cm",
+        "D": "−6 cm"
+      },
+      "answer": "A",
+      "explanation": "1/f = 1/v − 1/u; 1/10 = 1/v + 1/15, अतः 1/v=1/30 और v=+30 cm।"
+    },
+    {
+      "id": 86,
+      "type": "numerical",
+      "question": "उत्तल लेंस की f = +20 cm और वस्तु u = −60 cm है। प्रतिबिम्ब दूरी v कितनी है? (Convex lens f = +20 cm, u = −60 cm. Find v.)",
+      "options": {
+        "A": "+30 cm",
+        "B": "+60 cm",
+        "C": "−30 cm",
+        "D": "−60 cm"
+      },
+      "answer": "A",
+      "explanation": "1/20 = 1/v + 1/60; 1/v=1/30, इसलिए v=+30 cm।"
+    },
+    {
+      "id": 87,
+      "type": "numerical",
+      "question": "अवतल लेंस की f = −15 cm और u = −30 cm है। v कितना होगा? (Concave lens f = −15 cm, u = −30 cm. Find v.)",
+      "options": {
+        "A": "−10 cm",
+        "B": "+10 cm",
+        "C": "−30 cm",
+        "D": "+30 cm"
+      },
+      "answer": "A",
+      "explanation": "1/f = 1/v − 1/u; −1/15 = 1/v + 1/30, इसलिए 1/v=−1/10 और v=−10 cm।"
+    },
+    {
+      "id": 88,
+      "type": "numerical",
+      "question": "अवतल दर्पण की f = −20 cm और u = −60 cm है। v कितना होगा? (Concave mirror f = −20 cm, u = −60 cm. Find v.)",
+      "options": {
+        "A": "−30 cm",
+        "B": "+30 cm",
+        "C": "−15 cm",
+        "D": "+15 cm"
+      },
+      "answer": "A",
+      "explanation": "1/f = 1/v + 1/u; −1/20 = 1/v − 1/60, इसलिए 1/v=−1/30 और v=−30 cm।"
+    },
+    {
+      "id": 89,
+      "type": "numerical",
+      "question": "उत्तल दर्पण की f = +20 cm और u = −20 cm है। v कितना होगा? (Convex mirror f = +20 cm, u = −20 cm. Find v.)",
+      "options": {
+        "A": "+10 cm",
+        "B": "+20 cm",
+        "C": "−10 cm",
+        "D": "−20 cm"
+      },
+      "answer": "A",
+      "explanation": "1/20 = 1/v − (−1/20) = 1/v + 1/20, अतः 1/v=0? पुनर्गणना: दर्पण सूत्र 1/f=1/v+1/u; 1/20=1/v−1/20, 1/v=1/10, v=+10 cm।"
+    },
+    {
+      "id": 90,
+      "type": "numerical",
+      "question": "अवतल दर्पण की फोकस दूरी 12 cm है। वक्रता त्रिज्या कितनी होगी? (Concave mirror focal length magnitude is 12 cm. Find R.)",
+      "options": {
+        "A": "12 cm",
+        "B": "18 cm",
+        "C": "24 cm",
+        "D": "36 cm"
+      },
+      "answer": "C",
+      "explanation": "R = 2f = 24 cm।"
+    },
+    {
+      "id": 91,
+      "type": "numerical",
+      "question": "किसी लेंस की फोकस दूरी 40 cm है। शक्ति का परिमाण कितना है? (A lens has focal length 40 cm. Find magnitude of power.)",
+      "options": {
+        "A": "0.4 D",
+        "B": "1.5 D",
+        "C": "2.5 D",
+        "D": "4 D"
+      },
+      "answer": "C",
+      "explanation": "f = 0.40 m, |P| = 1/0.40 = 2.5 D।"
+    },
+    {
+      "id": 92,
+      "type": "numerical",
+      "question": "फोकस दूरी 10 cm वाले उत्तल लेंस की शक्ति कितनी है? (Find power of a convex lens with focal length 10 cm.)",
+      "options": {
+        "A": "+1 D",
+        "B": "+5 D",
+        "C": "+10 D",
+        "D": "+0.1 D"
+      },
+      "answer": "C",
+      "explanation": "f = 0.10 m, P = +1/0.10 = +10 D।"
+    },
+    {
+      "id": 93,
+      "type": "numerical",
+      "question": "फोकस दूरी −25 cm वाले अवतल लेंस की शक्ति कितनी है? (Find power of a concave lens with f = −25 cm.)",
+      "options": {
+        "A": "−4 D",
+        "B": "+4 D",
+        "C": "−2 D",
+        "D": "+2 D"
+      },
+      "answer": "A",
+      "explanation": "f = −0.25 m, P = −4 D।"
+    },
+    {
+      "id": 94,
+      "type": "numerical",
+      "question": "यदि लेंस की शक्ति +2 D है, तो f कितने cm होगा? (If lens power is +2 D, find f in cm.)",
+      "options": {
+        "A": "+25 cm",
+        "B": "+50 cm",
+        "C": "−50 cm",
+        "D": "+200 cm"
+      },
+      "answer": "B",
+      "explanation": "f = 1/2 m = 0.5 m = 50 cm।"
+    },
+    {
+      "id": 95,
+      "type": "numerical",
+      "question": "यदि लेंस की शक्ति −5 D है, तो फोकस दूरी कितनी है? (If lens power is −5 D, find focal length.)",
+      "options": {
+        "A": "−20 cm",
+        "B": "+20 cm",
+        "C": "−5 cm",
+        "D": "+5 cm"
+      },
+      "answer": "A",
+      "explanation": "f = 1/−5 m = −0.2 m = −20 cm।"
+    },
+    {
+      "id": 96,
+      "type": "numerical",
+      "question": "माध्यम का अपवर्तनांक 1.25 है। उसमें प्रकाश की चाल कितनी है? (Refractive index is 1.25. Find speed of light.)",
+      "options": {
+        "A": "2.4 × 10⁸ m/s",
+        "B": "2.0 × 10⁸ m/s",
+        "C": "1.25 × 10⁸ m/s",
+        "D": "3.75 × 10⁸ m/s"
+      },
+      "answer": "A",
+      "explanation": "v = 3×10⁸/1.25 = 2.4×10⁸ m/s।"
+    },
+    {
+      "id": 97,
+      "type": "numerical",
+      "question": "प्रकाश की चाल 2.25 × 10⁸ m/s है। अपवर्तनांक कितना है? (Light speed is 2.25 × 10⁸ m/s. Find refractive index.)",
+      "options": {
+        "A": "1.20",
+        "B": "1.25",
+        "C": "1.33",
+        "D": "1.50"
+      },
+      "answer": "C",
+      "explanation": "μ = 3/2.25 = 1.33 लगभग।"
+    },
+    {
+      "id": 98,
+      "type": "numerical",
+      "question": "sin i = 0.5 तथा sin r = 0.25 है। अपवर्तनांक कितना है? (sin i = 0.5 and sin r = 0.25. Find refractive index.)",
+      "options": {
+        "A": "1.5",
+        "B": "2",
+        "C": "2.5",
+        "D": "0.5"
+      },
+      "answer": "B",
+      "explanation": "μ = 0.5/0.25 = 2।"
+    },
+    {
+      "id": 99,
+      "type": "numerical",
+      "question": "sin i = 0.75 तथा μ = 1.5 है। sin r कितना होगा? (sin i = 0.75 and μ = 1.5. Find sin r.)",
+      "options": {
+        "A": "0.25",
+        "B": "0.5",
+        "C": "1.0",
+        "D": "1.125"
+      },
+      "answer": "B",
+      "explanation": "sin r = sin i/μ = 0.75/1.5 = 0.5।"
+    },
+    {
+      "id": 100,
+      "type": "numerical",
+      "question": "काँच पट्टी की मोटाई 4 cm है। यदि पार्श्व विस्थापन 1 cm दिया है, तो विस्थापन/मोटाई अनुपात कितना है? (Slab thickness 4 cm and lateral shift 1 cm. Find ratio.)",
+      "options": {
+        "A": "0.1",
+        "B": "0.25",
+        "C": "2",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "अनुपात = 1/4 = 0.25।"
+    }
+  ]
+}
