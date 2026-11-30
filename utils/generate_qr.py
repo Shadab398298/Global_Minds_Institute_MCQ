@@ -15,14 +15,13 @@ QR_DIR = ROOT / "qr_codes"
 
 # Selected Subject and Chapter
 SUBJECT = "Physics"
-CHAPTER_ID = "chapter_04"
+CHAPTER_ID = "chapter_05"
 
 # Chapter title
-CHAPTER_TITLE = "MAGNETIC EFFECTS OF ELECTRIC CURRENT"
+CHAPTER_TITLE = "SOURCES OF ENERGY"
 
 # JSON file path
 json_file = DATA_DIR / SUBJECT / f"{CHAPTER_ID}.json"
-
 if not json_file.exists():
     print(f"Error: {json_file} not found!")
 
@@ -84,7 +83,7 @@ else:
         draw.text((x, y), text, fill="black", font=font)
 
     draw_centered("GLOBAL MINDS INSTITUTE", height + 10, font_subject)
-    draw_centered("PHYSICS - CHAPTER 04", height + 55, font_chapter)
+    draw_centered("PHYSICS - CHAPTER 05", height + 55, font_chapter)
     draw_centered(CHAPTER_TITLE, height + 100, font_title)
 
     # Save QR Code
