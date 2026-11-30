@@ -1,0 +1,1310 @@
+{
+  "subject": "Physics",
+  "chapter_id": "chapter_05",
+  "chapter_title": "ऊर्जा के स्रोत (SOURCES OF ENERGY)",
+  "total_questions": 100,
+  "theory_questions": 60,
+  "numerical_questions": 40,
+  "questions": [
+    {
+      "id": 1,
+      "type": "theory",
+      "question": "कार्य करने की क्षमता को क्या कहते हैं? (What is the capacity to do work called?)",
+      "options": {
+        "A": "शक्ति (Power)",
+        "B": "ऊर्जा (Energy)",
+        "C": "बल (Force)",
+        "D": "दाब (Pressure)"
+      },
+      "answer": "B",
+      "explanation": "कार्य करने की क्षमता को ऊर्जा (Energy) कहते हैं।"
+    },
+    {
+      "id": 2,
+      "type": "theory",
+      "question": "निम्नलिखित में से कौन नवीकरणीय ऊर्जा स्रोत का उदाहरण है? (Which of the following is an example of a renewable source of energy?)",
+      "options": {
+        "A": "कोयला (Coal)",
+        "B": "पेट्रोलियम (Petroleum)",
+        "C": "सौर ऊर्जा (Solar energy)",
+        "D": "प्राकृतिक गैस (Natural gas)"
+      },
+      "answer": "C",
+      "explanation": "सौर ऊर्जा, पवन ऊर्जा, जल विद्युत ऊर्जा, ज्वारीय ऊर्जा, भूतापीय ऊर्जा आदि नवीकरणीय ऊर्जा स्रोत हैं।"
+    },
+    {
+      "id": 3,
+      "type": "theory",
+      "question": "जीवाश्म ईंधन किस प्रकार के ऊर्जा स्रोत हैं? (What type of energy sources are fossil fuels?)",
+      "options": {
+        "A": "नवीकरणीय",
+        "B": "अनवीकरणीय (Non-Renewable)",
+        "C": "केवल सौर",
+        "D": "अक्षय"
+      },
+      "answer": "B",
+      "explanation": "जीवाश्म ईंधन अनवीकरणीय हैं, क्योंकि इन्हें बनने में करोड़ों वर्ष लगते हैं।"
+    },
+    {
+      "id": 4,
+      "type": "theory",
+      "question": "जीवाश्म ईंधन कितने प्रकार के होते हैं? (How many types of fossil fuels are there?)",
+      "options": {
+        "A": "दो प्रकार के",
+        "B": "तीन प्रकार के (कोयला, पेट्रोलियम, प्राकृतिक गैस)",
+        "C": "चार प्रकार के",
+        "D": "पाँच प्रकार के"
+      },
+      "answer": "B",
+      "explanation": "जीवाश्म ईंधन तीन प्रकार के होते हैं: कोयला (Coal), पेट्रोलियम (Petroleum) तथा प्राकृतिक गैस (Natural Gas)।"
+    },
+    {
+      "id": 5,
+      "type": "theory",
+      "question": "कोयले के चारों प्रकारों में सर्वोत्तम कोटि का कोयला कौन-सा है? (Among the four types of coal, which is the best quality coal?)",
+      "options": {
+        "A": "पीट (Peat)",
+        "B": "लिग्नाइट (Lignite)",
+        "C": "बिटुमिनस (Bituminous)",
+        "D": "एन्थ्रासाइट (Anthracite)"
+      },
+      "answer": "D",
+      "explanation": "एन्थ्रासाइट उत्तम कोटि का कोयला है, जिसमें लगभग 96% कार्बन उपस्थित रहता है और यह अत्यल्प धुआँ तथा अत्यधिक ऊष्मा देता है।"
+    },
+    {
+      "id": 6,
+      "type": "theory",
+      "question": "कोयला को जलाने पर कौन-सी गैसें उत्पन्न होती हैं? (Which gases are produced on burning coal?)",
+      "options": {
+        "A": "केवल ऑक्सीजन और नाइट्रोजन",
+        "B": "CO₂ एवं कार्बन मोनोऑक्साइड (CO)",
+        "C": "केवल हाइड्रोजन और हीलियम",
+        "D": "केवल ओजोन"
+      },
+      "answer": "B",
+      "explanation": "कोयला को जलाने पर CO₂ एवं कार्बन मोनोऑक्साइड गैस उत्पन्न होती है।"
+    },
+    {
+      "id": 7,
+      "type": "theory",
+      "question": "पेट्रोलियम का शोधन (Refining) किस विधि द्वारा किया जाता है? (By which method is refining of petroleum done?)",
+      "options": {
+        "A": "प्रभाजी / अंशन आसवन विधि",
+        "B": "उर्ध्वपातन विधि",
+        "C": "चुम्बकीय पृथक्करण",
+        "D": "वाष्पीकरण"
+      },
+      "answer": "A",
+      "explanation": "कच्चे तेल को शुद्ध प्रभाजों में विभाजित करने के लिए प्रभाजी / अंशन आसवन विधि का उपयोग किया जाता है।"
+    },
+    {
+      "id": 8,
+      "type": "theory",
+      "question": "LPG का मुख्य अवयव कौन-सा है? (What is the main constituent of LPG?)",
+      "options": {
+        "A": "मेथेन (CH₄)",
+        "B": "ब्यूटेन (C₄H₁₀)",
+        "C": "हीलियम",
+        "D": "नाइट्रोजन"
+      },
+      "answer": "B",
+      "explanation": "द्रवित पेट्रोलियम गैस (LPG) ईथेन, प्रोपेन तथा ब्यूटेन का मिश्रण है, जिसका मुख्य अवयव ब्यूटेन (C₄H₁₀) है।"
+    },
+    {
+      "id": 9,
+      "type": "theory",
+      "question": "LPG में रिसाव (Leakage) पहचानने के लिए कौन-सा तीव्र गंध वाला पदार्थ मिलाया जाता है? (Which strong-smelling substance is added to LPG to detect leakage?)",
+      "options": {
+        "A": "एथिल मकैप्टन",
+        "B": "मेथेन",
+        "C": "आर्गन",
+        "D": "पैराफिन"
+      },
+      "answer": "A",
+      "explanation": "LPG में रिसाव पहचानने के लिए एथिल मकैप्टन (तीव्र गंध वाला पदार्थ) मिलाया जाता है।"
+    },
+    {
+      "id": 10,
+      "type": "theory",
+      "question": "प्राकृतिक गैस और CNG का मुख्य घटक कौन-सा है? (What is the main constituent of natural gas and CNG?)",
+      "options": {
+        "A": "मेथेन (CH₄)",
+        "B": "ब्यूटेन",
+        "C": "एस्फाल्ट",
+        "D": "सल्फर"
+      },
+      "answer": "A",
+      "explanation": "प्राकृतिक गैस तथा संपीड़ित प्राकृतिक गैस (CNG) का मुख्य घटक मेथेन (CH₄) है।"
+    },
+    {
+      "id": 11,
+      "type": "theory",
+      "question": "अम्लीय वर्षा (Acid rain) मुख्यतः किन गैसों के कारण होती है? (Acid rain is mainly caused by which gases?)",
+      "options": {
+        "A": "SO₂ और NO₂",
+        "B": "O₂ और N₂",
+        "C": "He और Ne",
+        "D": "H₂ और O₂"
+      },
+      "answer": "A",
+      "explanation": "जीवाश्म ईंधन जलाने से निकलने वाले SO₂ और NO₂ के कारण अम्लीय वर्षा होती है।"
+    },
+    {
+      "id": 12,
+      "type": "theory",
+      "question": "तापीय विद्युत संयंत्र (Thermal Power Plant) में मुख्यतः क्या जलाकर भाप उत्पन्न की जाती है? (In a thermal power plant, what is mainly burnt to produce steam?)",
+      "options": {
+        "A": "कोयला या तेल",
+        "B": "बर्फ",
+        "C": "बालू",
+        "D": "काँच"
+      },
+      "answer": "A",
+      "explanation": "तापीय विद्युत संयंत्र में मुख्यतः कोयला या तेल जलाकर ऊष्मा प्राप्त की जाती है जिससे भाप उत्पन्न होती है।"
+    },
+    {
+      "id": 13,
+      "type": "theory",
+      "question": "जल विद्युत संयंत्र में जल की ऊर्जा का सही रूपांतरण क्रम कौन-सा है? (What is the correct energy conversion sequence in a hydroelectric power plant?)",
+      "options": {
+        "A": "स्थितिज ऊर्जा → गतिज ऊर्जा → यांत्रिक ऊर्जा → विद्युत ऊर्जा",
+        "B": "विद्युत ऊर्जा → स्थितिज ऊर्जा → ऊष्मा ऊर्जा",
+        "C": "प्रकाश ऊर्जा → रासायनिक ऊर्जा → नाभिकीय ऊर्जा",
+        "D": "ध्वनि ऊर्जा → स्थितिज ऊर्जा"
+      },
+      "answer": "A",
+      "explanation": "ऊँचे बाँध पर संचित जल की स्थितिज ऊर्जा गिरते समय गतिज ऊर्जा में, फिर टरबाइन/आर्मेचर की यांत्रिक ऊर्जा में और अंततः विद्युत ऊर्जा में बदलती है।"
+    },
+    {
+      "id": 14,
+      "type": "theory",
+      "question": "नाथपा-झाकरी जल विद्युत परियोजना किस नदी पर बनी है? (On which river is the Nathpa Jhakri hydroelectric project built?)",
+      "options": {
+        "A": "सतलज नदी (हिमाचल प्रदेश)",
+        "B": "महानदी (उड़ीसा)",
+        "C": "रावी नदी",
+        "D": "ताप्ती नदी"
+      },
+      "answer": "A",
+      "explanation": "नाथपा-झाकरी जल विद्युत परियोजना हिमाचल प्रदेश में सतलज नदी पर बनी है और यह एशिया में सबसे बड़ी है।"
+    },
+    {
+      "id": 15,
+      "type": "theory",
+      "question": "हीराकुंड जल विद्युत परियोजना किस राज्य में स्थित है? (In which state is the Hirakud hydroelectric project located?)",
+      "options": {
+        "A": "उड़ीसा (महानदी पर)",
+        "B": "महाराष्ट्र",
+        "C": "गुजरात",
+        "D": "राजस्थान"
+      },
+      "answer": "A",
+      "explanation": "हीराकुंड परियोजना उड़ीसा में महानदी पर बनी परियोजना है।"
+    },
+    {
+      "id": 16,
+      "type": "theory",
+      "question": "लकड़ी को सीमित वायु की उपस्थिति में जलाने से प्राप्त काले अवशेष को क्या कहते हैं? (The black residue obtained by burning wood in limited air is called what?)",
+      "options": {
+        "A": "चारकोल (Charcoal)",
+        "B": "पेट्रोल",
+        "C": "सीएनजी",
+        "D": "अमोनिया"
+      },
+      "answer": "A",
+      "explanation": "लकड़ी को सीमित वायु की उपस्थिति में जलाने पर जल एवं वाष्पशील पदार्थ निकल जाते हैं और काला अवशेष चारकोल बचता है।"
+    },
+    {
+      "id": 17,
+      "type": "theory",
+      "question": "बायोगैस (जैव गैस) किस प्रक्रिया से उत्पन्न होती है? (By which process is biogas produced?)",
+      "options": {
+        "A": "अवायवीय / अनॉक्सी किण्वन या अपघटन",
+        "B": "दहन",
+        "C": "ऊर्ध्वपातन",
+        "D": "प्रभाजी आसवन"
+      },
+      "answer": "A",
+      "explanation": "गोबर, फसल अवशेष तथा अन्य जैविक अपशिष्टों के अवायवीय (वायु की अनुपस्थिति में) किण्वन से बायोगैस बनती है।"
+    },
+    {
+      "id": 18,
+      "type": "theory",
+      "question": "बायोगैस संयंत्र से बची हुई स्लरी (Slurry) का उपयोग किस रूप में किया जाता है? (How is the slurry left over from a biogas plant used?)",
+      "options": {
+        "A": "उत्तम जैविक खाद / उर्वरक के रूप में",
+        "B": "पेट्रोल के रूप में",
+        "C": "सीमेंट के रूप में",
+        "D": "काँच के रूप में"
+      },
+      "answer": "A",
+      "explanation": "बची हुई स्लरी में नाइट्रोजन एवं फॉस्फोरस प्रचुर मात्रा में होते हैं, इसलिए इसका उपयोग उत्तम जैविक खाद/उर्वरक के रूप में होता है।"
+    },
+    {
+      "id": 19,
+      "type": "theory",
+      "question": "पवन ऊर्जा द्वारा विद्युत उत्पादन में डेनमार्क और भारत का स्थान क्रमशः कौन-सा है? (What are the ranks of Denmark and India in wind power electricity generation?)",
+      "options": {
+        "A": "डेनमार्क प्रथम तथा भारत पाँचवाँ",
+        "B": "भारत प्रथम तथा डेनमार्क पाँचवाँ",
+        "C": "दोनों प्रथम",
+        "D": "दोनों दसवें"
+      },
+      "answer": "A",
+      "explanation": "पवन ऊर्जा द्वारा विद्युत उत्पादन में डेनमार्क का स्थान प्रथम है जबकि भारत का स्थान पाँचवाँ है।"
+    },
+    {
+      "id": 20,
+      "type": "theory",
+      "question": "भारत में विशालतम पवन ऊर्जा फार्म कहाँ स्थापित किया गया है? (Where is India's largest wind energy farm established?)",
+      "options": {
+        "A": "कन्याकुमारी (तमिलनाडु)",
+        "B": "शिकागो",
+        "C": "रावतभाटा",
+        "D": "बरौनी"
+      },
+      "answer": "A",
+      "explanation": "भारत में विशालतम पवन ऊर्जा फार्म तमिलनाडु में कन्याकुमारी में स्थापित किया गया है, जहाँ 380 MW विद्युत शक्ति उत्पन्न होती है।"
+    },
+    {
+      "id": 21,
+      "type": "theory",
+      "question": "पवन चक्की से विद्युत उत्पादन करने के लिए इसकी धुरी को किससे जोड़ा जाता है? (To generate electricity from a windmill, its axle is connected to what?)",
+      "options": {
+        "A": "जनित्र (Generator) के आर्मेचर से",
+        "B": "थर्मामीटर से",
+        "C": "ओममीटर से",
+        "D": "कम्पास से"
+      },
+      "answer": "A",
+      "explanation": "विद्युत उत्पादन के लिए पवन चक्की की धुरी को जनित्र के आर्मेचर से जोड़ा जाता है जिससे विद्युत चुम्बकीय प्रेरण से धारा उत्पन्न होती है।"
+    },
+    {
+      "id": 22,
+      "type": "theory",
+      "question": "पवन चक्की स्थापित करने के लिए पवन की गति लगभग कितनी या अधिक होनी चाहिए? (For installing a windmill, wind speed should be approximately how much or more?)",
+      "options": {
+        "A": "लगभग 15 km/h या अधिक",
+        "B": "1 km/h",
+        "C": "0.1 km/h",
+        "D": "शून्य"
+      },
+      "answer": "A",
+      "explanation": "पवन चक्की वहीं स्थापित की जा सकती है जहाँ पवन की गति पर्याप्त (लगभग 15 km/h या अधिक) हो।"
+    },
+    {
+      "id": 23,
+      "type": "theory",
+      "question": "सोलर कुकर मुख्यतः कितने प्रकार के होते हैं? (What are the main types of solar cooker?)",
+      "options": {
+        "A": "दो प्रकार के (बॉक्स टाइप सोलर कुकर तथा अवतल परावर्तक सोलर कुकर)",
+        "B": "पाँच प्रकार के",
+        "C": "एक ही प्रकार का",
+        "D": "दस प्रकार के"
+      },
+      "answer": "A",
+      "explanation": "सोलर कुकर मुख्यतः दो प्रकार के होते हैं: बॉक्स टाइप सोलर कुकर और अवतल परावर्तक सोलर कुकर।"
+    },
+    {
+      "id": 24,
+      "type": "theory",
+      "question": "बॉक्स टाइप सोलर कुकर के अंदर ऊष्मा को बाहर निकलने से कौन रोकता है? (What prevents heat from escaping inside a box-type solar cooker?)",
+      "options": {
+        "A": "काँच की प्लेट / शीशे का ढक्कन (ग्रीन हाउस प्रभाव)",
+        "B": "ताँबे का तार",
+        "C": "पारा",
+        "D": "ग्रेफाइट"
+      },
+      "answer": "A",
+      "explanation": "बक्से के अंदर काँच की प्लेट के कारण ऊष्मा बाहर नहीं निकल पाती (ग्रीन हाउस प्रभाव) और तापमान बढ़ता है।"
+    },
+    {
+      "id": 25,
+      "type": "theory",
+      "question": "गर्म जल प्राप्त करने के लिए हम सौर जल तापक का उपयोग किस दिन नहीं कर सकते? (On which day can we not use a solar water heater to get hot water?)",
+      "options": {
+        "A": "धूप वाले दिन",
+        "B": "बादलों वाले दिन (a cloudy day)",
+        "C": "गरम दिन",
+        "D": "साफ़ आकाश वाले दिन"
+      },
+      "answer": "B",
+      "explanation": "बादलों वाले दिन सूर्य की पर्याप्त ऊष्मीय किरणें उपलब्ध न होने के कारण सौर जल तापक से गर्म जल प्राप्त करने में बाधा आती है।"
+    },
+    {
+      "id": 26,
+      "type": "theory",
+      "question": "जब सौर भट्ठी का उपयोग विद्युत उत्पन्न करने में किया जाता है तो उसे क्या कहते हैं? (When a solar furnace is used to generate electricity, what is it called?)",
+      "options": {
+        "A": "सौर शक्ति टावर (Solar Power Tower)",
+        "B": "गैल्वेनोमीटर",
+        "C": "मॉडरेटर",
+        "D": "रियोस्टेट"
+      },
+      "answer": "A",
+      "explanation": "जब सौर भट्ठी का उपयोग विद्युत उत्पन्न करने में किया जाता है तो इसे सौर शक्ति टावर (Solar Power Tower) कहा जाता है।"
+    },
+    {
+      "id": 27,
+      "type": "theory",
+      "question": "सौर सेल बनाने में किन अर्द्धचालक पदार्थों का उपयोग किया जाता है? (Which semiconductor materials are used to make solar cells?)",
+      "options": {
+        "A": "सिलिकॉन एवं जर्मेनियम",
+        "B": "लकड़ी एवं प्लास्टिक",
+        "C": "नमक एवं शक्कर",
+        "D": "चॉक एवं जिप्सम"
+      },
+      "answer": "A",
+      "explanation": "सौर ऊर्जा को सीधे विद्युत ऊर्जा में बदलने वाले सौर सेल में सिलिकॉन एवं जर्मेनियम जैसे अर्द्धचालकों का उपयोग होता है।"
+    },
+    {
+      "id": 28,
+      "type": "theory",
+      "question": "सौर पैनल में सौर सेलों को आपस में संयोजित करने के लिए किस धातु के तार का उपयोग होता है? (Wire of which metal is used to connect solar cells in a solar panel?)",
+      "options": {
+        "A": "चाँदी (Silver)",
+        "B": "मोम",
+        "C": "सल्फर",
+        "D": "रबर"
+      },
+      "answer": "A",
+      "explanation": "सौर पैनल में लगे सौर सेल सर्वश्रेष्ठ चालक चाँदी के तार से संयोजित रहते हैं, जिससे लागत बढ़ती है।"
+    },
+    {
+      "id": 29,
+      "type": "theory",
+      "question": "सौर पैनल में जुड़ा संचायक बैटरी किस प्रकार की धारा की आपूर्ति करता है? (What type of current does a storage battery connected to a solar panel supply?)",
+      "options": {
+        "A": "दिष्ट धारा (Direct Current, D.C.)",
+        "B": "प्रत्यावर्ती धारा (A.C.)",
+        "C": "कोई धारा नहीं",
+        "D": "केवल चुम्बकीय तरंग"
+      },
+      "answer": "A",
+      "explanation": "सौर पैनल में जुड़ा संचायक बैटरी केवल दिष्ट धारा (Direct Current, D.C.) ही आपूर्ति करता है।"
+    },
+    {
+      "id": 30,
+      "type": "theory",
+      "question": "समुद्र में ज्वार और भाटा किसके गुरुत्वाकर्षण से उत्पन्न होते हैं? (By whose gravitational pull are tides—high tide and low tide—produced in the sea?)",
+      "options": {
+        "A": "चंद्रमा और सूर्य के गुरुत्वाकर्षण से",
+        "B": "केवल पवन से",
+        "C": "चुम्बकीय सुई से",
+        "D": "बर्फ पिघलने से"
+      },
+      "answer": "A",
+      "explanation": "चंद्रमा और सूर्य के गुरुत्वाकर्षण से सागर का जल दिन में दो बार चढ़ता (ज्वार) और उतरता (भाटा) है।"
+    },
+    {
+      "id": 31,
+      "type": "theory",
+      "question": "भारत में ज्वारीय ऊर्जा की संभावनाएँ मुख्यतः किन क्षेत्रों में हैं? (In which regions of India are there possibilities for tidal energy?)",
+      "options": {
+        "A": "खंभात की खाड़ी, कच्छ की खाड़ी (गुजरात) तथा सुंदरबन (पश्चिम बंगाल)",
+        "B": "थार रेगिस्तान",
+        "C": "हिमालय की चोटी",
+        "D": "केवल झीलों में"
+      },
+      "answer": "A",
+      "explanation": "भारत में खंभात की खाड़ी और कच्छ की खाड़ी (गुजरात) तथा सुंदरबन (पश्चिम बंगाल) में ज्वारीय ऊर्जा की संभावनाएँ हैं।"
+    },
+    {
+      "id": 32,
+      "type": "theory",
+      "question": "महासागरीय तापीय ऊर्जा रूपांतरण (OTEC) संयंत्र किसका उपयोग करके बिजली बनाता है? (An OTEC plant generates electricity using what?)",
+      "options": {
+        "A": "सागर के गर्म सतही जल और ठंडे गहरे जल के तापांतर का",
+        "B": "केवल कोयले का",
+        "C": "केवल पवन का",
+        "D": "यूरेनियम विखंडन का"
+      },
+      "answer": "A",
+      "explanation": "OTEC संयंत्र सागर के सतह के गर्म जल और गहराई के ठंडे जल के बीच तापांतर का उपयोग बिजली बनाने में करता है।"
+    },
+    {
+      "id": 33,
+      "type": "theory",
+      "question": "भू-पर्पटी के पास पिघली हुई चट्टानों (मैग्मा) वाले स्थान को क्या कहते हैं? (A region near the crust with molten rocks/magma is called what?)",
+      "options": {
+        "A": "तप्त स्थल (Hot Spot)",
+        "B": "हिमनद",
+        "C": "मरुस्थल",
+        "D": "समुद्री खाई"
+      },
+      "answer": "A",
+      "explanation": "भूगर्भीय परिवर्तनों से पिघली हुई चट्टानें (मैग्मा) भू-पर्पटी के पास आने पर उस स्थान को तप्त स्थल (Hot Spot) कहते हैं।"
+    },
+    {
+      "id": 34,
+      "type": "theory",
+      "question": "भारत में भू-तापीय ऊर्जा के प्रयोग की संभावनाएँ किन स्थानों में उल्लेखित हैं? (In which locations are possibilities of geothermal energy mentioned in India?)",
+      "options": {
+        "A": "हिमाचल प्रदेश (मणिकरण) तथा अन्य स्थान",
+        "B": "केवल चेन्नई",
+        "C": "केवल कोलकाता",
+        "D": "केवल दिल्ली"
+      },
+      "answer": "A",
+      "explanation": "अध्याय के अनुसार हिमाचल प्रदेश (मणिकरण) और अन्य स्थानों पर भू-तापीय ऊर्जा के प्रयोग की संभावनाएँ हैं।"
+    },
+    {
+      "id": 35,
+      "type": "theory",
+      "question": "नाभिकीय ऊर्जा का आधार आइंस्टाइन का कौन-सा समीकरण है? (Which Einstein equation is the basis of nuclear energy?)",
+      "options": {
+        "A": "E = Δmc²",
+        "B": "F = ma",
+        "C": "V = IR",
+        "D": "P = VI"
+      },
+      "answer": "A",
+      "explanation": "नाभिकीय अभिक्रिया में द्रव्यमान की क्षति आइंस्टाइन के समीकरण E = Δmc² के अनुसार ऊर्जा में परिवर्तित होती है।"
+    },
+    {
+      "id": 36,
+      "type": "theory",
+      "question": "नाभिकीय विखंडन (Nuclear Fission) में क्या होता है? (What happens in nuclear fission?)",
+      "options": {
+        "A": "भारी परमाणु नाभिक टूटकर दो छोटे नाभिकों में विभाजित होता है तथा ऊर्जा निकलती है",
+        "B": "दो हल्के नाभिक जुड़ते हैं",
+        "C": "केवल प्रकाश निकलता है",
+        "D": "नाभिक का आकार नहीं बदलता"
+      },
+      "answer": "A",
+      "explanation": "भारी परमाणु नाभिक (जैसे यूरेनियम-235) पर धीमी गति का न्यूट्रॉन टकराने पर वह दो छोटे नाभिकों में टूटता है और अत्यधिक ऊर्जा निकलती है।"
+    },
+    {
+      "id": 37,
+      "type": "theory",
+      "question": "नाभिकीय विखंडन की खोज 1938 में किसने की थी? (Who discovered nuclear fission in 1938?)",
+      "options": {
+        "A": "ऑटो हान और फ्रिट्ज स्ट्रासमैन",
+        "B": "ओस्टैंड और फैराडे",
+        "C": "न्यूटन और गैलीलियो",
+        "D": "आर्कमिडीज और पास्कल"
+      },
+      "answer": "A",
+      "explanation": "नाभिकीय विखंडन की खोज 1938 में ऑटो हान और फ्रिट्ज स्ट्रासमैन ने की थी।"
+    },
+    {
+      "id": 38,
+      "type": "theory",
+      "question": "अनियंत्रित श्रृंखला अभिक्रिया का उपयोग किसमें होता है? (In which device is an uncontrolled chain reaction used?)",
+      "options": {
+        "A": "परमाणु बम (Atom bomb)",
+        "B": "सोलर कुकर",
+        "C": "बायोगैस संयंत्र",
+        "D": "पवन चक्की"
+      },
+      "answer": "A",
+      "explanation": "अनियंत्रित श्रृंखला अभिक्रिया में विखंडन तेजी से बढ़ता है और इसका उपयोग परमाणु बम में होता है; नियंत्रित का उपयोग नाभिकीय रिएक्टर में।"
+    },
+    {
+      "id": 39,
+      "type": "theory",
+      "question": "सूर्य तथा अन्य तारों में ऊर्जा उत्पन्न होने का प्रमुख कारण क्या है? (What is the main reason for energy generation in the Sun and other stars?)",
+      "options": {
+        "A": "नाभिकीय संलयन (Nuclear Fusion)",
+        "B": "कोयला दहन",
+        "C": "ज्वारीय धारा",
+        "D": "विद्युत लेपन"
+      },
+      "answer": "A",
+      "explanation": "सूर्य तथा अन्य तारों में ऊर्जा उत्पन्न होने का प्रमुख कारण नाभिकीय संलयन है, जिसमें हल्के नाभिक मिलकर भारी नाभिक बनाते हैं।"
+    },
+    {
+      "id": 40,
+      "type": "theory",
+      "question": "हाइड्रोजन बम किस सिद्धांत पर आधारित होता है? (On which principle is a hydrogen bomb based?)",
+      "options": {
+        "A": "नाभिकीय संलयन (Nuclear Fusion)",
+        "B": "प्रकाश के अपवर्तन",
+        "C": "केवल ऊष्मीय चालन",
+        "D": "चुम्बकीय प्रेरण"
+      },
+      "answer": "A",
+      "explanation": "हाइड्रोजन बम का आधार नाभिकीय संलयन की प्रक्रिया है।"
+    },
+    {
+      "id": 41,
+      "type": "theory",
+      "question": "विश्व का पहला नियंत्रित नाभिकीय रिएक्टर कब और कहाँ संचालित किया गया था? (When and where was the world's first controlled nuclear reactor operated?)",
+      "options": {
+        "A": "2 दिसंबर 1942 को शिकागो विश्वविद्यालय (अमेरिका) में एनरिको फर्मी के नेतृत्व में",
+        "B": "15 अगस्त 1947 को दिल्ली में",
+        "C": "1820 में डेनमार्क में",
+        "D": "1990 में पेरिस में"
+      },
+      "answer": "A",
+      "explanation": "विश्व का पहला नियंत्रित नाभिकीय रिएक्टर 2 दिसंबर 1942 को शिकागो विश्वविद्यालय में एनरिको फर्मी के नेतृत्व में संचालित किया गया था।"
+    },
+    {
+      "id": 42,
+      "type": "theory",
+      "question": "नाभिकीय रिएक्टर में मंदक (Moderator) का क्या कार्य है? (What is the function of a moderator in a nuclear reactor?)",
+      "options": {
+        "A": "तेज न्यूट्रॉनों की गति कम करना (जैसे भारी जल और ग्रेफाइट)",
+        "B": "अतिरिक्त न्यूट्रॉनों को अवशोषित करना",
+        "C": "क्रोड से ऊष्मा बाहर ले जाना",
+        "D": "विकिरण रोकना"
+      },
+      "answer": "A",
+      "explanation": "मंदक तेज न्यूट्रॉनों की गति कम करता है, जिससे विखंडन की संभावना बढ़ सके (उदाहरण: भारी जल और ग्रेफाइट)।"
+    },
+    {
+      "id": 43,
+      "type": "theory",
+      "question": "नाभिकीय रिएक्टर में नियंत्रक छड़ें (Control Rods) किस पदार्थ की बनाई जाती हैं? (Control rods in a nuclear reactor are made of which materials?)",
+      "options": {
+        "A": "कैडमियम और बोरॉन",
+        "B": "ताँबा और एल्युमिनियम",
+        "C": "काँच और रबर",
+        "D": "मोम और कागज"
+      },
+      "answer": "A",
+      "explanation": "कैडमियम और बोरॉन की नियंत्रक छड़ें अतिरिक्त न्यूट्रॉनों को अवशोषित करके श्रृंखला अभिक्रिया की दर को नियंत्रित करती हैं।"
+    },
+    {
+      "id": 44,
+      "type": "theory",
+      "question": "नाभिकीय रिएक्टर में शीतलक (Coolant) का क्या कार्य है? (What is the function of a coolant in a nuclear reactor?)",
+      "options": {
+        "A": "क्रोड में उत्पन्न ऊष्मा को बाहर ले जाना",
+        "B": "न्यूट्रॉनों की संख्या बढ़ाना",
+        "C": "परमाणु को तोड़ना",
+        "D": "वोल्टेज घटाना"
+      },
+      "answer": "A",
+      "explanation": "शीतलक क्रोड में उत्पन्न ऊष्मा को बाहर ले जाने का कार्य करता है (उदाहरण: जल, भारी जल, द्रव सोडियम)।"
+    },
+    {
+      "id": 45,
+      "type": "theory",
+      "question": "तारापुर परमाणु विद्युत केंद्र किस राज्य में स्थित है? (In which state is Tarapur Atomic Power Station located?)",
+      "options": {
+        "A": "महाराष्ट्र",
+        "B": "राजस्थान",
+        "C": "उत्तर प्रदेश",
+        "D": "गुजरात"
+      },
+      "answer": "A",
+      "explanation": "तारापुर परमाणु विद्युत केंद्र महाराष्ट्र में स्थित है।"
+    },
+    {
+      "id": 46,
+      "type": "theory",
+      "question": "नरोरा और काकरापार परमाणु विद्युत केंद्र क्रमशः किन राज्यों में हैं? (In which states are Narora and Kakrapar atomic power stations located respectively?)",
+      "options": {
+        "A": "उत्तर प्रदेश और गुजरात",
+        "B": "कर्नाटक और तमिलनाडु",
+        "C": "महाराष्ट्र और बिहार",
+        "D": "उड़ीसा और असम"
+      },
+      "answer": "A",
+      "explanation": "नरोरा परमाणु विद्युत केंद्र उत्तर प्रदेश में तथा काकरापार परमाणु विद्युत केंद्र गुजरात में स्थित है।"
+    },
+    {
+      "id": 47,
+      "type": "theory",
+      "question": "निम्नलिखित में से कौन प्रमुख ग्रीन हाउस गैस है? (Which of the following is a major greenhouse gas?)",
+      "options": {
+        "A": "CO₂, CH₄, N₂O, जलवाष्प और CFCs",
+        "B": "केवल आर्गन",
+        "C": "केवल हीलियम",
+        "D": "केवल हाइड्रोजन"
+      },
+      "answer": "A",
+      "explanation": "CO₂, CH₄, N₂O, जलवाष्प और CFCs प्रमुख ग्रीन हाउस गैसें हैं।"
+    },
+    {
+      "id": 48,
+      "type": "theory",
+      "question": "ग्रीन हाउस गैसों की मात्रा बढ़ने से पृथ्वी का औसत तापमान बढ़ने की घटना को क्या कहते हैं? (Increase in Earth's average temperature due to rise in greenhouse gases is called what?)",
+      "options": {
+        "A": "ग्लोबल वार्मिंग (Global Warming)",
+        "B": "विद्युत चुम्बकीय प्रेरण",
+        "C": "अम्लीय वर्षा",
+        "D": "नियंत्रित विखंडन"
+      },
+      "answer": "A",
+      "explanation": "मानवीय गतिविधियों के कारण ग्रीन हाउस गैसों की मात्रा बढ़ने से पृथ्वी का औसत तापमान बढ़ रहा है, जिसे ग्लोबल वार्मिंग कहते हैं।"
+    },
+    {
+      "id": 49,
+      "type": "theory",
+      "question": "निम्नलिखित में से कौन जैव मात्रा (Biomass) ऊर्जा स्रोत का उदाहरण नहीं है? (Which of the following is not an example of a biomass energy source?)",
+      "options": {
+        "A": "लकड़ी (wood)",
+        "B": "गोबर गैस (Gobar gas)",
+        "C": "नाभिकीय ऊर्जा (Atomic energy)",
+        "D": "कोयला"
+      },
+      "answer": "C",
+      "explanation": "नाभिकीय ऊर्जा परमाणु के नाभिक से प्राप्त होती है, जबकि लकड़ी, गोबर गैस और कोयला जैव पदार्थों/अवशेषों से संबद्ध हैं।"
+    },
+    {
+      "id": 50,
+      "type": "theory",
+      "question": "निम्नलिखित में से कौन-सा ऊर्जा स्रोत अंततः सौर ऊर्जा से व्युत्पन्न नहीं है? (Which energy source is not ultimately derived from solar energy?)",
+      "options": {
+        "A": "पवन ऊर्जा",
+        "B": "जीवाश्मी ईंधन",
+        "C": "जैव मात्रा",
+        "D": "भूतापीय ऊर्जा (Geothermal energy)"
+      },
+      "answer": "D",
+      "explanation": "भूतापीय ऊर्जा पृथ्वी के आंतरिक भाग की ऊष्मा से प्राप्त होती है, जो सूर्य की ऊर्जा से व्युत्पन्न नहीं है।"
+    },
+    {
+      "id": 51,
+      "type": "theory",
+      "question": "किस क्षेत्र में सौर कुकर का उपयोग सीमित है? (In which region is the utility of a solar cooker limited?)",
+      "options": {
+        "A": "ध्रुवीय क्षेत्र (जहाँ छः महीने तक सूर्योदय नहीं होता) तथा सीमित सूर्य किरणों वाले पहाड़ी क्षेत्र",
+        "B": "खुले मैदान",
+        "C": "गर्म क्षेत्रों में",
+        "D": "समतल क्षेत्रों में"
+      },
+      "answer": "A",
+      "explanation": "ध्रुव पर छः महीने तक सूर्योदय न होने तथा पहाड़ी क्षेत्रों में सीमित समय तक किरणें पहुँचने के कारण सौर कुकर की उपयोगिता सीमित है।"
+    },
+    {
+      "id": 52,
+      "type": "theory",
+      "question": "सौर जल तापक में गर्म जल और ठंडे जल का परिसंचरण किस धारा द्वारा होता है? (By which current does circulation of hot and cold water occur in a solar water heater?)",
+      "options": {
+        "A": "संवहनीय (Convectional) धारा द्वारा",
+        "B": "घर्षण द्वारा",
+        "C": "परावर्तन द्वारा",
+        "D": "विखंडन द्वारा"
+      },
+      "answer": "A",
+      "explanation": "गर्म जल ऊपर तथा ठंडा जल नीचे आने से संवहनीय (convectional) धारा व्यवस्थित होती है और गर्म जल संचय होता है।"
+    },
+    {
+      "id": 53,
+      "type": "theory",
+      "question": "अवशिष्ट तेल (400°C से ऊपर) का और आगे प्रभाजन करने से क्या प्राप्त होता है? (What is obtained by further fractionating residual oil above 400°C?)",
+      "options": {
+        "A": "स्नेहक तेल, पैराफिन वैक्स तथा एस्फाल्ट",
+        "B": "केवल हाइड्रोजन गैस",
+        "C": "केवल भाप",
+        "D": "केवल ऑक्सीजन"
+      },
+      "answer": "A",
+      "explanation": "अवशिष्ट तेल (400°C से ऊपर) का और आगे प्रभाजन करने से स्नेहक तेल, पैराफिन वैक्स तथा एस्फाल्ट प्राप्त होते हैं।"
+    },
+    {
+      "id": 54,
+      "type": "theory",
+      "question": "भारत में पेट्रोलियम शोधन के प्रमुख स्थानों में कौन शामिल है? (Which of the following is included among major petroleum refining locations in India?)",
+      "options": {
+        "A": "दिगबोई (असम), बरौनी (बिहार), हल्दिया (पश्चिम बंगाल), कोयली (गुजरात), विशाखापत्तनम",
+        "B": "केवल शिमला",
+        "C": "केवल लेह",
+        "D": "केवल गंगटोक"
+      },
+      "answer": "A",
+      "explanation": "भारत में पेट्रोलियम का शोधन असम के दिगबोई, बिहार के बरौनी, पश्चिम बंगाल के हल्दिया, गुजरात के कोयली तथा विशाखापत्तनम में किया जाता है।"
+    },
+    {
+      "id": 55,
+      "type": "theory",
+      "question": "जैव गैस संयंत्र के कितने मुख्य प्रकार अध्याय में बताए गए हैं? (How many main types of biogas plants are mentioned in the chapter?)",
+      "options": {
+        "A": "दो प्रकार: स्थिर गुंबद प्रकार (Fixed Dome) और तैरता गैस होल्डर प्रकार (Floating Gas Holder)",
+        "B": "तीन प्रकार",
+        "C": "चार प्रकार",
+        "D": "छः प्रकार"
+      },
+      "answer": "A",
+      "explanation": "बायोगैस संयंत्र के दो प्रमुख प्रकार स्थिर गुंबद प्रकार और तैरता गैस होल्डर प्रकार हैं।"
+    },
+    {
+      "id": 56,
+      "type": "theory",
+      "question": "बायोगैस संयंत्र को आगे बढ़ाने में सरकार की प्रमुख भूमिका क्या है? (What is the main role of government in promoting biogas plants?)",
+      "options": {
+        "A": "आर्थिक सहायता, तकनीकी ज्ञान तथा किसानों को प्रशिक्षण प्रदान करना",
+        "B": "संयंत्र नष्ट करना",
+        "C": "केवल कोयला जलाना",
+        "D": "कर बढ़ाना"
+      },
+      "answer": "A",
+      "explanation": "सरकार बायोगैस संयंत्र लगाने के लिए आर्थिक सहायता, तकनीकी ज्ञान और संचालन प्रशिक्षण प्रदान करती है।"
+    },
+    {
+      "id": 57,
+      "type": "theory",
+      "question": "जल विद्युत ऊर्जा उत्पन्न करने की एक प्रमुख हानि क्या है? (What is a major disadvantage of generating hydroelectric energy?)",
+      "options": {
+        "A": "उर्वर भूमि का नष्ट/जलमग्न होना तथा लोगों के पुनर्वास (Rehabilitation) की समस्या",
+        "B": "इससे अम्लीय वर्षा होती है",
+        "C": "इससे रेडियोधर्मी कचरा निकलता है",
+        "D": "इसमें कोई बाँध नहीं बनता"
+      },
+      "answer": "A",
+      "explanation": "बड़े बाँध बनाने से उर्वर भूमि नष्ट होती है तथा विस्थापित लोगों के पुनर्वास की समस्या उत्पन्न होती है।"
+    },
+    {
+      "id": 58,
+      "type": "theory",
+      "question": "पीठ (Peat) कोयले की क्या विशेषता अध्याय में दी गई है? (What characteristic of peat coal is given in the chapter?)",
+      "options": {
+        "A": "यह निम्नतम कोटि का कोयला है, जिसमें केवल 60% कार्बन उपस्थित रहता है",
+        "B": "इसमें 96% कार्बन होता है",
+        "C": "यह सर्वोत्तम कोयला है",
+        "D": "यह द्रव रूप में होता है"
+      },
+      "answer": "A",
+      "explanation": "पीट निम्नतम कोटि का कोयला है जिसमें केवल 60% कार्बन उपस्थित रहता है और इसका उपयोग खाना बनाने में किया जाता है।"
+    },
+    {
+      "id": 59,
+      "type": "theory",
+      "question": "अर्धचालक में अल्प मात्रा में अशुद्धि मिलाने की प्रक्रिया क्या कहलाती है? (The process of adding a small amount of impurity to a semiconductor is called what?)",
+      "options": {
+        "A": "डोपिंग (Doping)",
+        "B": "अवसादन",
+        "C": "उर्ध्वपातन",
+        "D": "विखंडन"
+      },
+      "answer": "A",
+      "explanation": "अर्धचालक में अल्प मात्रा में अशुद्धि मिलाने की प्रक्रिया डोपिंग कहलाती है।"
+    },
+    {
+      "id": 60,
+      "type": "theory",
+      "question": "सौर भट्ठी में किस प्रकार की परावर्तक सतह का उपयोग होता है? (What type of reflecting surface is used in a solar furnace?)",
+      "options": {
+        "A": "घूमती समतल दर्पणों के साथ परवलयिक परावर्तक सतह (Parabolic Reflecting Surface)",
+        "B": "केवल अवतल लेंस",
+        "C": "केवल उत्तल लेंस",
+        "D": "काला कपड़ा"
+      },
+      "answer": "A",
+      "explanation": "सौर भट्ठी में घूमती समतल दर्पणों के साथ परवलयिक परावर्तक सतह से किरणें एक छोटे क्षेत्र में अभिसरित होती हैं।"
+    },
+    {
+      "id": 61,
+      "type": "numerical",
+      "question": "अध्याय की प्रस्तावना के अनुसार सौर स्थिरांक (Solar Constant) का मान लगभग कितना है? (According to the chapter introduction, what is the approximate value of the solar constant?)",
+      "options": {
+        "A": "1.4 kW/m²",
+        "B": "1400 W/m",
+        "C": "0.14 kW",
+        "D": "10 kW/m²"
+      },
+      "answer": "A",
+      "explanation": "अध्याय की प्रस्तावना एवं सौर ऊर्जा अनुभाग के अनुसार सौर स्थिरांक लगभग 1.4 kW/m² है।"
+    },
+    {
+      "id": 62,
+      "type": "numerical",
+      "question": "'याद रखने योग्य प्रमुख बिंदु' के अनुसार वायुमंडल के बाहर औसत दूरी पर सौर नियतांक का मान कितना दिया गया है? (According to 'Points to Remember', what value of solar constant outside atmosphere at average distance is given?)",
+      "options": {
+        "A": "1.36 kW/m²",
+        "B": "5.0 kW/m²",
+        "C": "100 kW/m²",
+        "D": "0.01 kW/m²"
+      },
+      "answer": "A",
+      "explanation": "'याद रखने योग्य प्रमुख बिंदु' के अनुसार वायुमंडल के बाहर औसत दूरी पर सौर नियतांक लगभग 1.36 kW/m² है।"
+    },
+    {
+      "id": 63,
+      "type": "numerical",
+      "question": "पीट (Peat) कोयले में कार्बन की प्रतिशत मात्रा कितनी होती है? (What is the percentage of carbon in peat coal?)",
+      "options": {
+        "A": "60%",
+        "B": "96%",
+        "C": "20%",
+        "D": "10%"
+      },
+      "answer": "A",
+      "explanation": "पीट निम्नतम कोटि का कोयला है, जिसमें केवल 60% कार्बन उपस्थित रहता है।"
+    },
+    {
+      "id": 64,
+      "type": "numerical",
+      "question": "लिग्नाइट (Lignite) कोयले में कार्बन की प्रतिशत मात्रा लगभग कितनी होती है? (Approximately what percentage of carbon is present in lignite coal?)",
+      "options": {
+        "A": "लगभग 67%",
+        "B": "लगभग 96%",
+        "C": "लगभग 30%",
+        "D": "लगभग 99%"
+      },
+      "answer": "A",
+      "explanation": "लिग्नाइट कोयले में लगभग 67% कार्बन उपस्थित रहता है।"
+    },
+    {
+      "id": 65,
+      "type": "numerical",
+      "question": "बिटुमिनस (Bituminous) कोयले में कार्बन की प्रतिशत मात्रा लगभग कितनी होती है? (Approximately what percentage of carbon is present in bituminous coal?)",
+      "options": {
+        "A": "लगभग 70–80%",
+        "B": "लगभग 40–50%",
+        "C": "लगभग 96%",
+        "D": "लगभग 15–20%"
+      },
+      "answer": "A",
+      "explanation": "बिटुमिनस कोयले में लगभग 70–80% कार्बन उपस्थित रहता है।"
+    },
+    {
+      "id": 66,
+      "type": "numerical",
+      "question": "एन्थ्रासाइट (Anthracite) कोयले में कार्बन की मात्रा लगभग कितने प्रतिशत होती है? (Approximately what percentage of carbon is found in anthracite coal?)",
+      "options": {
+        "A": "लगभग 96%",
+        "B": "60%",
+        "C": "67%",
+        "D": "50%"
+      },
+      "answer": "A",
+      "explanation": "एन्थ्रासाइट सर्वोत्तम कोटि का कोयला है, जिसमें लगभग 96% कार्बन पाया जाता है।"
+    },
+    {
+      "id": 67,
+      "type": "numerical",
+      "question": "प्राकृतिक गैस में मुख्य घटक मेथेन (CH₄) की मात्रा लगभग कितने प्रतिशत होती है? (Approximately what percentage of methane CH₄ is present in natural gas?)",
+      "options": {
+        "A": "लगभग 95%",
+        "B": "लगभग 25%",
+        "C": "लगभग 5%",
+        "D": "लगभग 10%"
+      },
+      "answer": "A",
+      "explanation": "प्राकृतिक गैस में मुख्य घटक मेथेन (CH₄) लगभग 95% उपस्थित रहता है।"
+    },
+    {
+      "id": 68,
+      "type": "numerical",
+      "question": "जैव गैस की संरचना तालिका के अनुसार मेथेन (CH₄) की अनुमानित मात्रा कितनी दी गई है? (According to the biogas composition table, what is the approximate share of methane CH₄?)",
+      "options": {
+        "A": "लगभग 75%",
+        "B": "10%",
+        "C": "5%",
+        "D": "2%"
+      },
+      "answer": "A",
+      "explanation": "जैव गैस की संरचना तालिका में मेथेन (CH₄) की अनुमानित मात्रा लगभग 75% दी गई है।"
+    },
+    {
+      "id": 69,
+      "type": "numerical",
+      "question": "चारकोल प्रति ग्राम कितनी ऊर्जा देता है? (How much energy per gram does charcoal give?)",
+      "options": {
+        "A": "33 किलोजूल प्रति ग्राम (33 kJ/g)",
+        "B": "3.3 जूल प्रति ग्राम",
+        "C": "100 किलोजूल प्रति ग्राम",
+        "D": "1 किलोजूल प्रति ग्राम"
+      },
+      "answer": "A",
+      "explanation": "अध्याय के अनुसार चारकोल 33 किलोजूल प्रति ग्राम ऊर्जा देता है।"
+    },
+    {
+      "id": 70,
+      "type": "numerical",
+      "question": "बायोगैस के मुख्य अवयव मेथेन (CH₄) का ऊष्मीय मान कितना दिया गया है, जबकि पेट्रोल का 50 kJ/g है? (What calorific value of methane CH₄ is given vs 50 kJ/g for petrol?)",
+      "options": {
+        "A": "55 kJ/g",
+        "B": "25 kJ/g",
+        "C": "10 kJ/g",
+        "D": "100 kJ/g"
+      },
+      "answer": "A",
+      "explanation": "बायोगैस का मुख्य अवयव मेथेन (CH₄) है, जिसका ऊष्मीय मान 55 kJ/g है, जबकि पेट्रोल का ऊष्मीय मान 50 kJ/g है।"
+    },
+    {
+      "id": 71,
+      "type": "numerical",
+      "question": "कन्याकुमारी (तमिलनाडु) के विशालतम पवन ऊर्जा फार्म में कितनी विद्युत शक्ति का उत्पादन किया जाता है? (How much electric power is generated at the Kanyakumari wind energy farm in Tamil Nadu?)",
+      "options": {
+        "A": "380 MW",
+        "B": "50 MW",
+        "C": "10 MW",
+        "D": "1000 MW"
+      },
+      "answer": "A",
+      "explanation": "कन्याकुमारी (तमिलनाडु) के विशालतम पवन ऊर्जा फार्म में 380 MW विद्युत शक्ति का उत्पादन किया जाता है।"
+    },
+    {
+      "id": 72,
+      "type": "numerical",
+      "question": "लगभग 1 MW विद्युत उत्पादन क्षमता वाले पवन ऊर्जा फार्म के लिए करीब कितने हेक्टेयर भूमि की आवश्यकता हो सकती है? (About how many hectares of land may be needed for a ~1 MW wind energy farm?)",
+      "options": {
+        "A": "करीब 2 हेक्टेयर",
+        "B": "0.002 हेक्टेयर",
+        "C": "2000 हेक्टेयर",
+        "D": "0.1 हेक्टेयर"
+      },
+      "answer": "A",
+      "explanation": "लगभग 1 MW विद्युत उत्पादन क्षमता वाले पवन ऊर्जा फार्म के लिए करीब 2 हेक्टेयर भूमि की आवश्यकता हो सकती है।"
+    },
+    {
+      "id": 73,
+      "type": "numerical",
+      "question": "अवतल परावर्तक प्रकार के सौर कुकर में फोकस बिंदु पर तापमान लगभग कितने °C तक हो सकता है? (Up to about how many °C can temperature reach at the focus of a concave reflector solar cooker?)",
+      "options": {
+        "A": "लगभग 200°C तक",
+        "B": "20°C तक",
+        "C": "0°C तक",
+        "D": "10°C तक"
+      },
+      "answer": "A",
+      "explanation": "अवतल परावर्तक प्रकार के सौर कुकर में सूर्य की किरणें फोकस बिंदु पर केंद्रित होने से वहाँ तापमान लगभग 200°C तक हो जाता है।"
+    },
+    {
+      "id": 74,
+      "type": "numerical",
+      "question": "सौर भट्ठी में किरणों के अभिसरण से उस भाग का ताप लगभग कितना हो जाता है? (To approximately what temperature does the focused spot in a solar furnace rise?)",
+      "options": {
+        "A": "लगभग 3000°C",
+        "B": "300°C",
+        "C": "100°C",
+        "D": "50°C"
+      },
+      "answer": "A",
+      "explanation": "सौर भट्ठी में परवलयिक परावर्तक सतह से किरणें एक छोटे से भाग पर अभिसरित होकर वहाँ का ताप लगभग 3000°C तक बढ़ा देती हैं।"
+    },
+    {
+      "id": 75,
+      "type": "numerical",
+      "question": "एक सौर सेल से लगभग कितना विभव (Potential) मिलता है? (Approximately how much potential is obtained from a single solar cell?)",
+      "options": {
+        "A": "लगभग 0.5 V से 1.0 V तक",
+        "B": "220 V से 440 V तक",
+        "C": "1000 V",
+        "D": "50 V"
+      },
+      "answer": "A",
+      "explanation": "एक सौर सेल से लगभग 0.5 V से 1.0 V तक विभव मिलता है, इसलिए अनेक सेलों को जोड़कर सौर पैनल बनाया जाता है।"
+    },
+    {
+      "id": 76,
+      "type": "numerical",
+      "question": "OTEC संयंत्र के लिए सागर के सतही गर्म जल और गहरे ठंडे जल के बीच तापांतर लगभग कितना या अधिक होना चाहिए? (Approximately how much temperature difference or more is needed between surface and deep ocean water for OTEC?)",
+      "options": {
+        "A": "लगभग 20°C या अधिक",
+        "B": "1°C से कम",
+        "C": "0°C",
+        "D": "2°C"
+      },
+      "answer": "A",
+      "explanation": "OTEC संयंत्र सागर के गर्म सतही जल और ठंडे गहरे जल के बीच लगभग 20°C या अधिक के तापांतर का उपयोग करता है।"
+    },
+    {
+      "id": 77,
+      "type": "numerical",
+      "question": "1 इलेक्ट्रॉन-वोल्ट (1 eV) ऊर्जा का मान जूल (J) में कितना होता है? (What is the value of 1 electron-volt 1 eV in joules J?)",
+      "options": {
+        "A": "1.6 × 10⁻¹⁹ J",
+        "B": "1.6 × 10⁻¹³ J",
+        "C": "931.5 J",
+        "D": "10⁶ J"
+      },
+      "answer": "A",
+      "explanation": "अध्याय के अनुसार 1 eV = 1.6 × 10⁻¹⁹ J होता है।"
+    },
+    {
+      "id": 78,
+      "type": "numerical",
+      "question": "1 मेगा-इलेक्ट्रॉन-वोल्ट (1 MeV) ऊर्जा का मान जूल (J) में कितना होता है? (What is the value of 1 mega-electron-volt 1 MeV in joules J?)",
+      "options": {
+        "A": "1.6 × 10⁻¹³ J",
+        "B": "1.6 × 10⁻¹⁹ J",
+        "C": "1.6 × 10⁻⁶ J",
+        "D": "100 J"
+      },
+      "answer": "A",
+      "explanation": "1 MeV = 10⁶ eV = 10⁶ × 1.6 × 10⁻¹⁹ J = 1.6 × 10⁻¹³ J।"
+    },
+    {
+      "id": 79,
+      "type": "numerical",
+      "question": "यूरेनियम-235 के एक नाभिक के विखंडन से लगभग कितनी ऊर्जा निकलती है? (Approximately how much energy is released from the fission of one nucleus of Uranium-235?)",
+      "options": {
+        "A": "लगभग 200 MeV",
+        "B": "20 MeV",
+        "C": "2 MeV",
+        "D": "0.2 eV"
+      },
+      "answer": "A",
+      "explanation": "यूरेनियम-235 के एक नाभिक के विखंडन से लगभग 200 MeV ऊर्जा निकलती है।"
+    },
+    {
+      "id": 80,
+      "type": "numerical",
+      "question": "नाभिकीय संलयन के लिए सामान्यतः लगभग कितना तापमान या उससे अधिक आवश्यक होता है? (Approximately what temperature or higher is generally required for nuclear fusion?)",
+      "options": {
+        "A": "लगभग 10⁷ K या उससे अधिक",
+        "B": "273 K",
+        "C": "100 K",
+        "D": "300 K"
+      },
+      "answer": "A",
+      "explanation": "नाभिकीय संलयन के लिए सामान्यतः लगभग 10⁷ K या उससे अधिक तापमान की आवश्यकता होती है।"
+    },
+    {
+      "id": 81,
+      "type": "numerical",
+      "question": "'याद रखने योग्य प्रमुख बिंदु' के अनुसार द्रव्यमान ऊर्जा तुल्यता में 1 u (परमाणु द्रव्यमान मात्रक) किसके तुल्य दिया गया है? (According to 'Points to Remember', 1 u in mass-energy equivalence is given as approximately equal to what?)",
+      "options": {
+        "A": "1 u ≈ 931.5 MeV",
+        "B": "1 u ≈ 9.315 eV",
+        "C": "1 u ≈ 1.4 kW",
+        "D": "1 u ≈ 200 J"
+      },
+      "answer": "A",
+      "explanation": "'याद रखने योग्य प्रमुख बिंदु' में द्रव्यमान ऊर्जा तुल्यता 1 u ≈ 931.5 MeV दी गई है।"
+    },
+    {
+      "id": 82,
+      "type": "numerical",
+      "question": "सौर स्थिरांक 1.4 kW/m² की दर से 2 m² क्षेत्रफल पर 1 सेकंड में आपतित ऊर्जा कितनी होगी? (At a solar constant of 1.4 kW/m², how much energy falls on 2 m² area in 1 second?)",
+      "options": {
+        "A": "2.8 kJ",
+        "B": "1.4 kJ",
+        "C": "0.7 kJ",
+        "D": "4.2 kJ"
+      },
+      "answer": "A",
+      "explanation": "1 m² पर प्रति सेकंड ऊर्जा 1.4 kJ है; अतः 2 m² पर 1 सेकंड में ऊर्जा = 1.4 × 2 = 2.8 kJ।"
+    },
+    {
+      "id": 83,
+      "type": "numerical",
+      "question": "सौर स्थिरांक 1.4 kW/m² के अनुसार 5 m² क्षेत्रफल पर आपतित सौर शक्ति (Power) कितनी होगी? (According to solar constant 1.4 kW/m², what is the solar power incident on 5 m² area?)",
+      "options": {
+        "A": "7.0 kW",
+        "B": "1.4 kW",
+        "C": "3.5 kW",
+        "D": "10.0 kW"
+      },
+      "answer": "A",
+      "explanation": "शक्ति P = 1.4 kW/m² × 5 m² = 7.0 kW।"
+    },
+    {
+      "id": 84,
+      "type": "numerical",
+      "question": "यदि 10 g चारकोल का पूर्ण दहन हो और वह 33 kJ/g ऊर्जा दे, तो कुल कितनी ऊर्जा प्राप्त होगी? (If 10 g of charcoal burns giving 33 kJ/g, how much total energy is obtained?)",
+      "options": {
+        "A": "330 kJ",
+        "B": "33 kJ",
+        "C": "3.3 kJ",
+        "D": "3300 kJ"
+      },
+      "answer": "A",
+      "explanation": "कुल ऊर्जा = 10 g × 33 kJ/g = 330 kJ।"
+    },
+    {
+      "id": 85,
+      "type": "numerical",
+      "question": "यदि 2 g मेथेन (ऊष्मीय मान 55 kJ/g) जलती है, तो कितनी ऊर्जा प्राप्त होगी? (If 2 g of methane with calorific value 55 kJ/g burns, how much energy is obtained?)",
+      "options": {
+        "A": "110 kJ",
+        "B": "55 kJ",
+        "C": "27.5 kJ",
+        "D": "105 kJ"
+      },
+      "answer": "A",
+      "explanation": "ऊर्जा = 2 g × 55 kJ/g = 110 kJ।"
+    },
+    {
+      "id": 86,
+      "type": "numerical",
+      "question": "2 g मेथेन (55 kJ/g) और 2 g पेट्रोल (50 kJ/g) से प्राप्त ऊर्जाओं का अंतर कितना होगा? (What is the difference between energy from 2 g methane at 55 kJ/g and 2 g petrol at 50 kJ/g?)",
+      "options": {
+        "A": "10 kJ",
+        "B": "105 kJ",
+        "C": "5 kJ",
+        "D": "50 kJ"
+      },
+      "answer": "A",
+      "explanation": "मेथेन से ऊर्जा = 2 × 55 = 110 kJ; पेट्रोल से ऊर्जा = 2 × 50 = 100 kJ; अंतर = 110 − 100 = 10 kJ।"
+    },
+    {
+      "id": 87,
+      "type": "numerical",
+      "question": "यूरेनियम-235 के 5 नाभिकों के विखंडन से (प्रति विखंडन 200 MeV मानकर) कुल लगभग कितनी ऊर्जा निकलेगी? (Total energy from fission of 5 U-235 nuclei at ~200 MeV each is?)",
+      "options": {
+        "A": "लगभग 1000 MeV",
+        "B": "200 MeV",
+        "C": "40 MeV",
+        "D": "50 MeV"
+      },
+      "answer": "A",
+      "explanation": "कुल ऊर्जा ≈ 5 × 200 MeV = 1000 MeV।"
+    },
+    {
+      "id": 88,
+      "type": "numerical",
+      "question": "200 MeV ऊर्जा को इलेक्ट्रॉन-वोल्ट (eV) में व्यक्त करने पर उसका मान कितना होगा? (Expressing 200 MeV energy in electron-volts eV gives what value?)",
+      "options": {
+        "A": "200 × 10⁶ eV (2 × 10⁸ eV)",
+        "B": "200 × 10⁻¹⁹ eV",
+        "C": "200 eV",
+        "D": "2 × 10³ eV"
+      },
+      "answer": "A",
+      "explanation": "चूँकि 1 MeV = 10⁶ eV, अतः 200 MeV = 200 × 10⁶ eV = 2 × 10⁸ eV।"
+    },
+    {
+      "id": 89,
+      "type": "numerical",
+      "question": "200 MeV ऊर्जा का मान जूल (J) में (1 MeV = 1.6 × 10⁻¹³ J लेकर) कितना होगा? (Value of 200 MeV energy in joules J taking 1 MeV = 1.6 × 10⁻¹³ J is?)",
+      "options": {
+        "A": "3.2 × 10⁻¹¹ J",
+        "B": "1.6 × 10⁻¹³ J",
+        "C": "3.2 × 10⁻¹⁹ J",
+        "D": "200 J"
+      },
+      "answer": "A",
+      "explanation": "200 MeV = 200 × 1.6 × 10⁻¹³ J = 320 × 10⁻¹³ J = 3.2 × 10⁻¹¹ J।"
+    },
+    {
+      "id": 90,
+      "type": "numerical",
+      "question": "यदि द्रव्यमान में क्षति Δm = 2 u हो, तो आइंस्टाइन तुल्यता (1 u ≈ 931.5 MeV) से लगभग कितनी ऊर्जा प्राप्त होगी? (If mass defect Δm = 2 u, approximate energy using 1 u ≈ 931.5 MeV is?)",
+      "options": {
+        "A": "लगभग 1863 MeV",
+        "B": "931.5 MeV",
+        "C": "465.75 MeV",
+        "D": "2 MeV"
+      },
+      "answer": "A",
+      "explanation": "E ≈ 2 × 931.5 MeV = 1863 MeV।"
+    },
+    {
+      "id": 91,
+      "type": "numerical",
+      "question": "यदि द्रव्यमान में क्षति Δm = 1 kg हो और प्रकाश का वेग c = 3 × 10⁸ m/s हो, तो E = Δmc² से ऊर्जा (J में) कितनी होगी? (For Δm = 1 kg and c = 3×10⁸ m/s, find energy E = Δmc² in joules.)",
+      "options": {
+        "A": "9 × 10¹⁶ J",
+        "B": "3 × 10⁸ J",
+        "C": "6 × 10⁸ J",
+        "D": "9 × 10⁸ J"
+      },
+      "answer": "A",
+      "explanation": "E = Δm × c² = 1 × (3 × 10⁸)² = 9 × 10¹⁶ J।"
+    },
+    {
+      "id": 92,
+      "type": "numerical",
+      "question": "यदि द्रव्यमान में क्षति Δm = 2 kg हो और c = 3 × 10⁸ m/s हो, तो E = Δmc² से ऊर्जा कितनी होगी? (For Δm = 2 kg and c = 3×10⁸ m/s, find energy E = Δmc².)",
+      "options": {
+        "A": "18 × 10¹⁶ J (1.8 × 10¹⁷ J)",
+        "B": "9 × 10¹⁶ J",
+        "C": "6 × 10¹⁶ J",
+        "D": "3 × 10¹⁶ J"
+      },
+      "answer": "A",
+      "explanation": "E = 2 × (3 × 10⁸)² = 2 × 9 × 10¹⁶ = 18 × 10¹⁶ J = 1.8 × 10¹⁷ J।"
+    },
+    {
+      "id": 93,
+      "type": "numerical",
+      "question": "एक 0.8 V विभव वाले 5 सौर सेलों को श्रेणी में जोड़ने पर कुल विभव कितना होगा? (Five solar cells of 0.8 V each connected in series give what total potential?)",
+      "options": {
+        "A": "4.0 V",
+        "B": "0.8 V",
+        "C": "1.6 V",
+        "D": "5.0 V"
+      },
+      "answer": "A",
+      "explanation": "कुल विभव = 5 × 0.8 V = 4.0 V (एक सौर सेल से लगभग 0.5 V से 1.0 V मिलता है)।"
+    },
+    {
+      "id": 94,
+      "type": "numerical",
+      "question": "लगभग 1 MW क्षमता के पवन ऊर्जा फार्म के लिए ~2 हेक्टेयर भूमि लगती है, तो 380 MW क्षमता के लिए उसी अनुपात में लगभग कितनी भूमि लगेगी? (At ~2 hectares per ~1 MW, about how many hectares correspond to 380 MW?)",
+      "options": {
+        "A": "लगभग 760 हेक्टेयर",
+        "B": "380 हेक्टेयर",
+        "C": "190 हेक्टेयर",
+        "D": "76 हेक्टेयर"
+      },
+      "answer": "A",
+      "explanation": "अनुमानित भूमि ≈ 380 × 2 = 760 हेक्टेयर।"
+    },
+    {
+      "id": 95,
+      "type": "numerical",
+      "question": "पवन ऊर्जा उत्पादन में भारत का स्थान कौन-सा है? (What is India's rank in wind energy electricity generation?)",
+      "options": {
+        "A": "पाँचवाँ (5th)",
+        "B": "पहला (1st)",
+        "C": "दूसरा (2nd)",
+        "D": "दसवाँ (10th)"
+      },
+      "answer": "A",
+      "explanation": "अध्याय के अनुसार पवन ऊर्जा द्वारा विद्युत उत्पादन में डेनमार्क प्रथम तथा भारत पाँचवें स्थान पर है।"
+    },
+    {
+      "id": 96,
+      "type": "numerical",
+      "question": "पवन चक्की चलाने के लिए आवश्यक न्यूनतम/पर्याप्त चाल कितनी बताई गई है? (What speed of wind is mentioned as sufficient/required for wind energy extraction?)",
+      "options": {
+        "A": "15 km/h या अधिक",
+        "B": "5 km/h",
+        "C": "2 km/h",
+        "D": "1 km/h"
+      },
+      "answer": "A",
+      "explanation": "अध्याय व एनसीईआरटी प्रश्नोत्तर के अनुसार पवन चक्की के लिए पवन की गति लगभग 15 km/h या उससे अधिक होनी चाहिए।"
+    },
+    {
+      "id": 97,
+      "type": "numerical",
+      "question": "समुद्र के जल का ज्वार-भाटा दिन में कितनी बार चढ़ता और उतरता है? (How many times a day does sea water rise and fall due to tides?)",
+      "options": {
+        "A": "दिन में दो बार",
+        "B": "दिन में एक बार",
+        "C": "महीने में एक बार",
+        "D": "साल में एक बार"
+      },
+      "answer": "A",
+      "explanation": "चंद्रमा और सूर्य के गुरुत्वाकर्षण से सागर का जल दिन में दो बार चढ़ता है (ज्वार) और उतरता है (भाटा)।"
+    },
+    {
+      "id": 98,
+      "type": "numerical",
+      "question": "यदि 100 kg कोयले में एन्थ्रासाइट की तरह 96% कार्बन हो, तो उसमें कार्बन का द्रव्यमान कितना होगा? (If 100 kg coal has 96% carbon like anthracite, what is the mass of carbon?)",
+      "options": {
+        "A": "96 kg",
+        "B": "60 kg",
+        "C": "67 kg",
+        "D": "75 kg"
+      },
+      "answer": "A",
+      "explanation": "100 kg का 96% = 96 kg कार्बन।"
+    },
+    {
+      "id": 99,
+      "type": "numerical",
+      "question": "यदि 100 kg प्राकृतिक गैस में लगभग 95% मेथेन (CH₄) हो, तो मेथेन का द्रव्यमान कितना होगा? (If 100 kg of natural gas contains about 95% methane CH₄, what is the mass of methane?)",
+      "options": {
+        "A": "95 kg",
+        "B": "50 kg",
+        "C": "25 kg",
+        "D": "5 kg"
+      },
+      "answer": "A",
+      "explanation": "अध्याय के अनुसार प्राकृतिक गैस में लगभग 95% मेथेन उपस्थित रहता है, अतः 100 kg में 95 kg मेथेन होगा।"
+    },
+    {
+      "id": 100,
+      "type": "numerical",
+      "question": "सौर स्थिरांक 1.4 kW/m² के अनुसार 10 m² क्षेत्रफल पर प्रति सेकंड आपतित ऊर्जा कितनी होगी? (At solar constant 1.4 kW/m², how much energy is incident on 10 m² area per second?)",
+      "options": {
+        "A": "14 kJ",
+        "B": "1.4 kJ",
+        "C": "140 kJ",
+        "D": "0.14 kJ"
+      },
+      "answer": "A",
+      "explanation": "प्रति सेकंड ऊर्जा = 1.4 kW/m² × 10 m² = 14 kJ।"
+    }
+  ]
+}
