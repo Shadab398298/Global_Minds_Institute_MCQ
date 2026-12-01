@@ -393,6 +393,92 @@ st.divider()
 
 is_author = author_login()
 
+
+
+# -----------------------------------------
+# STUDENT REGISTRATION & PAYMENT FORM
+# -----------------------------------------
+
+st.divider()
+
+st.markdown(
+    """
+    <div style="
+        text-align:center;
+        padding:18px;
+        border-radius:12px;
+        background-color:#f0f4ff;
+    ">
+        <h2 style="color:#173b75;">
+            VIGYAN DRISHTI – 1600 MCQ
+        </h2>
+        <h3 style="color:#15803d;">
+            केवल ₹50 में आजीवन पहुँच (Lifetime Access)
+        </h3>
+        <p style="font-size:17px;">
+            भौतिक विज्ञान (Physics), रसायन विज्ञान (Chemistry)
+            और जीव विज्ञान (Biology) के 1600 MCQ का लाभ उठाएँ।
+        </p>
+    </div>
+    """,
+    unsafe_allow_html=True
+)
+
+st.subheader("📝 विद्यार्थी पंजीकरण एवं भुगतान (Student Registration & Payment)")
+
+with st.form("student_registration_form"):
+
+    student_name = st.text_input(
+        "विद्यार्थी का पूरा नाम (Full Student Name)",
+        placeholder="अपना पूरा नाम लिखें (Enter Your Full Name)"
+    )
+
+    student_mobile = st.text_input(
+        "मोबाइल नंबर (Mobile Number)",
+        placeholder="10 अंकों का मोबाइल नंबर लिखें (Enter 10-Digit Mobile Number)"
+    )
+
+    st.info(
+        "तीनों विषयों (All Three Subjects) के MCQ का "
+        "आजीवन Access (Lifetime Access) पाने के लिए "
+        "केवल एक बार ₹50 का भुगतान (One-Time Payment) करें।"
+    )
+
+
+    st.markdown("### 💳 भुगतान करें (Make Payment)")
+st.write("1600 MCQ का आजीवन Access पाने के लिए ₹50 का भुगतान करें।")
+
+qr_path = BASE_DIR / "payments" / "PhonePay.jpeg"
+
+if qr_path.exists():
+    st.image(str(qr_path), caption="PhonePe QR Code - Pay ₹50", width=280)
+else:
+    st.error("PhonePe QR Code नहीं मिला।")
+    
+    submitted = st.form_submit_button(
+        "पंजीकरण करें और भुगतान आगे बढ़ाएँ (Register & Continue to Payment)",
+        use_container_width=True
+    )
+
+    if submitted:
+
+        if not student_name.strip():
+            st.error("कृपया अपना नाम लिखें (Please Enter Your Name)।")
+
+        elif not student_mobile.isdigit() or len(student_mobile) != 10:
+            st.error("कृपया सही 10 अंकों का मोबाइल नंबर लिखें (Please Enter a Valid 10-Digit Mobile Number)।")
+
+        else:
+            st.success("पंजीकरण विवरण प्राप्त हुआ (Registration Details Received)।")
+            st.write("विद्यार्थी का नाम (Student Name):", student_name)
+            st.write("मोबाइल नंबर (Mobile Number):", student_mobile)
+            st.warning(
+                "अगले चरण (Next Step) में PhonePe QR Code "
+                "और भुगतान सत्यापन (Payment Verification) जोड़ेंगे।"
+            )
+
+
+
 if not is_author:
     st.warning("🔒 MCQ अभी Locked हैं।")
 
@@ -404,6 +490,14 @@ if not is_author:
     st.stop()
 
 st.success("✅ Author Access Granted — All Subjects Unlocked")
+
+
+
+
+
+
+
+
 
 # ---------------------------------
 # SELECTED SUBJECT AND CHAPTER
