@@ -263,8 +263,6 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-
-
 st.divider()
 
 
@@ -380,19 +378,13 @@ for subject in SUBJECTS:
                 )
 
 
-
-
-
-
 # ---------------------------------
 # AUTHOR ACCESS & MCQ LOCK
 # ---------------------------------
 
 st.divider()
 
-
 is_author = author_login()
-
 
 
 # -----------------------------------------
@@ -444,17 +436,6 @@ with st.form("student_registration_form"):
         "केवल एक बार ₹50 का भुगतान (One-Time Payment) करें।"
     )
 
-
-    st.markdown("### 💳 भुगतान करें (Make Payment)")
-st.write("1600 MCQ का आजीवन Access पाने के लिए ₹50 का भुगतान करें।")
-
-qr_path = BASE_DIR / "payments" / "PhonePay.jpeg"
-
-if qr_path.exists():
-    st.image(str(qr_path), caption="PhonePe QR Code - Pay ₹50", width=280)
-else:
-    st.error("PhonePe QR Code नहीं मिला।")
-    
     submitted = st.form_submit_button(
         "पंजीकरण करें और भुगतान आगे बढ़ाएँ (Register & Continue to Payment)",
         use_container_width=True
@@ -478,7 +459,6 @@ else:
             )
 
 
-
 if not is_author:
     st.warning("🔒 MCQ अभी Locked हैं।")
 
@@ -490,13 +470,6 @@ if not is_author:
     st.stop()
 
 st.success("✅ Author Access Granted — All Subjects Unlocked")
-
-
-
-
-
-
-
 
 
 # ---------------------------------
@@ -636,4 +609,3 @@ if answered == len(questions):
 # ---------------------------------
 
 st.caption(f"© Global Minds Institute | {SITE_DOMAIN}")
-
