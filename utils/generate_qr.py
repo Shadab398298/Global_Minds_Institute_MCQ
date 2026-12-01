@@ -1,4 +1,5 @@
 
+
 import json
 from pathlib import Path
 from urllib.parse import urlencode
@@ -96,3 +97,5 @@ else:
     print("QR Code Generated Successfully!")
     print(f"QR Image: {output_file}")
     print(f"URL: {url}")
+
+

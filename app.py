@@ -1,7 +1,9 @@
+
 import base64
 import json
 from pathlib import Path
 import streamlit as st
+from utils.auth import author_login
 
 st.set_page_config(
     page_title="Global Minds Institute MCQ",
@@ -260,6 +262,14 @@ st.markdown(
     unsafe_allow_html=True
 )
 
+
+
+# ---------------------------------
+# AUTHOR ACCESS & MCQ LOCK
+# ---------------------------------
+
+
+
 st.divider()
 
 
@@ -374,6 +384,28 @@ for subject in SUBJECTS:
                     f"⚠️ {len(invalid_by_subject[subject])} JSON file(s) खाली या invalid हैं।"
                 )
 
+
+# ---------------------------------
+# AUTHOR ACCESS & MCQ LOCK
+# ---------------------------------
+
+st.divider()
+
+st.subheader("🔐 Author Access")
+
+is_author = author_login()
+
+if not is_author:
+    st.warning("🔒 MCQ अभी Locked हैं।")
+
+    st.info(
+        "तीनों Subjects के MCQ देखने के लिए "
+        "Author Password से Login करें।"
+    )
+
+    st.stop()
+
+st.success("✅ Author Access Granted — All Subjects Unlocked")
 
 # ---------------------------------
 # SELECTED SUBJECT AND CHAPTER
@@ -512,3 +544,4 @@ if answered == len(questions):
 # ---------------------------------
 
 st.caption(f"© Global Minds Institute | {SITE_DOMAIN}")
+
