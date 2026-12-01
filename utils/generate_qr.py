@@ -1,8 +1,5 @@
 
-
-import json
 from pathlib import Path
-from urllib.parse import urlencode
 import qrcode
 from PIL import Image, ImageDraw, ImageFont
 
@@ -11,91 +8,68 @@ BASE_URL = "https://global-minds-mcq.streamlit.app"
 
 # Project folders
 ROOT = Path(__file__).resolve().parent.parent
-DATA_DIR = ROOT / "data"
 QR_DIR = ROOT / "qr_codes"
 
-# Selected Subject and Chapter
-SUBJECT = "Biology"
-CHAPTER_ID = "chapter_05"
+# Common QR URL for all three subjects
+url = BASE_URL
 
-# Chapter title
-CHAPTER_TITLE = "Our Environment"
+# Generate QR Code
+qr = qrcode.QRCode(
+    error_correction=qrcode.constants.ERROR_CORRECT_H,
+    box_size=12,
+    border=4
+)
 
-# JSON file path
-json_file = DATA_DIR / SUBJECT / f"{CHAPTER_ID}.json"
-if not json_file.exists():
-    print(f"Error: {json_file} not found!")
+qr.add_data(url)
+qr.make(fit=True)
 
-else:
-    with json_file.open(encoding="utf-8") as f:
-        chapter = json.load(f)
+qr_image = qr.make_image(
+    fill_color="black",
+    back_color="white"
+).convert("RGB")
 
-    query = urlencode({
-        "subject": SUBJECT,
-        "chapter": CHAPTER_ID
-    })
+# Create space for title below QR
+width, height = qr_image.size
+extra_height = 200
 
-    url = f"{BASE_URL}/?{query}"
+final_image = Image.new(
+    "RGB",
+    (width, height + extra_height),
+    "white"
+)
 
-    # Generate QR Code
-    qr = qrcode.QRCode(
-        error_correction=qrcode.constants.ERROR_CORRECT_H,
-        box_size=12,
-        border=4
-    )
+final_image.paste(qr_image, (0, 0))
 
-    qr.add_data(url)
-    qr.make(fit=True)
+draw = ImageDraw.Draw(final_image)
 
-    qr_image = qr.make_image(
-        fill_color="black",
-        back_color="white"
-    ).convert("RGB")
+# Fonts
+try:
+    font_subject = ImageFont.truetype("arial.ttf", 26)
+    font_chapter = ImageFont.truetype("arial.ttf", 22)
+    font_title = ImageFont.truetype("arial.ttf", 18)
+except OSError:
+    font_subject = ImageFont.load_default()
+    font_chapter = ImageFont.load_default()
+    font_title = ImageFont.load_default()
 
-    # Create space for title below QR
-    width, height = qr_image.size
-    extra_height = 180
+# Centered text
+def draw_centered(text, y, font):
+    bbox = draw.textbbox((0, 0), text, font=font)
+    text_width = bbox[2] - bbox[0]
+    x = (width - text_width) // 2
+    draw.text((x, y), text, fill="black", font=font)
 
-    final_image = Image.new(
-        "RGB",
-        (width, height + extra_height),
-        "white"
-    )
+draw_centered("VIGYAN DRISHTI", height + 10, font_subject)
+draw_centered("1600 MCQ", height + 55, font_chapter)
+draw_centered("PHYSICS | CHEMISTRY | BIOLOGY", height + 100, font_title)
+draw_centered("There are 100 MCQs in every chapter", height + 140, font_title)
 
-    final_image.paste(qr_image, (0, 0))
+# Save Common QR Code
+QR_DIR.mkdir(parents=True, exist_ok=True)
 
-    draw = ImageDraw.Draw(final_image)
+output_file = QR_DIR / "Vigyan_Drishti_1600_MCQ.png"
+final_image.save(output_file)
 
-    # Fonts
-    try:
-        font_subject = ImageFont.truetype("arial.ttf", 24)
-        font_chapter = ImageFont.truetype("arial.ttf", 22)
-        font_title = ImageFont.truetype("arial.ttf", 20)
-    except OSError:
-        font_subject = ImageFont.load_default()
-        font_chapter = ImageFont.load_default()
-        font_title = ImageFont.load_default()
-
-    # Centered text
-    def draw_centered(text, y, font):
-        bbox = draw.textbbox((0, 0), text, font=font)
-        text_width = bbox[2] - bbox[0]
-        x = (width - text_width) // 2
-        draw.text((x, y), text, fill="black", font=font)
-
-    draw_centered("GLOBAL MINDS INSTITUTE", height + 10, font_subject)
-    draw_centered("BIOLOGY - CHAPTER 05", height + 55, font_chapter)
-    draw_centered(CHAPTER_TITLE, height + 100, font_title)
-
-    # Save QR Code
-    output_dir = QR_DIR / SUBJECT
-    output_dir.mkdir(parents=True, exist_ok=True)
-
-    output_file = output_dir / f"{CHAPTER_ID}.png"
-    final_image.save(output_file)
-
-    print("QR Code Generated Successfully!")
-    print(f"QR Image: {output_file}")
-    print(f"URL: {url}")
-
-
+print("Common QR Code Generated Successfully!")
+print(f"QR Image: {output_file}")
+print(f"Website URL: {url}")
