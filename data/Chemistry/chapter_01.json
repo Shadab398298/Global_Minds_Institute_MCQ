@@ -1,0 +1,1310 @@
+{
+  "subject": "Chemistry",
+  "chapter_id": "chapter_01",
+  "chapter_title": "रासायनिक अभिक्रियाएँ एवं समीकरण (CHEMICAL REACTIONS AND EQUATIONS)",
+  "total_questions": 100,
+  "theory_questions": 60,
+  "numerical_questions": 40,
+  "questions": [
+    {
+      "id": 1,
+      "type": "theory",
+      "question": "रासायनिक अभिक्रिया में भाग लेने वाले पदार्थ क्या कहलाते हैं? (What are the substances taking part in a chemical reaction called?)",
+      "options": {
+        "A": "उत्पाद (Products)",
+        "B": "अभिकारक (Reactants)",
+        "C": "उत्प्रेरक (Catalysts)",
+        "D": "अवक्षेप (Precipitates)"
+      },
+      "answer": "B",
+      "explanation": "रासायनिक अभिक्रिया में भाग लेने वाले पदार्थ अभिकारक (reactants) कहलाते हैं।"
+    },
+    {
+      "id": 2,
+      "type": "theory",
+      "question": "रासायनिक अभिक्रिया के फलस्वरूप बनने वाले नए पदार्थ क्या कहलाते हैं? (What are the new substances formed as a result of a chemical reaction called?)",
+      "options": {
+        "A": "अभिकारक (Reactants)",
+        "B": "उत्पाद (Products)",
+        "C": "मोल (Moles)",
+        "D": "इलेक्ट्रोड (Electrodes)"
+      },
+      "answer": "B",
+      "explanation": "रासायनिक अभिक्रिया के फलस्वरूप बनने वाले नए पदार्थ उत्पाद (products) कहलाते हैं।"
+    },
+    {
+      "id": 3,
+      "type": "theory",
+      "question": "मैग्नीशियम रिबन को वायु में जलाने से पहले सैंड पेपर (रेगमाल) से क्यों साफ किया जाता है? (Why is a magnesium ribbon cleaned with sand paper before burning in air?)",
+      "options": {
+        "A": "उसका रंग बदलने के लिए",
+        "B": "सतह पर जमी मैग्नीशियम ऑक्साइड की परत हटाने के लिए",
+        "C": "उसका भार बढ़ाने के लिए",
+        "D": "उसे ठंडा करने के लिए"
+      },
+      "answer": "B",
+      "explanation": "नम वायु में मैग्नीशियम की सतह पर मैग्नीशियम ऑक्साइड की परत जम जाती है, जिसे हटाने के लिए सैंड पेपर से साफ किया जाता है।"
+    },
+    {
+      "id": 4,
+      "type": "theory",
+      "question": "मैग्नीशियम रिबन वायु में किस प्रकार की ज्वाला के साथ जलता है? (With what type of flame does a magnesium ribbon burn in air?)",
+      "options": {
+        "A": "लाल ज्वाला",
+        "B": "चकाचौंध श्वेत ज्वाला",
+        "C": "नीली ज्वाला",
+        "D": "हरी ज्वाला"
+      },
+      "answer": "B",
+      "explanation": "मैग्नीशियम का फीता चकाचौंध श्वेत ज्वाला के साथ जलता है और सफेद चूर्ण (MgO) बनाता है।"
+    },
+    {
+      "id": 5,
+      "type": "theory",
+      "question": "लेड नाइट्रेट [Pb(NO₃)₂] और पोटैशियम आयोडाइड [KI] के विलयन मिलाने पर किस रंग का अवक्षेप बनता है? (What is the colour of the precipitate formed on mixing lead nitrate and potassium iodide solutions?)",
+      "options": {
+        "A": "सफेद (White)",
+        "B": "पीला (Yellow)",
+        "C": "काला (Black)",
+        "D": "हरा (Green)"
+      },
+      "answer": "B",
+      "explanation": "दोनों रंगहीन विलयन मिलाने पर लेड आयोडाइड (PbI₂) का पीला अवक्षेप बनता है।"
+    },
+    {
+      "id": 6,
+      "type": "theory",
+      "question": "बेरियम क्लोराइड (BaCl₂) और तनु सल्फ्यूरिक अम्ल (H₂SO₄) की अभिक्रिया से किसका श्वेत अवक्षेप बनता है? (Which white precipitate is formed by the reaction of barium chloride and dilute sulphuric acid?)",
+      "options": {
+        "A": "बेरियम सल्फेट (BaSO₄)",
+        "B": "लेड आयोडाइड (PbI₂)",
+        "C": "कॉपर ऑक्साइड (CuO)",
+        "D": "आयरन सल्फेट (FeSO₄)"
+      },
+      "answer": "A",
+      "explanation": "BaCl₂ और तनु H₂SO₄ की अभिक्रिया से बेरियम सल्फेट (BaSO₄) का श्वेत अवक्षेप बनता है।"
+    },
+    {
+      "id": 7,
+      "type": "theory",
+      "question": "दानेदार जिंक पर तनु H₂SO₄ या तनु HCl डालने पर कौन-सी गैस निकलती है? (Which gas is evolved when dilute H₂SO₄ or dilute HCl is added to zinc granules?)",
+      "options": {
+        "A": "ऑक्सीजन (O₂)",
+        "B": "हाइड्रोजन (H₂)",
+        "C": "नाइट्रोजन (N₂)",
+        "D": "क्लोरीन (Cl₂)"
+      },
+      "answer": "B",
+      "explanation": "जिंक और तनु अम्ल की अभिक्रिया से हाइड्रोजन (H₂) गैस के बुलबुले निकलते हैं।"
+    },
+    {
+      "id": 8,
+      "type": "theory",
+      "question": "संतुलित रासायनिक समीकरण किस नियम पर आधारित होता है? (On which law is a balanced chemical equation based?)",
+      "options": {
+        "A": "द्रव्यमान संरक्षण का नियम (Law of conservation of mass)",
+        "B": "ओम का नियम",
+        "C": "पास्कल का नियम",
+        "D": "न्यूटन के गति नियम"
+      },
+      "answer": "A",
+      "explanation": "संतुलित रासायनिक समीकरण द्रव्यमान संरक्षण के नियम पर आधारित है, जिसके अनुसार अभिक्रिया में द्रव्यमान न बनता है, न नष्ट होता है।"
+    },
+    {
+      "id": 9,
+      "type": "theory",
+      "question": "रासायनिक सूत्रों से बना प्रारंभिक असंतुलित समीकरण क्या कहलाता है? (What is the initial unbalanced equation written using chemical formulas called?)",
+      "options": {
+        "A": "कंकाली समीकरण (Skeletal equation)",
+        "B": "तापीय समीकरण",
+        "C": "उदासीन समीकरण",
+        "D": "रेडॉक्स समीकरण"
+      },
+      "answer": "A",
+      "explanation": "शब्द समीकरण में सूत्र लगाने पर कंकाली (असंतुलित) समीकरण बनता है।"
+    },
+    {
+      "id": 10,
+      "type": "theory",
+      "question": "रासायनिक समीकरण को संतुलित करने की प्रमुख विधियाँ कौन-सी हैं? (What are the main methods of balancing a chemical equation?)",
+      "options": {
+        "A": "अनुमान विधि (Hit-and-trial) और बीजगणितीय विधि (Algebraic method)",
+        "B": "आसवन और वाष्पीकरण",
+        "C": "चुम्बकीय और गुरुत्वीय विधि",
+        "D": "डोपिंग और क्रिस्टलीकरण"
+      },
+      "answer": "A",
+      "explanation": "रासायनिक समीकरण संतुलित करने की दो विधियाँ हैं: अनुमान विधि और बीजगणितीय विधि।"
+    },
+    {
+      "id": 11,
+      "type": "theory",
+      "question": "रासायनिक समीकरण में '(aq)' संकेत किस भौतिक अवस्था को दर्शाता है? (Which physical state is indicated by '(aq)' in a chemical equation?)",
+      "options": {
+        "A": "ठोस",
+        "B": "द्रव",
+        "C": "गैस",
+        "D": "जलीय विलयन (Aqueous solution)"
+      },
+      "answer": "D",
+      "explanation": "भौतिक अवस्था के संकेतों में (s) ठोस, (l) द्रव, (g) गैस और (aq) जलीय विलयन को दर्शाता है।"
+    },
+    {
+      "id": 12,
+      "type": "theory",
+      "question": "अवक्षेप बनने वाली अभिक्रिया को क्या कहते हैं? (A reaction in which a precipitate is formed is called what?)",
+      "options": {
+        "A": "अवक्षेपण अभिक्रिया (Precipitation reaction)",
+        "B": "प्रकाश वियोजन",
+        "C": "उदासीनीकरण",
+        "D": "विकृतगंधिता"
+      },
+      "answer": "A",
+      "explanation": "जिस रासायनिक अभिक्रिया में अवक्षेप का निर्माण होता है, उसे अवक्षेपण अभिक्रिया कहते हैं।"
+    },
+    {
+      "id": 13,
+      "type": "theory",
+      "question": "रासायनिक अभिक्रियाओं के कितने मुख्य प्रकार अध्याय में बताए गए हैं? (How many main types of chemical reactions are given in the chapter?)",
+      "options": {
+        "A": "दो",
+        "B": "तीन",
+        "C": "पाँच",
+        "D": "आठ"
+      },
+      "answer": "C",
+      "explanation": "रासायनिक अभिक्रियाएँ मुख्यतः पाँच प्रकार की होती हैं: संयोजन, वियोजन, विस्थापन, द्वि-विस्थापन और उपचयन-अपचयन।"
+    },
+    {
+      "id": 14,
+      "type": "theory",
+      "question": "जब दो या दो से अधिक पदार्थ मिलकर एक नया पदार्थ बनाते हैं, तो उसे कौन-सी अभिक्रिया कहते हैं? (When two or more substances combine to form a new substance, what is it called?)",
+      "options": {
+        "A": "संयोजन अभिक्रिया (Combination reaction)",
+        "B": "वियोजन अभिक्रिया",
+        "C": "विस्थापन अभिक्रिया",
+        "D": "अपचयन अभिक्रिया"
+      },
+      "answer": "A",
+      "explanation": "जब दो या दो से अधिक पदार्थ मिलकर एक नए पदार्थ का निर्माण करते हैं, तो उसे संयोजन अभिक्रिया कहते हैं।"
+    },
+    {
+      "id": 15,
+      "type": "theory",
+      "question": "सफेदी करने के लिए किस पदार्थ का उपयोग किया जाता है? (Which substance is used for whitewashing?)",
+      "options": {
+        "A": "कैल्शियम ऑक्साइड (CaO) / बुझा चूना Ca(OH)₂",
+        "B": "सोडियम क्लोराइड",
+        "C": "कॉपर सल्फेट",
+        "D": "जिंक सल्फेट"
+      },
+      "answer": "A",
+      "explanation": "सफेदी करने के लिए बिना बुझा चूना (CaO) जल से क्रिया करके बुझा चूना Ca(OH)₂ बनाता है और वायु की CO₂ से CaCO₃ की चमकदार परत बनाता है।"
+    },
+    {
+      "id": 16,
+      "type": "theory",
+      "question": "संगमरमर का रासायनिक सूत्र क्या है? (What is the chemical formula of marble?)",
+      "options": {
+        "A": "CaCO₃",
+        "B": "CaO",
+        "C": "NaCl",
+        "D": "FeSO₄"
+      },
+      "answer": "A",
+      "explanation": "संगमरमर (कैल्शियम कार्बोनेट) का रासायनिक सूत्र CaCO₃ होता है।"
+    },
+    {
+      "id": 17,
+      "type": "theory",
+      "question": "श्वसन किस प्रकार की रासायनिक अभिक्रिया है? (What type of chemical reaction is respiration?)",
+      "options": {
+        "A": "ऊष्माक्षेपी अभिक्रिया (Exothermic reaction)",
+        "B": "ऊष्माशोषी अभिक्रिया",
+        "C": "प्रकाश वियोजन",
+        "D": "केवल अवक्षेपण"
+      },
+      "answer": "A",
+      "explanation": "श्वसन (C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ऊर्जा) में ऊर्जा निकलती है, इसलिए यह ऊष्माक्षेपी अभिक्रिया है।"
+    },
+    {
+      "id": 18,
+      "type": "theory",
+      "question": "जब एक पदार्थ टूटकर दो या दो से अधिक पदार्थ बनाता है, तो उसे क्या कहते हैं? (When one substance breaks down into two or more substances, what is it called?)",
+      "options": {
+        "A": "वियोजन या अपघटन अभिक्रिया (Decomposition reaction)",
+        "B": "संयोजन अभिक्रिया",
+        "C": "उदासीनीकरण",
+        "D": "दहन"
+      },
+      "answer": "A",
+      "explanation": "जब एक पदार्थ टूटकर दो या दो से अधिक पदार्थों का निर्माण करता है, तो उसे वियोजन या अपघटन अभिक्रिया कहते हैं।"
+    },
+    {
+      "id": 19,
+      "type": "theory",
+      "question": "वियोजन अभिक्रिया कितने प्रकार की होती है? (How many types of decomposition reactions are there?)",
+      "options": {
+        "A": "दो",
+        "B": "तीन (ऊष्मीय, विद्युत और प्रकाश वियोजन)",
+        "C": "चार",
+        "D": "छः"
+      },
+      "answer": "B",
+      "explanation": "वियोजन तीन प्रकार का होता है: ऊष्मीय वियोजन, विद्युत वियोजन और प्रकाश वियोजन।"
+    },
+    {
+      "id": 20,
+      "type": "theory",
+      "question": "फेरस सल्फेट (FeSO₄) के हरे क्रिस्टल को गर्म करने पर कौन-सी गैसें निकलती हैं? (Which gases are evolved on heating green crystals of ferrous sulphate?)",
+      "options": {
+        "A": "SO₂ और SO₃",
+        "B": "H₂ और O₂",
+        "C": "Cl₂ और Br₂",
+        "D": "N₂ और NH₃"
+      },
+      "answer": "A",
+      "explanation": "2FeSO₄ को गर्म करने पर Fe₂O₃ (भूरा ठोस) तथा SO₂ और SO₃ गैसें बनती हैं।"
+    },
+    {
+      "id": 21,
+      "type": "theory",
+      "question": "लेड नाइट्रेट [Pb(NO₃)₂] को गर्म करने पर निकलने वाली भूरी गैस कौन-सी है? (Which brown gas is evolved on heating lead nitrate?)",
+      "options": {
+        "A": "NO₂ (नाइट्रोजन डाइऑक्साइड)",
+        "B": "H₂",
+        "C": "CO",
+        "D": "CH₄"
+      },
+      "answer": "A",
+      "explanation": "2Pb(NO₃)₂ को गर्म करने पर 2PbO + 4NO₂ + O₂ बनते हैं, जिसमें NO₂ भूरी गैस होती है।"
+    },
+    {
+      "id": 22,
+      "type": "theory",
+      "question": "जल के वैद्युत अपघटन में कैथोड (ऋण इलेक्ट्रोड) पर कौन-सी गैस एकत्रित होती है? (Which gas collects at the cathode during electrolysis of water?)",
+      "options": {
+        "A": "ऑक्सीजन",
+        "B": "हाइड्रोजन",
+        "C": "क्लोरीन",
+        "D": "ओजोन"
+      },
+      "answer": "B",
+      "explanation": "जल के वैद्युत अपघटन (2H₂O → 2H₂ + O₂) में कैथोड पर हाइड्रोजन तथा एनोड पर ऑक्सीजन एकत्रित होती है।"
+    },
+    {
+      "id": 23,
+      "type": "theory",
+      "question": "सूर्य के प्रकाश में सिल्वर क्लोराइड (AgCl) धूसर रंग का होकर क्या बनाता है? (In sunlight, silver chloride turns grey and forms what?)",
+      "options": {
+        "A": "सिल्वर धातु (Ag) और क्लोरीन (Cl₂)",
+        "B": "केवल सोडियम",
+        "C": "कॉपर ऑक्साइड",
+        "D": "बेरियम सल्फेट"
+      },
+      "answer": "A",
+      "explanation": "प्रकाश वियोजन से 2AgCl सूर्य के प्रकाश में 2Ag (धूसर सिल्वर धातु) और Cl₂ में टूटता है।"
+    },
+    {
+      "id": 24,
+      "type": "theory",
+      "question": "जिस रासायनिक अभिक्रिया में ऊर्जा का अवशोषण होता है, उसे क्या कहते हैं? (A chemical reaction in which energy is absorbed is called what?)",
+      "options": {
+        "A": "ऊष्माशोषी अभिक्रिया (Endothermic reaction)",
+        "B": "ऊष्माक्षेपी अभिक्रिया",
+        "C": "संक्षारण",
+        "D": "अवक्षेपण"
+      },
+      "answer": "A",
+      "explanation": "जिस रासायनिक अभिक्रिया में ऊर्जा का अवशोषण होता है, उसे ऊष्माशोषी अभिक्रिया कहते हैं।"
+    },
+    {
+      "id": 25,
+      "type": "theory",
+      "question": "जिस रासायनिक अभिक्रिया में ऊष्मा के परिवर्तन की जानकारी दी गई हो, उसे क्या कहते हैं? (A chemical reaction giving information about heat change is called what?)",
+      "options": {
+        "A": "ताप रासायनिक समीकरण (Thermochemical equation)",
+        "B": "कंकाली समीकरण",
+        "C": "आयनिक समीकरण",
+        "D": "संयोजन समीकरण"
+      },
+      "answer": "A",
+      "explanation": "वैसी रासायनिक अभिक्रिया जिसमें ऊष्मा के परिवर्तन से संबंधित जानकारी दी गई होती है, उसे ताप रासायनिक समीकरण कहते हैं।"
+    },
+    {
+      "id": 26,
+      "type": "theory",
+      "question": "लोहे की कील को कॉपर सल्फेट (CuSO₄) के नीले विलयन में डुबोने पर विलयन का रंग कैसा हो जाता है? (What happens to the colour of blue copper sulphate solution when an iron nail is dipped in it?)",
+      "options": {
+        "A": "हल्का हरा हो जाता है",
+        "B": "गहरा लाल हो जाता है",
+        "C": "काला हो जाता है",
+        "D": "कोई परिवर्तन नहीं होता"
+      },
+      "answer": "A",
+      "explanation": "Fe, Cu से अधिक क्रियाशील होने के कारण Cu को विस्थापित कर FeSO₄ बनाता है, जिससे नीला रंग हल्के हरे रंग में बदल जाता है।"
+    },
+    {
+      "id": 27,
+      "type": "theory",
+      "question": "धातुओं की क्रियाशीलता श्रेणी में ऊपर वाली धातु नीचे वाली धातु के साथ क्या करती है? (What does a metal higher in the reactivity series do with a metal lower in it?)",
+      "options": {
+        "A": "उसे उसके यौगिक के विलयन से विस्थापित करती है",
+        "B": "उससे विस्थापित होती है",
+        "C": "कोई अभिक्रिया नहीं करती",
+        "D": "उसे गैस बना देती है"
+      },
+      "answer": "A",
+      "explanation": "क्रियाशीलता श्रेणी में ऊपर वाली धातु नीचे वाली धातु को उसके यौगिक के विलयन से विस्थापित करती है।"
+    },
+    {
+      "id": 28,
+      "type": "theory",
+      "question": "जब दो यौगिक अपने आयनों (मूलकों) का आदान-प्रदान करके नए यौगिक बनाते हैं, तो उसे क्या कहते हैं? (When two compounds exchange ions to form new compounds, what is it called?)",
+      "options": {
+        "A": "द्वि-विस्थापन अभिक्रिया (Double displacement reaction)",
+        "B": "प्रकाश वियोजन",
+        "C": "दहन",
+        "D": "संक्षारण"
+      },
+      "answer": "A",
+      "explanation": "दो यौगिकों द्वारा आयनों/मूलकों के आदान-प्रदान से नए यौगिक बनने की क्रिया द्वि-विस्थापन अभिक्रिया कहलाती है।"
+    },
+    {
+      "id": 29,
+      "type": "theory",
+      "question": "अम्ल और क्षार के बीच होने वाली द्वि-विस्थापन अभिक्रिया को क्या कहते हैं? (A double displacement reaction between an acid and a base is called what?)",
+      "options": {
+        "A": "उदासीनीकरण अभिक्रिया (Neutralisation reaction)",
+        "B": "अपघटन अभिक्रिया",
+        "C": "विकृतगंधिता",
+        "D": "ऊष्मीय वियोजन"
+      },
+      "answer": "A",
+      "explanation": "जब द्वि-विस्थापन अभिक्रिया अम्ल एवं क्षार के बीच होती है (जैसे HCl + NaOH → NaCl + H₂O), तब उसे उदासीनीकरण अभिक्रिया कहते हैं।"
+    },
+    {
+      "id": 30,
+      "type": "theory",
+      "question": "किसी पदार्थ में ऑक्सीजन की वृद्धि या हाइड्रोजन का ह्रास क्या कहलाता है? (Addition of oxygen or loss of hydrogen in a substance is called what?)",
+      "options": {
+        "A": "उपचयन (Oxidation)",
+        "B": "अपचयन (Reduction)",
+        "C": "अवक्षेपण",
+        "D": "उदासीनीकरण"
+      },
+      "answer": "A",
+      "explanation": "ऑक्सीजन का योग (संयोग) या हाइड्रोजन का ह्रास उपचयन (Oxidation) कहलाता है।"
+    },
+    {
+      "id": 31,
+      "type": "theory",
+      "question": "किसी पदार्थ में हाइड्रोजन का योग या ऑक्सीजन का ह्रास क्या कहलाता है? (Addition of hydrogen or loss of oxygen in a substance is called what?)",
+      "options": {
+        "A": "उपचयन",
+        "B": "अपचयन (Reduction)",
+        "C": "दहन",
+        "D": "संक्षारण"
+      },
+      "answer": "B",
+      "explanation": "हाइड्रोजन का योग या ऑक्सीजन का ह्रास अपचयन (Reduction) कहलाता है।"
+    },
+    {
+      "id": 32,
+      "type": "theory",
+      "question": "कॉपर चूर्ण को वायु में गर्म करने पर उसका रंग लाल-भूरा से कैसा हो जाता है? (On heating copper powder in air, its colour changes from reddish-brown to what?)",
+      "options": {
+        "A": "काला (Black)",
+        "B": "पीला",
+        "C": "नीला",
+        "D": "सफेद"
+      },
+      "answer": "A",
+      "explanation": "2Cu + O₂ → 2CuO अभिक्रिया में कॉपर का उपचयन होता है और सतह लाल-भूरे से काली हो जाती है।"
+    },
+    {
+      "id": 33,
+      "type": "theory",
+      "question": "उपचयन और अपचयन अभिक्रियाएँ साथ-साथ होने पर क्या कहलाती हैं? (When oxidation and reduction occur together, what are they called?)",
+      "options": {
+        "A": "रेडॉक्स अभिक्रिया (Redox reaction)",
+        "B": "उदासीनीकरण",
+        "C": "वियोजन",
+        "D": "संयोजन"
+      },
+      "answer": "A",
+      "explanation": "उपचयन और अपचयन हमेशा साथ-साथ होते हैं, इसलिए इन्हें रेडॉक्स (Redox) अभिक्रिया कहते हैं।"
+    },
+    {
+      "id": 34,
+      "type": "theory",
+      "question": "CuO + H₂ → Cu + H₂O अभिक्रिया में कौन उपचयित और कौन अपचयित होता है? (In CuO + H₂ → Cu + H₂O, which is oxidised and which is reduced?)",
+      "options": {
+        "A": "H₂ उपचयित तथा CuO अपचयित",
+        "B": "CuO उपचयित तथा H₂ अपचयित",
+        "C": "दोनों उपचयित",
+        "D": "दोनों अपचयित"
+      },
+      "answer": "A",
+      "explanation": "H₂ में ऑक्सीजन जुड़कर H₂O बनता है (H₂ का उपचयन) और CuO से ऑक्सीजन हटकर Cu बनता है (CuO का अपचयन)।"
+    },
+    {
+      "id": 35,
+      "type": "theory",
+      "question": "निम्नलिखित में से कौन-सा पदार्थ उपचायक और अपचायक दोनों की तरह कार्य कर सकता है? (Which substance can act as both an oxidising and reducing agent?)",
+      "options": {
+        "A": "SO₂, H₂O₂, O₃, HNO₂",
+        "B": "केवल लोहे की कील",
+        "C": "केवल संगमरमर",
+        "D": "केवल बालू"
+      },
+      "answer": "A",
+      "explanation": "अध्याय के अनुसार SO₂, H₂O₂, O₃ और HNO₂ जैसे पदार्थ उपचायक एवं अपचायक दोनों जैसा कार्य करते हैं।"
+    },
+    {
+      "id": 36,
+      "type": "theory",
+      "question": "धातुओं का वायु, नमी या अम्ल के संपर्क में आकर खराब होना क्या कहलाता है? (Deterioration of metals due to air, moisture, or acid is called what?)",
+      "options": {
+        "A": "संक्षारण (Corrosion)",
+        "B": "विकृतगंधिता",
+        "C": "किण्वन",
+        "D": "आसवन"
+      },
+      "answer": "A",
+      "explanation": "संक्षारण वह रासायनिक प्रक्रिया है जिसमें धातुएँ वायु, नमी या अम्ल के संपर्क में आकर अवांछनीय पदार्थ बनाती हैं।"
+    },
+    {
+      "id": 37,
+      "type": "theory",
+      "question": "ताँबे और चाँदी पर संक्षारण से क्रमशः किस रंग की परत बनती है? (Corrosion forms layers of what colours on copper and silver respectively?)",
+      "options": {
+        "A": "ताँबे पर हरी और चाँदी पर काली परत",
+        "B": "ताँबे पर काली और चाँदी पर हरी परत",
+        "C": "दोनों पर लाल परत",
+        "D": "दोनों पर सफेद परत"
+      },
+      "answer": "A",
+      "explanation": "ताँबे पर हरी परत तथा चाँदी पर काली परत बनती है (जबकि लोहे पर लाल-भूरी जंग लगती है)।"
+    },
+    {
+      "id": 38,
+      "type": "theory",
+      "question": "वसा और तेल युक्त भोजन के उपचयन से अप्रिय गंध और स्वाद उत्पन्न होना क्या कहलाता है? (Unpleasant smell and taste due to oxidation of fat/oil food is called what?)",
+      "options": {
+        "A": "विकृतगंधिता (Rancidity)",
+        "B": "संक्षारण",
+        "C": "विस्थापन",
+        "D": "उदासीनीकरण"
+      },
+      "answer": "A",
+      "explanation": "वसा तथा तेल युक्त खाद्य पदार्थों में ऑक्सीकरण के कारण अप्रिय गंध और स्वाद उत्पन्न होना विकृतगंधिता कहलाता है।"
+    },
+    {
+      "id": 39,
+      "type": "theory",
+      "question": "चिप्स के पैकेट में विकृतगंधिता रोकने के लिए कौन-सी गैस भरी जाती है? (Which gas is filled in chips packets to prevent rancidity?)",
+      "options": {
+        "A": "नाइट्रोजन गैस (N₂)",
+        "B": "क्लोरीन गैस",
+        "C": "सल्फर डाइऑक्साइड",
+        "D": "कार्बन मोनोऑक्साइड"
+      },
+      "answer": "A",
+      "explanation": "चिप्स के पैकेट में ऑक्सीजन हटाकर नाइट्रोजन गैस भरी जाती है ताकि तेल/वसा का उपचयन न हो।"
+    },
+    {
+      "id": 40,
+      "type": "theory",
+      "question": "तेल एवं वसा युक्त खाद्य पदार्थों को बचाने के लिए प्रयुक्त प्रति-उपचायक (Antioxidants) कौन-से हैं? (Which antioxidants are used to protect oil and fat containing food?)",
+      "options": {
+        "A": "BHA और BHT",
+        "B": "AgCl और PbI₂",
+        "C": "CaO और FeSO₄",
+        "D": "Zn और Cu"
+      },
+      "answer": "A",
+      "explanation": "BHA (ब्यूटिलेटेड हाइड्रॉक्सी एनिसोल) और BHT (ब्यूटिलेटेड हाइड्रॉक्सी टॉलुइन) प्रति-उपचायक के रूप में उपयोग होते हैं।"
+    },
+    {
+      "id": 41,
+      "type": "theory",
+      "question": "दहन (Combustion) किस प्रकार की अभिक्रिया है? (What type of reaction is combustion?)",
+      "options": {
+        "A": "ऊष्माक्षेपी उपचयन अभिक्रिया",
+        "B": "ऊष्माशोषी वियोजन",
+        "C": "उदासीनीकरण",
+        "D": "अवक्षेपण"
+      },
+      "answer": "A",
+      "explanation": "पदार्थ जलने पर ऊष्मा और प्रकाश उत्पन्न करता है; दहन एक ऊष्माक्षेपी उपचयन अभिक्रिया है।"
+    },
+    {
+      "id": 42,
+      "type": "theory",
+      "question": "दहन के लिए आवश्यक शर्तों में कौन शामिल नहीं है? (Which of the following is not a required condition for combustion?)",
+      "options": {
+        "A": "दहनशील पदार्थ की उपस्थिति",
+        "B": "ऑक्सीजन या वायु की उपस्थिति",
+        "C": "ज्वलन ताप की प्राप्ति",
+        "D": "रंगहीन अवक्षेप का बनना"
+      },
+      "answer": "D",
+      "explanation": "दहन के लिए दहनशील पदार्थ, ऑक्सीजन/वायु और ज्वलन ताप की प्राप्ति आवश्यक हैं।"
+    },
+    {
+      "id": 43,
+      "type": "theory",
+      "question": "किसी ज्वलनशील पदार्थ के जलना शुरू करने के न्यूनतम ताप को क्या कहते हैं? (The minimum temperature at which a combustible substance starts burning is called what?)",
+      "options": {
+        "A": "ज्वलन ताप (Ignition temperature)",
+        "B": "गलनांक",
+        "C": "हिमांक",
+        "D": "अणुभार"
+      },
+      "answer": "A",
+      "explanation": "जिस न्यूनतम ताप पर पदार्थ जलना शुरू करता है, उसे उस पदार्थ का ज्वलन ताप कहते हैं।"
+    },
+    {
+      "id": 44,
+      "type": "theory",
+      "question": "मोमबत्ती की ज्वाला में अध्याय के अनुसार कितने क्षेत्र पाए जाते हैं? (How many zones are found in a candle flame according to the chapter?)",
+      "options": {
+        "A": "दो",
+        "B": "तीन",
+        "C": "चार (नीला, काला, दीप्त और अदीप्त)",
+        "D": "पाँच"
+      },
+      "answer": "C",
+      "explanation": "मोमबत्ती की ज्वाला में नीला, काला, दीप्त और अदीप्त क्षेत्र पाए जाते हैं।"
+    },
+    {
+      "id": 45,
+      "type": "theory",
+      "question": "LPG मुख्यतः किन गैसों का मिश्रण है और रिसाव पहचानने के लिए क्या मिलाया जाता है? (LPG is mainly a mixture of which gases and what is added to detect leakage?)",
+      "options": {
+        "A": "प्रोपेन व ब्यूटेन; एथाइल मरकैप्टन",
+        "B": "हाइड्रोजन व हीलियम; आयोडीन",
+        "C": "मीथेन व क्लोरीन; जिंक",
+        "D": "नाइट्रोजन व आर्गन; चूना"
+      },
+      "answer": "A",
+      "explanation": "LPG प्रोपेन और ब्यूटेन का मिश्रण है तथा इसके रिसाव की पहचान के लिए एथाइल मरकैप्टन मिलाई जाती है।"
+    },
+    {
+      "id": 46,
+      "type": "theory",
+      "question": "निम्नलिखित में से कौन-सा दहनशील पदार्थ नहीं है? (Which of the following is not a combustible substance?)",
+      "options": {
+        "A": "कार्बन",
+        "B": "सल्फर",
+        "C": "मैग्नीशियम",
+        "D": "ईंट या पत्थर"
+      },
+      "answer": "D",
+      "explanation": "ईंट, पत्थर, बालू और मिट्टी अदहनशील (अज्वलनशील) पदार्थ हैं, जबकि कार्बन, सल्फर और मैग्नीशियम दहनशील हैं।"
+    },
+    {
+      "id": 47,
+      "type": "theory",
+      "question": "रासायनिक अभिक्रिया के दौरान परमाणुओं के बारे में कौन-सा कथन सही है? (Which statement about atoms during a chemical reaction is correct?)",
+      "options": {
+        "A": "परमाणु नष्ट होते हैं",
+        "B": "परमाणु नष्ट नहीं होते; केवल पुराने बंध टूटते और नए बंध बनते हैं",
+        "C": "नए तत्व स्वतः बन जाते हैं",
+        "D": "अभिकारक नष्ट होकर गायब हो जाते हैं"
+      },
+      "answer": "B",
+      "explanation": "रासायनिक अभिक्रिया में परमाणु नष्ट नहीं होते, केवल पुराने बंध टूटते हैं और नए बंध बनते हैं।"
+    },
+    {
+      "id": 48,
+      "type": "theory",
+      "question": "निम्नलिखित में से कौन रासायनिक अभिक्रिया की पहचान (संकेत) है? (Which of the following is a sign of a chemical reaction?)",
+      "options": {
+        "A": "रंग/गंध में परिवर्तन",
+        "B": "गैस का विमुक्त होना",
+        "C": "अवक्षेप बनना व ताप में परिवर्तन",
+        "D": "उपरोक्त सभी"
+      },
+      "answer": "D",
+      "explanation": "अवस्था, रंग/गंध, ताप में परिवर्तन, अवक्षेप बनना और गैस निकलना—ये सभी रासायनिक अभिक्रिया के संकेत हैं।"
+    },
+    {
+      "id": 49,
+      "type": "theory",
+      "question": "सिल्वर नाइट्रेट के विलयन से सिल्वर प्राप्त करने के लिए किस धातु द्वारा विस्थापन किया जाता है? (Displacement by which metal is used to recover silver from silver nitrate solution?)",
+      "options": {
+        "A": "कॉपर धातु (Cu)",
+        "B": "सोना",
+        "C": "कार्बन",
+        "D": "सल्फर"
+      },
+      "answer": "A",
+      "explanation": "2AgNO₃(aq) + Cu(s) → 2Ag(s) + Cu(NO₃)₂(aq) में कॉपर सिल्वर को विस्थापित करता है।"
+    },
+    {
+      "id": 50,
+      "type": "theory",
+      "question": "निम्नलिखित में से कौन-सी संयोजन अभिक्रिया का उदाहरण है? (Which of the following is an example of a combination reaction?)",
+      "options": {
+        "A": "C + O₂ → CO₂",
+        "B": "CaCO₃ → CaO + CO₂",
+        "C": "Fe + CuSO₄ → FeSO₄ + Cu",
+        "D": "2AgCl → 2Ag + Cl₂"
+      },
+      "answer": "A",
+      "explanation": "C + O₂ → CO₂ में दो अभिकारक मिलकर एक उत्पाद बनाते हैं, अतः यह संयोजन अभिक्रिया है।"
+    },
+    {
+      "id": 51,
+      "type": "theory",
+      "question": "निम्नलिखित में से कौन-सी वियोजन अभिक्रिया का उदाहरण है? (Which of the following is an example of a decomposition reaction?)",
+      "options": {
+        "A": "CaCO₃ → CaO + CO₂",
+        "B": "2H₂ + O₂ → 2H₂O",
+        "C": "NaOH + HCl → NaCl + H₂O",
+        "D": "Zn + 2HCl → ZnCl₂ + H₂"
+      },
+      "answer": "A",
+      "explanation": "CaCO₃ टूटकर CaO और CO₂ बनाता है, इसलिए यह वियोजन अभिक्रिया है।"
+    },
+    {
+      "id": 52,
+      "type": "theory",
+      "question": "निम्नलिखित में से कौन-सी विस्थापन अभिक्रिया का उदाहरण है? (Which of the following is an example of a displacement reaction?)",
+      "options": {
+        "A": "Zn + CuSO₄ → ZnSO₄ + Cu",
+        "B": "2Mg + O₂ → 2MgO",
+        "C": "2H₂O → 2H₂ + O₂",
+        "D": "C + O₂ → CO₂"
+      },
+      "answer": "A",
+      "explanation": "Zn, Cu को विस्थापित कर ZnSO₄ और Cu बनाता है, अतः यह विस्थापन अभिक्रिया है।"
+    },
+    {
+      "id": 53,
+      "type": "theory",
+      "question": "BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq) किस प्रकार की अभिक्रिया है? (What type of reaction is BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq)?)",
+      "options": {
+        "A": "द्वि-विस्थापन एवं अवक्षेपण अभिक्रिया",
+        "B": "प्रकाश वियोजन",
+        "C": "दहन अभिक्रिया",
+        "D": "संक्षारण"
+      },
+      "answer": "A",
+      "explanation": "इसमें आयनों का आदान-प्रदान (द्वि-विस्थापन) होता है और BaSO₄ का सफेद अवक्षेप बनता है।"
+    },
+    {
+      "id": 54,
+      "type": "theory",
+      "question": "HCl + NaOH → NaCl + H₂O किस प्रकार की अभिक्रिया है? (What type of reaction is HCl + NaOH → NaCl + H₂O?)",
+      "options": {
+        "A": "उदासीनीकरण अभिक्रिया",
+        "B": "ऊष्मीय वियोजन",
+        "C": "प्रकाश वियोजन",
+        "D": "दहन"
+      },
+      "answer": "A",
+      "explanation": "अम्ल (HCl) और क्षार (NaOH) की अभिक्रिया से लवण (NaCl) व जल (H₂O) बनते हैं, इसे उदासीनीकरण कहते हैं।"
+    },
+    {
+      "id": 55,
+      "type": "theory",
+      "question": "संक्षारण से बचाव के लिए धातुओं पर क्या किया जाता है? (What is done on metals to prevent corrosion?)",
+      "options": {
+        "A": "पेंट करना, तेल या ग्रीस लगाना",
+        "B": "नम वायु में छोड़ना",
+        "C": "अम्ल में डुबोना",
+        "D": "गर्म करके खुला रखना"
+      },
+      "answer": "A",
+      "explanation": "धातु पर पेंट, तेल या ग्रीस लगाने से वह वायु और नमी के संपर्क में नहीं आती और संक्षारण से बचती है।"
+    },
+    {
+      "id": 56,
+      "type": "theory",
+      "question": "निम्नलिखित में से किस अभिक्रिया में हाइड्रोजन का योग हो रहा है? (In which reaction is addition of hydrogen taking place?)",
+      "options": {
+        "A": "N₂ + 3H₂ → 2NH₃",
+        "B": "2Cu + O₂ → 2CuO",
+        "C": "CaCO₃ → CaO + CO₂",
+        "D": "C + O₂ → CO₂"
+      },
+      "answer": "A",
+      "explanation": "N₂ + 3H₂ → 2NH₃ में नाइट्रोजन के साथ हाइड्रोजन का योग (अपचयन) हो रहा है।"
+    },
+    {
+      "id": 57,
+      "type": "theory",
+      "question": "निम्नलिखित में से किस अभिक्रिया में ऑक्सीजन का ह्रास (कमी) हो रहा है? (In which reaction is loss of oxygen taking place?)",
+      "options": {
+        "A": "CuO + H₂ → Cu + H₂O",
+        "B": "2Mg + O₂ → 2MgO",
+        "C": "S + O₂ → SO₂",
+        "D": "4Na + O₂ → 2Na₂O"
+      },
+      "answer": "A",
+      "explanation": "CuO + H₂ → Cu + H₂O में CuO ऑक्सीजन खोकर Cu में अपचयित होता है।"
+    },
+    {
+      "id": 58,
+      "type": "theory",
+      "question": "अध्याय में 'रेडॉक्स' का सही अर्थ क्या दिया गया है? (What is the meaning of 'Redox' given in the chapter?)",
+      "options": {
+        "A": "Reduction + Oxidation",
+        "B": "Reflection + Refraction",
+        "C": "Melting + Boiling",
+        "D": "Addition + Subtraction"
+      },
+      "answer": "A",
+      "explanation": "Reduction और Oxidation साथ-साथ होने के कारण इसे Redox अभिक्रिया कहते हैं।"
+    },
+    {
+      "id": 59,
+      "type": "theory",
+      "question": "समीकरण लिखते समय एक से अधिक अभिकारकों या उत्पादों के बीच किस चिह्न का उपयोग होता है? (Which sign is used between two or more reactants or products in an equation?)",
+      "options": {
+        "A": "+ चिह्न",
+        "B": "= चिह्न",
+        "C": "% चिह्न",
+        "D": "# चिह्न"
+      },
+      "answer": "A",
+      "explanation": "एक से अधिक पदार्थों के बीच (+) चिह्न लगाया जाता है और अभिकारक व उत्पाद के बीच तीर (→) लगाते हैं।"
+    },
+    {
+      "id": 60,
+      "type": "theory",
+      "question": "उत्क्रमणीय अभिक्रिया को दर्शाने के लिए अध्याय में किस चिह्न का उल्लेख है? (Which symbol is mentioned in the chapter for a reversible reaction?)",
+      "options": {
+        "A": "दोहरा तीर (⇌)",
+        "B": "सिंगल प्लस",
+        "C": "वृत्त",
+        "D": "वर्ग"
+      },
+      "answer": "A",
+      "explanation": "उत्क्रमणीय अभिक्रिया के लिए दोहरा तीर लगाया जाता है।"
+    },
+    {
+      "id": 61,
+      "type": "numerical",
+      "question": "समीकरण 2H₂ + O₂ → 2H₂O में 4 g हाइड्रोजन और 32 g ऑक्सीजन से जल की कितनी मात्रा बनेगी? (In 2H₂ + O₂ → 2H₂O, what mass of water is formed from 4 g H₂ and 32 g O₂?)",
+      "options": {
+        "A": "36 g",
+        "B": "28 g",
+        "C": "18 g",
+        "D": "64 g"
+      },
+      "answer": "A",
+      "explanation": "द्रव्यमान संरक्षण नियम के अनुसार 4 g H₂ + 32 g O₂ = 36 g जल बनता है।"
+    },
+    {
+      "id": 62,
+      "type": "numerical",
+      "question": "STP पर 1 मोल गैस का आयतन अध्याय के अनुसार कितना होता है? (What is the volume of 1 mole of gas at STP according to the chapter?)",
+      "options": {
+        "A": "22.4 लीटर",
+        "B": "10.0 लीटर",
+        "C": "44.8 लीटर",
+        "D": "2.24 लीटर"
+      },
+      "answer": "A",
+      "explanation": "अध्याय के अनुसार STP पर 1 मोल गैस का आयतन 22.4 लीटर होता है।"
+    },
+    {
+      "id": 63,
+      "type": "numerical",
+      "question": "अभिक्रिया 2H₂(g) + O₂(g) → 2H₂O(g) में 2 आयतन H₂ और 1 आयतन O₂ से जल (भाप) के कितने आयतन बनेंगे? (In 2H₂(g) + O₂(g) → 2H₂O(g), how many volumes of steam form from 2 volumes of H₂ and 1 volume of O₂?)",
+      "options": {
+        "A": "1 आयतन",
+        "B": "2 आयतन",
+        "C": "3 आयतन",
+        "D": "4 आयतन"
+      },
+      "answer": "B",
+      "explanation": "अभिक्रिया 2H₂ + O₂ → 2H₂O के अनुसार 2 आयतन H₂ और 1 आयतन O₂ से 2 आयतन जल (भाप) बनता है।"
+    },
+    {
+      "id": 64,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2Mg + O₂ → 2MgO में Mg और MgO के गुणांकों का योग कितना है? (In the balanced equation 2Mg + O₂ → 2MgO, what is the sum of coefficients of Mg and MgO?)",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": "B",
+      "explanation": "Mg का गुणांक 2 है और MgO का गुणांक 2 है; इनका योग 2 + 2 = 4 है।"
+    },
+    {
+      "id": 65,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 3Fe + 4H₂O → Fe₃O₄ + 4H₂ में Fe के कितने परमाणु H₂O के 4 अणुओं से क्रिया करते हैं? (In 3Fe + 4H₂O → Fe₃O₄ + 4H₂, how many Fe atoms react with 4 molecules of H₂O?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": "संतुलित समीकरण के अनुसार Fe के 3 परमाणु, 4H₂O के साथ अभिक्रिया करते हैं।"
+    },
+    {
+      "id": 66,
+      "type": "numerical",
+      "question": "संतुलित समीकरण N₂ + 3H₂ → 2NH₃ में N₂ के 1 अणु से NH₃ के कितने अणु बनते हैं? (In N₂ + 3H₂ → 2NH₃, how many molecules of NH₃ are formed from 1 molecule of N₂?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "6"
+      },
+      "answer": "B",
+      "explanation": "N₂ के 1 अणु और H₂ के 3 अणुओं से NH₃ के 2 अणु बनते हैं।"
+    },
+    {
+      "id": 67,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2K + 2H₂O → 2KOH + H₂ में K के 2 परमाणुओं से H₂ के कितने अणु बनते हैं? (In 2K + 2H₂O → 2KOH + H₂, how many molecules of H₂ are formed from 2 atoms of K?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "संतुलित समीकरण के अनुसार 2K के साथ अभिक्रिया से H₂ का 1 अणु बनता है।"
+    },
+    {
+      "id": 68,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 8NH₃ + 3Cl₂ → 6NH₄Cl + N₂ में Cl₂ के 3 अणुओं से N₂ के कितने अणु प्राप्त होते हैं? (In 8NH₃ + 3Cl₂ → 6NH₄Cl + N₂, how many molecules of N₂ are obtained from 3 molecules of Cl₂?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "6"
+      },
+      "answer": "A",
+      "explanation": "संतुलित समीकरण के अनुसार 8NH₃ + 3Cl₂ से 6NH₄Cl और N₂ का 1 अणु बनता है।"
+    },
+    {
+      "id": 69,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2H₂S + 3O₂ → 2H₂O + 2SO₂ में O₂ के 3 अणुओं से SO₂ के कितने अणु बनते हैं? (In 2H₂S + 3O₂ → 2H₂O + 2SO₂, how many molecules of SO₂ are formed from 3 molecules of O₂?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "2H₂S + 3O₂ से 2H₂O और 2SO₂ बनते हैं, अतः SO₂ के 2 अणु बनते हैं।"
+    },
+    {
+      "id": 70,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 3BaCl₂ + Al₂(SO₄)₃ → 3BaSO₄ + 2AlCl₃ में BaCl₂ के कितने सूत्र इकाई लगते हैं? (In 3BaCl₂ + Al₂(SO₄)₃ → 3BaSO₄ + 2AlCl₃, how many formula units of BaCl₂ are required?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "6"
+      },
+      "answer": "C",
+      "explanation": "संतुलित समीकरण में BaCl₂ के आगे गुणांक 3 है, इसलिए 3 इकाई लगते हैं।"
+    },
+    {
+      "id": 71,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2Al + 3CuCl₂ → 2AlCl₃ + 3Cu में Cu के कितने परमाणु मुक्त होते हैं? (In 2Al + 3CuCl₂ → 2AlCl₃ + 3Cu, how many Cu atoms are liberated?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "6"
+      },
+      "answer": "C",
+      "explanation": "2Al और 3CuCl₂ की अभिक्रिया से Cu के 3 परमाणु मुक्त होते हैं।"
+    },
+    {
+      "id": 72,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2AgNO₃(aq) + Cu(s) → 2Ag(s) + Cu(NO₃)₂(aq) में Cu के 1 परमाणु से Ag के कितने परमाणु बनते हैं? (In 2AgNO₃ + Cu → 2Ag + Cu(NO₃)₂, how many Ag atoms form per Cu atom?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "Cu के 1 परमाणु द्वारा AgNO₃ के 2 सूत्र इकाइयों से Ag के 2 परमाणु प्राप्त होते हैं।"
+    },
+    {
+      "id": 73,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 4Na(s) + O₂(g) → 2Na₂O(s) में O₂ के 1 अणु से Na₂O की कितनी इकाइयाँ बनती हैं? (In 4Na + O₂ → 2Na₂O, how many units of Na₂O are formed from 1 molecule of O₂?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "4",
+        "D": "6"
+      },
+      "answer": "B",
+      "explanation": "4Na और 1O₂ की अभिक्रिया से 2Na₂O बनता है।"
+    },
+    {
+      "id": 74,
+      "type": "numerical",
+      "question": "संतुलित समीकरण MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂ में HCl के कितने अणु प्रयुक्त होते हैं? (In MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂, how many molecules of HCl are used?)",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "6"
+      },
+      "answer": "C",
+      "explanation": "संतुलित समीकरण के अनुसार HCl के 4 अणु प्रयुक्त होते हैं।"
+    },
+    {
+      "id": 75,
+      "type": "numerical",
+      "question": "संतुलित समीकरण I₂ + H₂S → 2HI + S में HI के कितने अणु बनते हैं? (In I₂ + H₂S → 2HI + S, how many molecules of HI are formed?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "I₂ और H₂S की अभिक्रिया से 2HI और S बनते हैं।"
+    },
+    {
+      "id": 76,
+      "type": "numerical",
+      "question": "संतुलित समीकरण SO₂ + 2H₂S → 2H₂O + 3S में सल्फर (S) के कितने परमाणु बनते हैं? (In SO₂ + 2H₂S → 2H₂O + 3S, how many sulphur atoms are formed?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": "संतुलित समीकरण के अनुसार S के 3 परमाणु बनते हैं।"
+    },
+    {
+      "id": 77,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2MgO + C → 2Mg + CO₂ में Mg के कितने परमाणु प्राप्त होते हैं? (In 2MgO + C → 2Mg + CO₂, how many Mg atoms are obtained?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "2MgO और C की अभिक्रिया से Mg के 2 परमाणु और CO₂ का 1 अणु बनता है।"
+    },
+    {
+      "id": 78,
+      "type": "numerical",
+      "question": "यदि 36 g जल पूर्णतः अपघटित हो जाए और 32 g ऑक्सीजन मिले, तो हाइड्रोजन का द्रव्यमान क्या होगा? (If 36 g water decomposes completely giving 32 g oxygen, what is the mass of hydrogen?)",
+      "options": {
+        "A": "2 g",
+        "B": "4 g",
+        "C": "8 g",
+        "D": "16 g"
+      },
+      "answer": "B",
+      "explanation": "द्रव्यमान संरक्षण नियम से 36 g - 32 g = 4 g हाइड्रोजन प्राप्त होगा।"
+    },
+    {
+      "id": 79,
+      "type": "numerical",
+      "question": "जल के वैद्युत अपघटन (2H₂O → 2H₂ + O₂) में H₂ और O₂ के अणुओं की संख्या का अनुपात क्या है? (What is the ratio of number of H₂ molecules to O₂ molecules in 2H₂O → 2H₂ + O₂?)",
+      "options": {
+        "A": "1 : 2",
+        "B": "2 : 1",
+        "C": "1 : 1",
+        "D": "3 : 1"
+      },
+      "answer": "B",
+      "explanation": "समीकरण 2H₂O → 2H₂ + O₂ से H₂ के 2 अणु और O₂ का 1 अणु बनता है, अतः अनुपात 2 : 1 है।"
+    },
+    {
+      "id": 80,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2FeSO₄ → Fe₂O₃ + SO₂ + SO₃ में FeSO₄ के 2 सूत्र इकाइयों से Fe₂O₃ की कितनी इकाई बनती है? (In 2FeSO₄ → Fe₂O₃ + SO₂ + SO₃, how many units of Fe₂O₃ form from 2 units of FeSO₄?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "2FeSO₄ के वियोजन से Fe₂O₃ की 1 इकाई तथा SO₂ और SO₃ की 1-1 इकाई बनती है।"
+    },
+    {
+      "id": 81,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂ में NO₂ के कितने अणु बनते हैं? (In 2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂, how many molecules of NO₂ are formed?)",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": "B",
+      "explanation": "2Pb(NO₃)₂ के ऊष्मीय वियोजन से 2PbO, 4NO₂ तथा O₂ बनते हैं।"
+    },
+    {
+      "id": 82,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2AgCl → 2Ag + Cl₂ में AgCl के 2 अणुओं से Ag के कितने परमाणु बनते हैं? (In 2AgCl → 2Ag + Cl₂, how many Ag atoms form from 2 molecules of AgCl?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "2AgCl के प्रकाश वियोजन से Ag के 2 परमाणु और Cl₂ का 1 अणु बनता है।"
+    },
+    {
+      "id": 83,
+      "type": "numerical",
+      "question": "संतुलित समीकरण Ba(OH)₂·8H₂O + 2NH₄Cl → BaCl₂ + 2NH₃ + 10H₂O में जल (H₂O) के कितने अणु बनते हैं? (In Ba(OH)₂·8H₂O + 2NH₄Cl → BaCl₂ + 2NH₃ + 10H₂O, how many water molecules are formed?)",
+      "options": {
+        "A": "2",
+        "B": "8",
+        "C": "10",
+        "D": "12"
+      },
+      "answer": "C",
+      "explanation": "संतुलित समीकरण के दाएँ पक्ष में 10H₂O लिखा है, इसलिए जल के 10 अणु बनते हैं।"
+    },
+    {
+      "id": 84,
+      "type": "numerical",
+      "question": "संतुलित समीकरण Pb(NO₃)₂ + 2KI → 2KNO₃ + PbI₂ में KI के कितने सूत्र इकाई लगते हैं? (In Pb(NO₃)₂ + 2KI → 2KNO₃ + PbI₂, how many formula units of KI are needed?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "Pb(NO₃)₂ के 1 इकाई के साथ KI की 2 इकाइयाँ अभिक्रिया करती हैं।"
+    },
+    {
+      "id": 85,
+      "type": "numerical",
+      "question": "संतुलित समीकरण Zn + 2HCl → ZnCl₂ + H₂ में Zn के 1 परमाणु से HCl के कितने अणु अभिक्रिया करते हैं? (In Zn + 2HCl → ZnCl₂ + H₂, how many HCl molecules react with 1 Zn atom?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "Zn के 1 परमाणु के साथ HCl के 2 अणु अभिक्रिया करके ZnCl₂ और H₂ बनाते हैं।"
+    },
+    {
+      "id": 86,
+      "type": "numerical",
+      "question": "संतुलित समीकरण H₂ + Cl₂ → 2HCl में H₂ के 1 अणु और Cl₂ के 1 अणु से HCl के कितने अणु बनते हैं? (In H₂ + Cl₂ → 2HCl, how many HCl molecules form from 1 H₂ and 1 Cl₂ molecule?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "H₂ और Cl₂ के 1-1 अणु से HCl के 2 अणु बनते हैं।"
+    },
+    {
+      "id": 87,
+      "type": "numerical",
+      "question": "संतुलित समीकरण Zn + 2AgNO₃ → Zn(NO₃)₂ + 2Ag में Ag के कितने परमाणु बनते हैं? (In Zn + 2AgNO₃ → Zn(NO₃)₂ + 2Ag, how many Ag atoms are formed?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "Zn के 1 परमाणु द्वारा 2AgNO₃ से Ag के 2 परमाणु विस्थापित होते हैं।"
+    },
+    {
+      "id": 88,
+      "type": "numerical",
+      "question": "संतुलित समीकरण BaCl₂ + K₂SO₄ → BaSO₄ + 2KCl में KCl के कितने सूत्र इकाई बनते हैं? (In BaCl₂ + K₂SO₄ → BaSO₄ + 2KCl, how many KCl formula units are formed?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "संतुलित समीकरण के अनुसार KCl की 2 सूत्र इकाइयाँ बनती हैं।"
+    },
+    {
+      "id": 89,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 4NH₃ + 3O₂ → 2N₂ + 6H₂O में NH₃ के 4 अणुओं से जल (H₂O) के कितने अणु बनते हैं? (In 4NH₃ + 3O₂ → 2N₂ + 6H₂O, how many H₂O molecules form from 4 NH₃ molecules?)",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": "C",
+      "explanation": "4NH₃ और 3O₂ के उपचयन से 2N₂ तथा 6H₂O बनते हैं।"
+    },
+    {
+      "id": 90,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 4NH₃ + 3O₂ → 2N₂ + 6H₂O में N₂ के कितने अणु बनते हैं? (In 4NH₃ + 3O₂ → 2N₂ + 6H₂O, how many N₂ molecules are formed?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "संतुलित समीकरण के अनुसार N₂ के 2 अणु बनते हैं।"
+    },
+    {
+      "id": 91,
+      "type": "numerical",
+      "question": "यदि किसी ऊष्माशोषी अभिक्रिया में उत्पादों की कुल ऊर्जा अभिकारकों से 120 kJ अधिक है, तो अवशोषित ऊर्जा कितनी होगी? (If total energy of products is 120 kJ more than reactants in an endothermic reaction, what is the absorbed energy?)",
+      "options": {
+        "A": "120 kJ",
+        "B": "60 kJ",
+        "C": "240 kJ",
+        "D": "0 kJ"
+      },
+      "answer": "A",
+      "explanation": "ऊष्माशोषी अभिक्रिया में ऊर्जा अवशोषित होती है, अतः अवशोषित ऊर्जा 120 kJ है।"
+    },
+    {
+      "id": 92,
+      "type": "numerical",
+      "question": "यदि किसी ऊष्माक्षेपी अभिक्रिया में 250 kJ ऊष्मा मुक्त होती है, तो ऊष्मा परिवर्तन को किस रूप में लिखा जाएगा? (If 250 kJ heat is released in an exothermic reaction, how is heat change represented?)",
+      "options": {
+        "A": "+ 250 kJ ऊष्मा (उत्पाद की ओर)",
+        "B": "- 250 kJ ऊष्मा (उत्पाद की ओर)",
+        "C": "0 kJ",
+        "D": "अपरिवर्तित"
+      },
+      "answer": "A",
+      "explanation": "अध्याय के अनुसार ऊष्माक्षेपी अभिक्रिया में उत्पाद के साथ '+ ऊष्मा' लिखा जाता है।"
+    },
+    {
+      "id": 93,
+      "type": "numerical",
+      "question": "असंतुलित समीकरण Fe + H₂O → Fe₃O₄ + H₂ को संतुलित करने पर बाएँ पक्ष में Fe का गुणांक क्या होगा? (On balancing Fe + H₂O → Fe₃O₄ + H₂, what is the coefficient of Fe on the left side?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": "Fe₃O₄ में Fe के 3 परमाणु हैं, अतः संतुलित करने पर बाएँ पक्ष में 3Fe होता है।"
+    },
+    {
+      "id": 94,
+      "type": "numerical",
+      "question": "असंतुलित समीकरण Fe + H₂O → Fe₃O₄ + H₂ को संतुलित करने पर H₂O का गुणांक क्या होगा? (On balancing Fe + H₂O → Fe₃O₄ + H₂, what is the coefficient of H₂O?)",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "C",
+      "explanation": "Fe₃O₄ में 4 ऑक्सीजन परमाणु हैं, इसलिए संतुलित करने पर 4H₂O (और 4H₂) आता है।"
+    },
+    {
+      "id": 95,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2Na + 2H₂O → 2NaOH + H₂ में Na के कितने परमाणु जल से अभिक्रिया करते हैं? (In 2Na + 2H₂O → 2NaOH + H₂, how many Na atoms react with water?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "संतुलित समीकरण के अनुसार Na के 2 परमाणु जल के 2 अणुओं से क्रिया करते हैं।"
+    },
+    {
+      "id": 96,
+      "type": "numerical",
+      "question": "यदि 2 मोल गैस STP पर ली जाए, तो उसका कुल आयतन कितना होगा? (If 2 moles of gas are taken at STP, what will be its total volume?)",
+      "options": {
+        "A": "22.4 लीटर",
+        "B": "44.8 लीटर",
+        "C": "11.2 लीटर",
+        "D": "67.2 लीटर"
+      },
+      "answer": "B",
+      "explanation": "1 मोल गैस का आयतन 22.4 लीटर है, अतः 2 मोल गैस का आयतन 2 × 22.4 = 44.8 लीटर होगा।"
+    },
+    {
+      "id": 97,
+      "type": "numerical",
+      "question": "संतुलित समीकरण H₂ + I₂ → 2HI में H₂ के 1 अणु से HI के कितने अणु बनते हैं? (In H₂ + I₂ → 2HI, how many HI molecules are formed from 1 H₂ molecule?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "H₂ और I₂ के 1-1 अणु के संयोग से 2HI बनता है।"
+    },
+    {
+      "id": 98,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2H₂ + O₂ → 2H₂O में ऑक्सीजन (O₂) के 1 अणु से जल के कितने अणु बनते हैं? (In 2H₂ + O₂ → 2H₂O, how many water molecules form from 1 O₂ molecule?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "O₂ के 1 अणु और H₂ के 2 अणुओं से जल (H₂O) के 2 अणु बनते हैं।"
+    },
+    {
+      "id": 99,
+      "type": "numerical",
+      "question": "यदि अभिकारकों का कुल द्रव्यमान 50 g है और अभिक्रिया में कोई पदार्थ बाहर नहीं निकलता, तो उत्पादों का कुल द्रव्यमान कितना होगा? (If total mass of reactants is 50 g and nothing escapes, what is the total mass of products?)",
+      "options": {
+        "A": "25 g",
+        "B": "50 g",
+        "C": "100 g",
+        "D": "0 g"
+      },
+      "answer": "B",
+      "explanation": "द्रव्यमान संरक्षण नियम के अनुसार उत्पादों का कुल द्रव्यमान अभिकारकों के कुल द्रव्यमान (50 g) के बराबर रहेगा।"
+    },
+    {
+      "id": 100,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 3Mg + N₂ → Mg₃N₂ में Mg के कितने परमाणु N₂ के 1 अणु से जुड़ते हैं? (In 3Mg + N₂ → Mg₃N₂, how many Mg atoms combine with 1 N₂ molecule?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "6"
+      },
+      "answer": "C",
+      "explanation": "Mg₃N₂ बनाने के लिए Mg के 3 परमाणु और N₂ का 1 अणु अभिक्रिया करते हैं।"
+    }
+  ]
+}
