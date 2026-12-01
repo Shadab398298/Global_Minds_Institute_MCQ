@@ -390,7 +390,6 @@ for subject in SUBJECTS:
 
 st.divider()
 
-st.subheader("🔐 Author Access")
 
 is_author = author_login()
 
