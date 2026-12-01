@@ -1,0 +1,1310 @@
+{
+  "subject": "Chemistry",
+  "chapter_id": "chapter_02",
+  "chapter_title": "अम्ल, क्षार और लवण (ACIDS, BASES AND SALTS)",
+  "total_questions": 100,
+  "theory_questions": 60,
+  "numerical_questions": 40,
+  "questions": [
+    {
+      "id": 1,
+      "type": "theory",
+      "question": "अम्ल (Acid) स्वाद में कैसे होते हैं और नीले लिटमस पत्र पर क्या प्रभाव डालते हैं? (How do acids taste and what effect do they have on blue litmus paper?)",
+      "options": {
+        "A": "स्वाद में कड़वे; लाल कर देते हैं",
+        "B": "स्वाद में खट्टे; लाल कर देते हैं",
+        "C": "स्वाद में खारे; नीला कर देते हैं",
+        "D": "स्वाद में मीठे; कोई प्रभाव नहीं"
+      },
+      "answer": "B",
+      "explanation": "अम्ल स्वाद में खट्टे होते हैं और नीले लिटमस पत्र को लाल कर देते हैं।"
+    },
+    {
+      "id": 2,
+      "type": "theory",
+      "question": "क्षारक (Base) स्वाद में कैसे होते हैं और लाल लिटमस पत्र पर क्या प्रभाव डालते हैं? (How do bases taste and what effect do they have on red litmus paper?)",
+      "options": {
+        "A": "स्वाद में खारे एवं कड़वे; नीला कर देते हैं",
+        "B": "स्वाद में खट्टे; लाल कर देते हैं",
+        "C": "स्वादहीन; रंगहीन कर देते हैं",
+        "D": "स्वाद में खट्टे; नीला कर देते हैं"
+      },
+      "answer": "A",
+      "explanation": "क्षारक स्वाद में खारे एवं कड़वे होते हैं तथा लाल लिटमस पत्र को नीला कर देते हैं।"
+    },
+    {
+      "id": 3,
+      "type": "theory",
+      "question": "आर्हेनियस के अनुसार जल में घुलकर अम्ल कौन-सा आयन देता है? (According to Arrhenius, which ion does an acid give when dissolved in water?)",
+      "options": {
+        "A": "हाइड्रोजन आयन (H⁺)",
+        "B": "हाइड्रॉक्साइड आयन (OH⁻)",
+        "C": "क्लोराइड आयन (Cl⁻)",
+        "D": "सोडियम आयन (Na⁺)"
+      },
+      "answer": "A",
+      "explanation": "आर्हेनियस के अनुसार अम्ल वह पदार्थ है जो जल में घुलकर हाइड्रोजन आयन (H⁺) देता है।"
+    },
+    {
+      "id": 4,
+      "type": "theory",
+      "question": "आर्हेनियस के अनुसार जल में घुलकर क्षारक कौन-सा आयन देता है? (According to Arrhenius, which ion does a base give when dissolved in water?)",
+      "options": {
+        "A": "H⁺",
+        "B": "OH⁻ (हाइड्रॉक्साइड आयन)",
+        "C": "SO₄²⁻",
+        "D": "NO₃⁻"
+      },
+      "answer": "B",
+      "explanation": "क्षारक जल में घुलकर हाइड्रॉक्साइड आयन (OH⁻) देता है।"
+    },
+    {
+      "id": 5,
+      "type": "theory",
+      "question": "निम्नलिखित में से कौन-सा प्राकृतिक सूचक है? (Which of the following is a natural indicator?)",
+      "options": {
+        "A": "मेथिल ऑरेंज",
+        "B": "फिनॉल्फ्थेलिन",
+        "C": "लिटमस",
+        "D": "कोई नहीं"
+      },
+      "answer": "C",
+      "explanation": "लिटमस लिचेन पौधे से प्राप्त प्राकृतिक सूचक है, जबकि मेथिल ऑरेंज और फिनॉल्फ्थेलिन संश्लेषित सूचक हैं।"
+    },
+    {
+      "id": 6,
+      "type": "theory",
+      "question": "निम्नलिखित में से कौन-सा गंधीय सूचक (Olfactory indicator) है? (Which of the following is an olfactory indicator?)",
+      "options": {
+        "A": "प्याज, वैनिला और लौंग का तेल",
+        "B": "मेथिल ऑरेंज",
+        "C": "फिनॉल्फ्थेलिन",
+        "D": "जिप्सम"
+      },
+      "answer": "A",
+      "explanation": "प्याज, वैनिला और लौंग का तेल गंधीय सूचक हैं, जिनकी गंध क्षारकीय माध्यम में समाप्त हो जाती है।"
+    },
+    {
+      "id": 7,
+      "type": "theory",
+      "question": "नेत्रहीन (अंधे) व्यक्ति के लिए किस प्रकार के सूचक अधिक उपयोगी होते हैं? (Which type of indicator is useful for visually impaired persons?)",
+      "options": {
+        "A": "गंधीय सूचक",
+        "B": "केवल हल्दी",
+        "C": "केवल लिटमस पत्र",
+        "D": "कोई नहीं"
+      },
+      "answer": "A",
+      "explanation": "गंधीय सूचक गंध में परिवर्तन द्वारा अम्लीय या क्षारीय माध्यम की पहचान कराते हैं, इसलिए नेत्रहीन व्यक्तियों के लिए उपयोगी हैं।"
+    },
+    {
+      "id": 8,
+      "type": "theory",
+      "question": "मेथिल ऑरेंज अम्लीय विलयन में लाल और क्षारीय विलयन में किस रंग का हो जाता है? (What colour does methyl orange turn in a basic solution after turning red in an acidic solution?)",
+      "options": {
+        "A": "पीला (Yellow)",
+        "B": "गुलाबी",
+        "C": "काला",
+        "D": "रंगहीन"
+      },
+      "answer": "A",
+      "explanation": "मेथिल ऑरेंज अम्ल में लाल तथा क्षारक में पीला हो जाता है।"
+    },
+    {
+      "id": 9,
+      "type": "theory",
+      "question": "फिनॉल्फ्थेलिन क्षारीय विलयन में किस रंग का होता है? (What colour does phenolphthalein show in a basic solution?)",
+      "options": {
+        "A": "गुलाबी (Pink)",
+        "B": "नीला",
+        "C": "पीला",
+        "D": "हरा"
+      },
+      "answer": "A",
+      "explanation": "फिनॉल्फ्थेलिन अम्ल में रंगहीन रहता है और केवल क्षारीय विलयन में गुलाबी हो जाता है।"
+    },
+    {
+      "id": 10,
+      "type": "theory",
+      "question": "हल्दी क्षारीय विलयन में किस रंग में बदल जाती है? (What colour does turmeric change into in a basic solution?)",
+      "options": {
+        "A": "लाल-भूरा",
+        "B": "नीला",
+        "C": "रंगहीन",
+        "D": "बैंगनी"
+      },
+      "answer": "A",
+      "explanation": "हल्दी का अपना रंग पीला होता है और क्षारीय विलयन में यह लाल-भूरा हो जाती है।"
+    },
+    {
+      "id": 11,
+      "type": "theory",
+      "question": "प्रबल अम्ल का सही उदाहरण कौन-सा है? (Which is a correct example of a strong acid?)",
+      "options": {
+        "A": "HCl, H₂SO₄, HNO₃",
+        "B": "CH₃COOH, H₂CO₃",
+        "C": "NH₄OH, Mg(OH)₂",
+        "D": "C₆H₁₂O₆"
+      },
+      "answer": "A",
+      "explanation": "HCl, H₂SO₄ और HNO₃ जल में पूर्णतः आयनित होने वाले प्रबल अम्ल हैं।"
+    },
+    {
+      "id": 12,
+      "type": "theory",
+      "question": "निम्नलिखित में से कौन-सा दुर्बल अम्ल है? (Which of the following is a weak acid?)",
+      "options": {
+        "A": "ऐसीटिक अम्ल (CH₃COOH)",
+        "B": "हाइड्रोक्लोरिक अम्ल (HCl)",
+        "C": "सल्फ्यूरिक अम्ल (H₂SO₄)",
+        "D": "नाइट्रिक अम्ल (HNO₃)"
+      },
+      "answer": "A",
+      "explanation": "CH₃COOH, H₂CO₃, H₂SO₃ और HCOOH जल में आंशिक रूप से आयनित होने वाले दुर्बल अम्ल हैं।"
+    },
+    {
+      "id": 13,
+      "type": "theory",
+      "question": "प्रबल क्षारक का उदाहरण कौन-सा है? (Which is an example of a strong base?)",
+      "options": {
+        "A": "NaOH और KOH",
+        "B": "NH₄OH और Mg(OH)₂",
+        "C": "CH₃COOH",
+        "D": "H₂CO₃"
+      },
+      "answer": "A",
+      "explanation": "NaOH और KOH प्रबल क्षारक हैं, जबकि NH₄OH, Ca(OH)₂ और Mg(OH)₂ दुर्बल क्षारक हैं।"
+    },
+    {
+      "id": 14,
+      "type": "theory",
+      "question": "क्षारक और क्षार के बीच सही संबंध क्या है? (What is the correct relation between a base and an alkali?)",
+      "options": {
+        "A": "सभी क्षार, क्षारक होते हैं; लेकिन सभी क्षारक, क्षार नहीं होते हैं",
+        "B": "सभी क्षारक, क्षार होते हैं",
+        "C": "क्षार जल में अघुलनशील होते हैं",
+        "D": "दोनों समान हैं"
+      },
+      "answer": "A",
+      "explanation": "जल में घुलनशील क्षारक क्षार कहलाते हैं; इसलिए सभी क्षार क्षारक होते हैं पर सभी क्षारक क्षार नहीं होते।"
+    },
+    {
+      "id": 15,
+      "type": "theory",
+      "question": "अम्ल धातु से अभिक्रिया करके क्या बनाते हैं? (What do acids form on reacting with metals?)",
+      "options": {
+        "A": "लवण तथा हाइड्रोजन गैस",
+        "B": "केवल ऑक्सीजन गैस",
+        "C": "केवल क्लोरीन गैस",
+        "D": "कोई उत्पाद नहीं"
+      },
+      "answer": "A",
+      "explanation": "अम्ल + धातु → लवण + हाइड्रोजन गैस।"
+    },
+    {
+      "id": 16,
+      "type": "theory",
+      "question": "हाइड्रोजन गैस के बुलबुले के पास जलती मोमबत्ती ले जाने पर क्या होता है? (What happens when a burning candle is brought near hydrogen gas bubbles?)",
+      "options": {
+        "A": "गैस 'फट-फट' / 'पट-पट' की ध्वनि के साथ जलती है",
+        "B": "मोमबत्ती तुरंत बुझ जाती है",
+        "C": "गैस हरी हो जाती है",
+        "D": "कोई प्रभाव नहीं पड़ता"
+      },
+      "answer": "A",
+      "explanation": "हाइड्रोजन गैस जलती मोमबत्ती के पास फट-फट या पट-पट की आवाज के साथ जलती है।"
+    },
+    {
+      "id": 17,
+      "type": "theory",
+      "question": "दही और खट्टे पदार्थ पीतल या ताँबे के बर्तनों में क्यों नहीं रखने चाहिए? (Why should curd and sour substances not be kept in brass or copper vessels?)",
+      "options": {
+        "A": "अम्ल धातु से क्रिया कर लवण बनाता है जो विषैला हो सकता है",
+        "B": "बर्तन ठंडा हो जाता है",
+        "C": "दही मीठा हो जाता है",
+        "D": "कोई कारण नहीं है"
+      },
+      "answer": "A",
+      "explanation": "खट्टे पदार्थों में उपस्थित अम्ल धातु से अभिक्रिया कर हानिकारक/विषैले लवण बनाते हैं।"
+    },
+    {
+      "id": 18,
+      "type": "theory",
+      "question": "Zn + 2NaOH → Na₂ZnO₂ + H₂↑ में बनने वाले यौगिक Na₂ZnO₂ का नाम क्या है? (What is the name of Na₂ZnO₂ formed in Zn + 2NaOH → Na₂ZnO₂ + H₂↑?)",
+      "options": {
+        "A": "सोडियम जिंकेट",
+        "B": "सोडियम ऐलुमिनेट",
+        "C": "सोडियम स्टैनेट",
+        "D": "जिंक सल्फेट"
+      },
+      "answer": "A",
+      "explanation": "NaOH और Zn की अभिक्रिया से सोडियम जिंकेट (Na₂ZnO₂) और हाइड्रोजन गैस बनती है।"
+    },
+    {
+      "id": 19,
+      "type": "theory",
+      "question": "धातु कार्बोनेट या धातु हाइड्रोजन कार्बोनेट अम्ल से अभिक्रिया कर क्या बनाते हैं? (What do metal carbonates or metal hydrogen carbonates form on reacting with acids?)",
+      "options": {
+        "A": "लवण, कार्बन डाइऑक्साइड (CO₂) तथा जल",
+        "B": "केवल हाइड्रोजन गैस",
+        "C": "केवल क्लोरीन गैस",
+        "D": "सोडियम जिंकेट"
+      },
+      "answer": "A",
+      "explanation": "धातु कार्बोनेट / हाइड्रोजन कार्बोनेट + अम्ल → लवण + CO₂ + जल।"
+    },
+    {
+      "id": 20,
+      "type": "theory",
+      "question": "चूने के पानी [Ca(OH)₂] में CO₂ गैस प्रवाहित करने पर वह कैसा हो जाता है? (What happens when CO₂ gas is passed through lime water [Ca(OH)₂]?)",
+      "options": {
+        "A": "दूधिया हो जाता है (CaCO₃ बनने से)",
+        "B": "लाल हो जाता है",
+        "C": "काला हो जाता है",
+        "D": "जम जाता है"
+      },
+      "answer": "A",
+      "explanation": "Ca(OH)₂ + CO₂ → CaCO₃ (श्वेत अवक्षेप) + H₂O बनने से चूने का पानी दूधिया हो जाता है।"
+    },
+    {
+      "id": 21,
+      "type": "theory",
+      "question": "दूधिया चूने के पानी में अधिक CO₂ प्रवाहित करने पर दूधियापन क्यों गायब हो जाता है? (Why does milkiness disappear on passing excess CO₂ through milky lime water?)",
+      "options": {
+        "A": "घुलनशील कैल्सियम हाइड्रोजन कार्बोनेट Ca(HCO₃)₂ बनने के कारण",
+        "B": "गैस उड़ जाने के कारण",
+        "C": "ताप घटने के कारण",
+        "D": "जल समाप्त होने के कारण"
+      },
+      "answer": "A",
+      "explanation": "अधिक CO₂ प्रवाहित करने पर घुलनशील Ca(HCO₃)₂ बनता है, जिससे दूधियापन गायब हो जाता है।"
+    },
+    {
+      "id": 22,
+      "type": "theory",
+      "question": "अम्ल और क्षारक की अभिक्रिया से लवण तथा जल बनने की क्रिया क्या कहलाती है? (The reaction between an acid and a base forming salt and water is called what?)",
+      "options": {
+        "A": "उदासीनीकरण अभिक्रिया (Neutralisation reaction)",
+        "B": "तनुकरण",
+        "C": "संक्षारण",
+        "D": "विकृतगंधिता"
+      },
+      "answer": "A",
+      "explanation": "अम्ल + क्षारक → लवण + जल अभिक्रिया को उदासीनीकरण अभिक्रिया कहते हैं।"
+    },
+    {
+      "id": 23,
+      "type": "theory",
+      "question": "धात्विक ऑक्साइड किस प्रकृति के होते हैं? (What is the nature of metallic oxides?)",
+      "options": {
+        "A": "क्षारीय प्रकृति (Basic nature)",
+        "B": "अम्लीय प्रकृति",
+        "C": "हमेशा उदासीन",
+        "D": "गैसीय"
+      },
+      "answer": "A",
+      "explanation": "धात्विक ऑक्साइड अम्ल से अभिक्रिया कर लवण तथा जल बनाते हैं, इसलिए ये क्षारीय प्रकृति के होते हैं।"
+    },
+    {
+      "id": 24,
+      "type": "theory",
+      "question": "अधात्विक ऑक्साइड (जैसे CO₂, SO₂) किस प्रकृति के होते हैं? (What is the nature of non-metallic oxides like CO₂, SO₂?)",
+      "options": {
+        "A": "अम्लीय प्रकृति (Acidic nature)",
+        "B": "क्षारीय प्रकृति",
+        "C": "धात्विक",
+        "D": "चुम्बकीय"
+      },
+      "answer": "A",
+      "explanation": "CO₂ और SO₂ क्षारक से अभिक्रिया कर लवण तथा जल बनाते हैं, इसलिए अधात्विक ऑक्साइड अम्लीय प्रकृति के होते हैं।"
+    },
+    {
+      "id": 25,
+      "type": "theory",
+      "question": "निम्नलिखित में से कौन-सा उदासीन ऑक्साइड का उदाहरण अध्याय में दिया गया है? (Which example of a neutral oxide is given in the chapter?)",
+      "options": {
+        "A": "H₂O, NO, CO, N₂O",
+        "B": "CuO",
+        "C": "CaO",
+        "D": "Na₂O"
+      },
+      "answer": "A",
+      "explanation": "सभी अधात्विक ऑक्साइड अम्लीय नहीं होते; H₂O, NO, CO, N₂O उदासीन ऑक्साइड हैं।"
+    },
+    {
+      "id": 26,
+      "type": "theory",
+      "question": "ग्लूकोज (C₆H₁₂O₆) और ऐल्कोहॉल (C₂H₅OH) में हाइड्रोजन होते हुए भी वे अम्ल क्यों नहीं हैं? (Why are glucose and alcohol not acids despite containing hydrogen?)",
+      "options": {
+        "A": "वे जल में H⁺ आयन के रूप में अलग नहीं होते",
+        "B": "उनका स्वाद खट्टा होता है",
+        "C": "वे ठोस होते हैं",
+        "D": "उनका pH 1 होता है"
+      },
+      "answer": "A",
+      "explanation": "ग्लूकोज और ऐल्कोहॉल जल में आयनित होकर H⁺ आयन नहीं देते, इसलिए अम्लीय गुण नहीं दिखाते।"
+    },
+    {
+      "id": 27,
+      "type": "theory",
+      "question": "अम्ल और क्षारक के जलीय विलयन विद्युत का चालन क्यों करते हैं? (Why do aqueous solutions of acids and bases conduct electricity?)",
+      "options": {
+        "A": "विलयन में उपस्थित आयनों (H⁺, OH⁻ आदि) के कारण",
+        "B": "केवल काँच की कीलों के कारण",
+        "C": "केवल हवा के कारण",
+        "D": "वे चालन नहीं करते"
+      },
+      "answer": "A",
+      "explanation": "जलीय विलयन में आयन विद्युत धारा का प्रवाह करते हैं, इसलिए अम्ल व क्षारक विद्युत अपघट्य कहलाते हैं।"
+    },
+    {
+      "id": 28,
+      "type": "theory",
+      "question": "शुष्क HCl गैस शुष्क नीले लिटमस पत्र का रंग क्यों नहीं बदलती? (Why does dry HCl gas not change the colour of dry blue litmus paper?)",
+      "options": {
+        "A": "जल की अनुपस्थिति में H⁺ आयन पृथक नहीं होते",
+        "B": "गैस भारी होती है",
+        "C": "लिटमस जल में घुल जाता है",
+        "D": "HCl क्षारक है"
+      },
+      "answer": "A",
+      "explanation": "अम्ल के अम्लीय गुण दिखाने के लिए जल आवश्यक है; शुष्क HCl गैस में H⁺ आयन अलग नहीं होते।"
+    },
+    {
+      "id": 29,
+      "type": "theory",
+      "question": "सान्द्र अम्ल को तनु करते समय हमेशा अम्ल को जल में धीरे-धीरे क्यों मिलाना चाहिए? (Why should acid always be added slowly to water while diluting a concentrated acid?)",
+      "options": {
+        "A": "यह अत्यधिक ऊष्माक्षेपी है; उल्टा करने पर मिश्रण उछल सकता है और काँच टूट सकता है",
+        "B": "इससे अम्ल ठोस बन जाता है",
+        "C": "इससे जल रंगीन हो जाता है",
+        "D": "कोई विशेष कारण नहीं"
+      },
+      "answer": "A",
+      "explanation": "तनुकरण ऊष्माक्षेपी प्रक्रिया है; जल को अम्ल में डालने पर अत्यधिक ऊष्मा से मिश्रण उछलकर जलन व काँच टूटने का खतरा रहता है।"
+    },
+    {
+      "id": 30,
+      "type": "theory",
+      "question": "जल में अम्ल या क्षारक मिलाने पर प्रति इकाई आयतन में आयनों की सान्द्रता घटने की प्रक्रिया क्या कहलाती है? (Decrease in concentration of ions per unit volume on adding water to acid or base is called what?)",
+      "options": {
+        "A": "तनुकरण (Dilution)",
+        "B": "उदासीनीकरण",
+        "C": "अवक्षेपण",
+        "D": "विरंजन"
+      },
+      "answer": "A",
+      "explanation": "जल मिलाने पर आयनों की सान्द्रता में कमी आने की प्रक्रिया को तनुकरण (dilution) कहते हैं।"
+    },
+    {
+      "id": 31,
+      "type": "theory",
+      "question": "pH स्केल का आविष्कार सन् 1909 में किस वैज्ञानिक ने किया था? (Which scientist developed the pH scale in 1909?)",
+      "options": {
+        "A": "एस. पी. एल. सोरेन्सेन (S.P.L. Sørensen)",
+        "B": "आर्हेनियस",
+        "C": "डाल्टन",
+        "D": "न्यूटन"
+      },
+      "answer": "A",
+      "explanation": "सन् 1909 में डेनिश वैज्ञानिक एस. पी. एल. सोरेन्सेन ने pH स्केल विकसित किया।"
+    },
+    {
+      "id": 32,
+      "type": "theory",
+      "question": "pH स्केल में 'p' किस शब्द से लिया गया है और इसका क्या अर्थ है? (From which word is 'p' in pH taken and what does it mean?)",
+      "options": {
+        "A": "पुसांस (potenz), अर्थ 'शक्ति (Power)'",
+        "B": "पानी (Pani)",
+        "C": "परमाणु",
+        "D": "प्रेशर"
+      },
+      "answer": "A",
+      "explanation": "pH में p का अर्थ पुसांस (potenz) यानी 'शक्ति' तथा H हाइड्रोजन आयन है—अर्थात् हाइड्रोजन आयन की शक्ति।"
+    },
+    {
+      "id": 33,
+      "type": "theory",
+      "question": "pH स्केल का परास (Range) कितना होता है? (What is the range of the pH scale?)",
+      "options": {
+        "A": "0 से 14",
+        "B": "1 से 7",
+        "C": "7 से 20",
+        "D": "-10 से +10"
+      },
+      "answer": "A",
+      "explanation": "pH स्केल का मान सामान्यतः 0 से 14 तक होता है।"
+    },
+    {
+      "id": 34,
+      "type": "theory",
+      "question": "उदासीन विलयन का pH मान कितना होता है? (What is the pH value of a neutral solution?)",
+      "options": {
+        "A": "7",
+        "B": "7 से कम",
+        "C": "7 से अधिक",
+        "D": "0"
+      },
+      "answer": "A",
+      "explanation": "pH = 7 उदासीन विलयन, pH < 7 अम्लीय विलयन तथा pH > 7 क्षारीय विलयन को दर्शाता है।"
+    },
+    {
+      "id": 35,
+      "type": "theory",
+      "question": "हमारा शरीर किस pH परास के बीच कार्य करता है और रक्त का pH लगभग कितना है? (In what pH range does our body work and what is blood pH approximately?)",
+      "options": {
+        "A": "7.0 से 7.8 परास; रक्त का pH लगभग 7.4",
+        "B": "1.0 से 2.0 परास; रक्त का pH 1.4",
+        "C": "9.0 से 11.0 परास; रक्त का pH 10",
+        "D": "3.0 से 4.0 परास; रक्त का pH 3.5"
+      },
+      "answer": "A",
+      "explanation": "हमारा शरीर 7.0 से 7.8 pH परास में कार्य करता है और रक्त का pH लगभग 7.4 होता है।"
+    },
+    {
+      "id": 36,
+      "type": "theory",
+      "question": "वर्षा के जल का pH किस मान से कम होने पर उसे अम्लीय वर्षा (Acid rain) कहते हैं? (Below what pH value of rain water is it called acid rain?)",
+      "options": {
+        "A": "5.6 से कम",
+        "B": "7.0 से कम",
+        "C": "8.0 से कम",
+        "D": "10.0 से कम"
+      },
+      "answer": "A",
+      "explanation": "जब वर्षा के जल का pH 5.6 से कम हो जाता है, तो उसे अम्लीय वर्षा कहते हैं।"
+    },
+    {
+      "id": 37,
+      "type": "theory",
+      "question": "हमारे पेट में बनने वाले HCl अम्ल का pH मान लगभग कितना होता है? (What is the approximate pH of HCl acid produced in our stomach?)",
+      "options": {
+        "A": "1.4",
+        "B": "7.4",
+        "C": "10.5",
+        "D": "13.0"
+      },
+      "answer": "A",
+      "explanation": "आमाशय में बनने वाले हाइड्रोक्लोरिक अम्ल (HCl) का pH मान लगभग 1.4 होता है।"
+    },
+    {
+      "id": 38,
+      "type": "theory",
+      "question": "अपच/एसिडिटी होने पर अधिक अम्लता दूर करने के लिए किस ऐन्टैसिड का उपयोग किया जाता है? (Which antacid is used to relieve excess acidity during indigestion?)",
+      "options": {
+        "A": "मिल्क ऑफ मैग्नीशिया [Mg(OH)₂]",
+        "B": "सान्द्र H₂SO₄",
+        "C": "सेंधा नमक",
+        "D": "कॉपर सल्फेट"
+      },
+      "answer": "A",
+      "explanation": "मिल्क ऑफ मैग्नीशिया [Mg(OH)₂] एक दुर्बल क्षारक है जो पेट की अतिरिक्त अम्लता को उदासीन करता है।"
+    },
+    {
+      "id": 39,
+      "type": "theory",
+      "question": "मुँह का pH किस मान से कम होने पर दाँत के इनैमल का संक्षारण (दंत क्षय) शुरू होता है? (Below what mouth pH does tooth enamel corrosion begin?)",
+      "options": {
+        "A": "5.5 से कम",
+        "B": "7.5 से कम",
+        "C": "8.5 से कम",
+        "D": "9.0 से कम"
+      },
+      "answer": "A",
+      "explanation": "दाँत का इनैमल कैल्सियम फॉस्फेट [Ca₃(PO₄)₂] का बना होता है और मुँह का pH 5.5 से कम होने पर इसका क्षय शुरू होता है।"
+    },
+    {
+      "id": 40,
+      "type": "theory",
+      "question": "मधुमक्खी, चींटी और नेटल के डंक में कौन-सा अम्ल पाया जाता है? (Which acid is present in the sting of honey bee, ant, and nettle?)",
+      "options": {
+        "A": "मेथेनॉइक अम्ल (फॉर्मिक अम्ल)",
+        "B": "टार्टरिक अम्ल",
+        "C": "मैलिक अम्ल",
+        "D": "टैनिक अम्ल"
+      },
+      "answer": "A",
+      "explanation": "मधुमक्खी, चींटी और नेटल के डंक में मेथेनॉइक अम्ल (फॉर्मिक अम्ल) होता है, जिससे जलन व दर्द होता है।"
+    },
+    {
+      "id": 41,
+      "type": "theory",
+      "question": "नेटल के डंक के प्रभाव को कम करने के लिए प्रकृति में पास ही कौन-सा पौधा उगता है? (Which plant grows nearby in nature to relieve nettle sting?)",
+      "options": {
+        "A": "डॉक (Dock) पौधा, जिसकी पत्ती क्षारीय होती है",
+        "B": "नींबू का पौधा",
+        "C": "इमली का पेड़",
+        "D": "टमाटर का पौधा"
+      },
+      "answer": "A",
+      "explanation": "नेटल के डंक में मेथेनॉइक अम्ल होता है और पास उगने वाले डॉक पौधे की क्षारीय पत्ती रगड़ने से राहत मिलती है।"
+    },
+    {
+      "id": 42,
+      "type": "theory",
+      "question": "इमली और अंगूर में कौन-सा प्राकृतिक अम्ल पाया जाता है? (Which natural acid is found in tamarind and grapes?)",
+      "options": {
+        "A": "टार्टरिक अम्ल",
+        "B": "लैक्टिक अम्ल",
+        "C": "ऑक्जैलिक अम्ल",
+        "D": "ब्यूटिरिक अम्ल"
+      },
+      "answer": "A",
+      "explanation": "इमली और अंगूर में टार्टरिक अम्ल पाया जाता है, जबकि दही/खट्टे दूध में लैक्टिक अम्ल होता है।"
+    },
+    {
+      "id": 43,
+      "type": "theory",
+      "question": "टमाटर और अमरूद में मुख्यतः कौन-सा अम्ल पाया जाता है? (Which acid is mainly found in tomato and guava?)",
+      "options": {
+        "A": "ऑक्जैलिक अम्ल",
+        "B": "स्टीयरिक अम्ल",
+        "C": "टैनिक अम्ल",
+        "D": "ऐसीटिक अम्ल"
+      },
+      "answer": "A",
+      "explanation": "टमाटर और अमरूद में ऑक्जैलिक अम्ल पाया जाता है।"
+    },
+    {
+      "id": 44,
+      "type": "theory",
+      "question": "लवण के नाम का पहला भाग और दूसरा भाग किससे लिया जाता है? (From what are the first and second parts of a salt's name taken?)",
+      "options": {
+        "A": "पहला भाग क्षारक से और दूसरा भाग अम्ल से",
+        "B": "दोनों जल से",
+        "C": "पहला भाग अम्ल से और दूसरा क्षारक से",
+        "D": "केवल धातु से"
+      },
+      "answer": "A",
+      "explanation": "लवण के नाम का प्रथम भाग क्षारकों के नाम से और द्वितीय भाग अम्ल के नाम से लिया जाता है।"
+    },
+    {
+      "id": 45,
+      "type": "theory",
+      "question": "लवणों की विशेषताओं के संदर्भ में कौन-सा कथन सही है? (Which statement is correct regarding properties of salts?)",
+      "options": {
+        "A": "लवण प्रायः ठोस होते हैं, गलनांक व क्वथनांक उच्च होते हैं और जल में विलयशील होते हैं",
+        "B": "लवण हमेशा गैस होते हैं",
+        "C": "लवणों में आयन नहीं होते",
+        "D": "गलनांक हमेशा 0°C होता है"
+      },
+      "answer": "A",
+      "explanation": "लवण धन तथा ऋण आयन से बने होते हैं, प्रायः ठोस होते हैं, जल में विलयशील होते हैं और उनके गलनांक-क्वथनांक उच्च होते हैं।"
+    },
+    {
+      "id": 46,
+      "type": "theory",
+      "question": "साधारण नमक (NaCl) में किस अशुद्धि के कारण वह हवा की नमी सोखकर पसीज जाता है? (Due to which impurity does common salt become deliquescent and absorb moisture from air?)",
+      "options": {
+        "A": "MgCl₂ की अशुद्धि",
+        "B": "चॉक की अशुद्धि",
+        "C": "आयोडीन",
+        "D": "सल्फर"
+      },
+      "answer": "A",
+      "explanation": "NaCl में MgCl₂ की अशुद्धि के कारण नमक प्रस्वेदी (deliquescent) हो जाता है और नमी सोखकर पसीजता है।"
+    },
+    {
+      "id": 47,
+      "type": "theory",
+      "question": "आयोडीन युक्त नमक में KIO₃ या KI मिलाने से किस रोग से बचाव होता है? (Adding KIO₃ or KI to iodised salt prevents which disease?)",
+      "options": {
+        "A": "घेघा (Goitre) रोग",
+        "B": "रतोंधी",
+        "C": "मलेरिया",
+        "D": "हैजा"
+      },
+      "answer": "A",
+      "explanation": "आयोडीन युक्त नमक के सेवन से घेघा (goitre) रोग से बचाव होता है।"
+    },
+    {
+      "id": 48,
+      "type": "theory",
+      "question": "क्लोर-क्षार प्रक्रिया में NaCl के जलीय विलयन के विद्युत अपघटन से कौन-से उत्पाद बनते हैं? (Which products are formed by electrolysis of aqueous NaCl in the chlor-alkali process?)",
+      "options": {
+        "A": "NaOH, Cl₂ और H₂",
+        "B": "केवल CaO",
+        "C": "केवल CH₄",
+        "D": "केवल AgCl"
+      },
+      "answer": "A",
+      "explanation": "2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + Cl₂(g) + H₂(g) (विद्युत धारा द्वारा) को क्लोर-क्षार प्रक्रिया कहते हैं।"
+    },
+    {
+      "id": 49,
+      "type": "theory",
+      "question": "क्लोर-क्षार प्रक्रिया में ऐनोड (+) और कैथोड (-) पर कौन-सी गैसें प्राप्त होती हैं? (Which gases are obtained at anode (+) and cathode (-) in the chlor-alkali process?)",
+      "options": {
+        "A": "ऐनोड पर क्लोरीन (Cl₂) और कैथोड पर हाइड्रोजन (H₂)",
+        "B": "ऐनोड पर हाइड्रोजन और कैथोड पर क्लोरीन",
+        "C": "दोनों पर ऑक्सीजन",
+        "D": "दोनों पर नाइट्रोजन"
+      },
+      "answer": "A",
+      "explanation": "ऐनोड (+) पर क्लोरीन गैस और कैथोड (-) पर हाइड्रोजन गैस बनती है तथा कैथोड के पास NaOH विलयन बनता है।"
+    },
+    {
+      "id": 50,
+      "type": "theory",
+      "question": "विरंजक चूर्ण (ब्लीचिंग पाउडर) का रासायनिक नाम और सूत्र क्या है? (What is the chemical name and formula of bleaching powder?)",
+      "options": {
+        "A": "कैल्सियम ऑक्सी क्लोराइड, सूत्र CaOCl₂",
+        "B": "सोडियम हाइड्रोजन कार्बोनेट, सूत्र NaHCO₃",
+        "C": "कैल्सियम सल्फेट अर्धहाइड्रेट",
+        "D": "सोडियम कार्बोनेट डेकाहाइड्रेट"
+      },
+      "answer": "A",
+      "explanation": "विरंजक चूर्ण का रासायनिक नाम कैल्सियम ऑक्सी क्लोराइड और सूत्र CaOCl₂ है।"
+    },
+    {
+      "id": 51,
+      "type": "theory",
+      "question": "विरंजक चूर्ण कैसे बनाया जाता है? (How is bleaching powder prepared?)",
+      "options": {
+        "A": "ठोस बुझे हुए चूने [Ca(OH)₂] पर 313 K (40°C) पर क्लोरीन गैस प्रवाहित करके",
+        "B": "जिप्सम को उबालकर",
+        "C": "नमक को सुखाकर",
+        "D": "लोहे को गर्म करके"
+      },
+      "answer": "A",
+      "explanation": "Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O अभिक्रिया द्वारा विरंजक चूर्ण बनता है।"
+    },
+    {
+      "id": 52,
+      "type": "theory",
+      "question": "बेकिंग सोडा का रासायनिक नाम और सूत्र क्या है? (What is the chemical name and formula of baking soda?)",
+      "options": {
+        "A": "सोडियम बाई कार्बोनेट / सोडियम हाइड्रोजन कार्बोनेट, सूत्र NaHCO₃",
+        "B": "कैल्सियम ऑक्सी क्लोराइड, सूत्र CaOCl₂",
+        "C": "जिप्सम, सूत्र CaSO₄·2H₂O",
+        "D": "कॉपर सल्फेट, सूत्र CuSO₄·5H₂O"
+      },
+      "answer": "A",
+      "explanation": "बेकिंग सोडा का रासायनिक नाम सोडियम बाई कार्बोनेट या सोडियम हाइड्रोजन कार्बोनेट तथा सूत्र NaHCO₃ है।"
+    },
+    {
+      "id": 53,
+      "type": "theory",
+      "question": "सोडा-अम्ल अग्निशामक में NaHCO₃ विलयन के साथ किस अम्ल का उपयोग किया जाता है? (Which acid is used with NaHCO₃ solution in a soda-acid fire extinguisher?)",
+      "options": {
+        "A": "तनु सल्फ्यूरिक अम्ल (तनु H₂SO₄)",
+        "B": "सेंधा नमक",
+        "C": "जिप्सम",
+        "D": "लैक्टिक अम्ल"
+      },
+      "answer": "A",
+      "explanation": "धोवन बोतल में NaHCO₃ विलयन और ज्वलन नली में तनु H₂SO₄ लेकर मिलाने से CO₂ गैस बनती है जो आग बुझाने में सहायक है।"
+    },
+    {
+      "id": 54,
+      "type": "theory",
+      "question": "धोने के सोडा (Washing soda) का रासायनिक नाम और सूत्र क्या है? (What is the chemical name and formula of washing soda?)",
+      "options": {
+        "A": "सोडियम कार्बोनेट डेकाहाइड्रेट, सूत्र Na₂CO₃·10H₂O",
+        "B": "सोडियम हाइड्रोजन कार्बोनेट, सूत्र NaHCO₃",
+        "C": "कैल्सियम सल्फेट अर्धहाइड्रेट",
+        "D": "बेरियम क्लोराइड"
+      },
+      "answer": "A",
+      "explanation": "धोने के सोडा का रासायनिक नाम सोडियम कार्बोनेट डेकाहाइड्रेट और सूत्र Na₂CO₃·10H₂O है।"
+    },
+    {
+      "id": 55,
+      "type": "theory",
+      "question": "कठोर जल को मृदु जल बनाने के लिए किस सोडियम यौगिक का उपयोग होता है? (Which sodium compound is used to make hard water soft?)",
+      "options": {
+        "A": "धोने का सोडा (Na₂CO₃·10H₂O)",
+        "B": "साधारण नमक (NaCl)",
+        "C": "सोडियम जिंकेट",
+        "D": "कैल्सियम क्लोराइड"
+      },
+      "answer": "A",
+      "explanation": "धोने के सोडा का उपयोग जल को मृदु जल बनाने तथा कपड़ों की सफाई में होता है।"
+    },
+    {
+      "id": 56,
+      "type": "theory",
+      "question": "क्रिस्टलन का जल (Water of crystallisation) लवण के बारे में क्या सही है? (What is true about water of crystallisation in a salt?)",
+      "options": {
+        "A": "यह क्रिस्टल संरचना का हिस्सा होता है और लवण को गीला नहीं करता",
+        "B": "यह लवण को गीला कर देता है",
+        "C": "यह केवल गैसों में होता है",
+        "D": "यह लवण को अम्लीय बना देता है"
+      },
+      "answer": "A",
+      "explanation": "क्रिस्टलन जल क्रिस्टल की संरचना का हिस्सा होता है और लवण देखने में सूखा ही लगता है, गीला नहीं होता।"
+    },
+    {
+      "id": 57,
+      "type": "theory",
+      "question": "कॉपर सल्फेट के क्रिस्टल (CuSO₄·5H₂O) को गर्म करने पर उसका नीला रंग कैसा हो जाता है? (What happens to the blue colour of copper sulphate crystals on heating?)",
+      "options": {
+        "A": "सफेद (निर्जल CuSO₄) हो जाता है",
+        "B": "काला हो जाता है",
+        "C": "गुलाबी हो जाता है",
+        "D": "बैंगनी हो जाता है"
+      },
+      "answer": "A",
+      "explanation": "गर्म करने पर क्रिस्टलन जल निकल जाने से नीला CuSO₄·5H₂O सफेद निर्जल CuSO₄ बन जाता है और जल डालने पर नीला रंग लौट आता है।"
+    },
+    {
+      "id": 58,
+      "type": "theory",
+      "question": "प्लास्टर ऑफ पेरिस का रासायनिक नाम और सूत्र क्या है? (What is the chemical name and formula of Plaster of Paris?)",
+      "options": {
+        "A": "कैल्सियम सल्फेट अर्धहाइड्रेट, सूत्र CaSO₄·½H₂O",
+        "B": "कैल्सियम सल्फेट डाइहाइड्रेट, सूत्र CaSO₄·2H₂O",
+        "C": "सोडियम कार्बोनेट डेकाहाइड्रेट",
+        "D": "कैल्सियम ऑक्सी क्लोराइड"
+      },
+      "answer": "A",
+      "explanation": "प्लास्टर ऑफ पेरिस का रासायनिक नाम कैल्सियम सल्फेट अर्धहाइड्रेट और सूत्र CaSO₄·½H₂O होता है।"
+    },
+    {
+      "id": 59,
+      "type": "theory",
+      "question": "जिप्सम को कितने ताप पर गर्म करने से प्लास्टर ऑफ पेरिस बनता है? (At what temperature is gypsum heated to form Plaster of Paris?)",
+      "options": {
+        "A": "373 K (100°C)",
+        "B": "273 K (0°C)",
+        "C": "500 K",
+        "D": "1000 K"
+      },
+      "answer": "A",
+      "explanation": "जिप्सम (CaSO₄·2H₂O) को 373 K (100°C) पर गर्म करने से प्लास्टर ऑफ पेरिस (CaSO₄·½H₂O) बनता है।"
+    },
+    {
+      "id": 60,
+      "type": "theory",
+      "question": "प्लास्टर ऑफ पेरिस को नमी-रोधी बर्तन में क्यों रखा जाता है? (Why is Plaster of Paris stored in a moisture-proof container?)",
+      "options": {
+        "A": "नमी से जल लेकर यह कठोर जिप्सम (CaSO₄·2H₂O) बन जाता है",
+        "B": "यह हवा में उड़ जाता है",
+        "C": "यह तरल बन जाता है",
+        "D": "यह अम्ल में बदल जाता है"
+      },
+      "answer": "A",
+      "explanation": "नमी के संपर्क में आने पर प्लास्टर ऑफ पेरिस जल सोखकर कठोर जिप्सम में बदल जाता है और उपयोग के अयोग्य हो जाता है।"
+    },
+    {
+      "id": 61,
+      "type": "numerical",
+      "question": "यदि विलयन A का pH = 6 और विलयन B का pH = 8 है, तो किस विलयन में H⁺ आयन अधिक हैं? (If solution A has pH = 6 and solution B has pH = 8, which has more H⁺ ions?)",
+      "options": {
+        "A": "विलयन A (pH = 6)",
+        "B": "विलयन B (pH = 8)",
+        "C": "दोनों में बराबर",
+        "D": "किसी में नहीं"
+      },
+      "answer": "A",
+      "explanation": "pH जितना कम होता है, H⁺ आयन की सांद्रता उतनी अधिक होती है; अतः pH = 6 वाले विलयन A में H⁺ अधिक हैं।"
+    },
+    {
+      "id": 62,
+      "type": "numerical",
+      "question": "पाँच विलयनों A, B, C, D और E के pH मान क्रमशः 4, 1, 11, 7 और 9 हैं। इनमें से प्रबल अम्लीय विलयन कौन-सा है? (Solutions A, B, C, D, E have pH 4, 1, 11, 7, 9 respectively. Which is strongly acidic?)",
+      "options": {
+        "A": "विलयन B (pH = 1)",
+        "B": "विलयन C (pH = 11)",
+        "C": "विलयन D (pH = 7)",
+        "D": "विलयन E (pH = 9)"
+      },
+      "answer": "A",
+      "explanation": "pH = 1 सबसे कम होने के कारण विलयन B प्रबल अम्लीय है।"
+    },
+    {
+      "id": 63,
+      "type": "numerical",
+      "question": "पाँच विलयनों A (pH 4), B (pH 1), C (pH 11), D (pH 7), E (pH 9) में उदासीन और प्रबल क्षारीय विलयन क्रमशः कौन-से हैं? (Which are neutral and strongly basic among A(4), B(1), C(11), D(7), E(9)?)",
+      "options": {
+        "A": "उदासीन: D (pH 7); प्रबल क्षारीय: C (pH 11)",
+        "B": "उदासीन: C; प्रबल क्षारीय: D",
+        "C": "उदासीन: A; प्रबल क्षारीय: E",
+        "D": "उदासीन: B; प्रबल क्षारीय: A"
+      },
+      "answer": "A",
+      "explanation": "pH = 7 वाला D उदासीन है और सबसे अधिक pH (11) वाला C प्रबल क्षारीय है।"
+    },
+    {
+      "id": 64,
+      "type": "numerical",
+      "question": "विलयनों A (pH 4), B (pH 1), C (pH 11), D (pH 7), E (pH 9) के लिए H⁺ सांद्रता का बढ़ता क्रम क्या होगा? (What is the increasing order of H⁺ concentration for A(4), B(1), C(11), D(7), E(9)?)",
+      "options": {
+        "A": "C < E < D < A < B",
+        "B": "B < A < D < E < C",
+        "C": "A < B < C < D < E",
+        "D": "D < C < E < B < A"
+      },
+      "answer": "A",
+      "explanation": "pH बढ़ने पर H⁺ सांद्रता घटती है; pH क्रम 11 > 9 > 7 > 4 > 1 के अनुसार H⁺ सांद्रता का बढ़ता क्रम C < E < D < A < B है।"
+    },
+    {
+      "id": 65,
+      "type": "numerical",
+      "question": "एक विलयन में H⁺ आयन की सांद्रता 10⁻⁴ मोल/लीटर हो, तो सूत्र pH = -log[H⁺] के अनुसार pH मान क्या होगा? (If [H⁺] = 10⁻⁴ mol/L, what is the pH value from pH = -log[H⁺]?)",
+      "options": {
+        "A": "4",
+        "B": "-4",
+        "C": "10",
+        "D": "14"
+      },
+      "answer": "A",
+      "explanation": "pH = -log(10⁻⁴) = 4 होता है।"
+    },
+    {
+      "id": 66,
+      "type": "numerical",
+      "question": "एक विलयन में H⁺ आयन की सांद्रता 10⁻⁷ मोल/लीटर हो, तो उसका pH मान कितना होगा? (If [H⁺] = 10⁻⁷ mol/L in a solution, what is its pH value?)",
+      "options": {
+        "A": "7",
+        "B": "14",
+        "C": "0",
+        "D": "1"
+      },
+      "answer": "A",
+      "explanation": "pH = -log(10⁻⁷) = 7 होता है, जो उदासीन विलयन को दर्शाता है।"
+    },
+    {
+      "id": 67,
+      "type": "numerical",
+      "question": "उदासीन जल (25°C) में H⁺ आयन की सांद्रता कितनी होती है? (What is the H⁺ ion concentration in neutral water at 25°C?)",
+      "options": {
+        "A": "10⁻⁷ मोल/लीटर",
+        "B": "10⁻¹ मोल/लीटर",
+        "C": "10⁻¹⁴ मोल/लीटर",
+        "D": "10⁰ मोल/लीटर"
+      },
+      "answer": "A",
+      "explanation": "pH स्केल तालिका के अनुसार pH 7 पर [H⁺] = 10⁻⁷ होता है।"
+    },
+    {
+      "id": 68,
+      "type": "numerical",
+      "question": "एक विलयन का pH = 2 है; यदि जल मिलाकर इसे तनु किया जाए, तो pH मान कैसे बदलेगा? (A solution has pH = 2; on diluting it with water, how will pH change?)",
+      "options": {
+        "A": "2 से बढ़कर 7 की ओर जाएगा",
+        "B": "घटकर 0 हो जाएगा",
+        "C": "बढ़कर 14 हो जाएगा",
+        "D": "बिल्कुल नहीं बदलेगा"
+      },
+      "answer": "A",
+      "explanation": "तनुकरण से H⁺ आयनों की प्रति इकाई आयतन सांद्रता घटती है, जिससे अम्लीय विलयन का pH बढ़कर उदासीन (7) की ओर जाता है।"
+    },
+    {
+      "id": 69,
+      "type": "numerical",
+      "question": "ताज़े दूध का pH 6 है; दही बनने पर लैक्टिक अम्ल बनने के कारण pH मान 6 से कैसा होगा? (Fresh milk has pH 6; upon curdling due to lactic acid formation, how does pH change from 6?)",
+      "options": {
+        "A": "6 से कम हो जाएगा",
+        "B": "6 से अधिक हो जाएगा",
+        "C": "7 हो जाएगा",
+        "D": "12 हो जाएगा"
+      },
+      "answer": "A",
+      "explanation": "दही में लैक्टिक अम्ल बनने से अम्लीयता बढ़ती है और pH मान 6 से कम हो जाता है।"
+    },
+    {
+      "id": 70,
+      "type": "numerical",
+      "question": "संतुलित समीकरण Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g) में H₂SO₄ के 1 सूत्र इकाई से H₂ के कितने अणु बनते हैं? (In Zn + H₂SO₄ → ZnSO₄ + H₂, how many H₂ molecules form per formula unit of H₂SO₄?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "संतुलित समीकरण के अनुसार Zn के 1 परमाणु और H₂SO₄ के 1 अणु से H₂ का 1 अणु बनता है।"
+    },
+    {
+      "id": 71,
+      "type": "numerical",
+      "question": "संतुलित समीकरण Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g) में Mg के 1 परमाणु से अभिक्रिया करने के लिए HCl के कितने अणु चाहिए? (In Mg + 2HCl → MgCl₂ + H₂, how many HCl molecules react with 1 Mg atom?)",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "संतुलित समीकरण में Mg के 1 परमाणु के साथ HCl के 2 अणु अभिक्रिया करते हैं।"
+    },
+    {
+      "id": 72,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2Al(s) + 3H₂SO₄(aq) → Al₂(SO₄)₃(aq) + 3H₂(g) में Al के 2 परमाणुओं से H₂ के कितने अणु बनते हैं? (In 2Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂, how many H₂ molecules form from 2 Al atoms?)",
+      "options": {
+        "A": "3",
+        "B": "1",
+        "C": "2",
+        "D": "6"
+      },
+      "answer": "A",
+      "explanation": "2Al और 3H₂SO₄ की अभिक्रिया से Al₂(SO₄)₃ तथा H₂ के 3 अणु बनते हैं।"
+    },
+    {
+      "id": 73,
+      "type": "numerical",
+      "question": "संतुलित समीकरण Fe(s) + 2HCl(aq) → FeCl₂(aq) + H₂(g) में HCl का गुणांक क्या है? (What is the coefficient of HCl in Fe(s) + 2HCl(aq) → FeCl₂(aq) + H₂(g)?)",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "समीकरण को संतुलित करने पर HCl का गुणांक 2 होता है।"
+    },
+    {
+      "id": 74,
+      "type": "numerical",
+      "question": "संतुलित समीकरण Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g) में Na₂CO₃ की 1 इकाई से NaCl की कितनी इकाइयाँ बनती हैं? (In Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂, how many NaCl units form from 1 Na₂CO₃ unit?)",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "संतुलित समीकरण के अनुसार 1 Na₂CO₃ और 2 HCl से 2 NaCl, 1 H₂O तथा 1 CO₂ बनते हैं।"
+    },
+    {
+      "id": 75,
+      "type": "numerical",
+      "question": "संतुलित समीकरण NaHCO₃(s) + HCl(aq) → NaCl(aq) + H₂O(l) + CO₂(g) में NaHCO₃ की 1 इकाई से CO₂ के कितने अणु बनते हैं? (In NaHCO₃ + HCl → NaCl + H₂O + CO₂, how many CO₂ molecules form per NaHCO₃ unit?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "NaHCO₃ की 1 इकाई और HCl की 1 इकाई से NaCl, H₂O और CO₂ की 1-1 इकाई बनती है।"
+    },
+    {
+      "id": 76,
+      "type": "numerical",
+      "question": "संतुलित समीकरण CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g) में CaCO₃ की 1 इकाई से अभिक्रिया करने के लिए HCl की कितनी इकाइयाँ लगती हैं? (How many HCl units react with 1 CaCO₃ unit in CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂?)",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "CaCO₃ की 1 इकाई के साथ HCl की 2 इकाइयाँ अभिक्रिया करती हैं।"
+    },
+    {
+      "id": 77,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + 2H₂O(l) में H₂SO₄ के 1 अणु को उदासीन करने के लिए NaOH के कितने अणु चाहिए? (In 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O, how many NaOH molecules neutralise 1 H₂SO₄ molecule?)",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "H₂SO₄ के 1 अणु को पूर्णतः उदासीन करने के लिए NaOH के 2 अणु आवश्यक हैं और 2H₂O बनते हैं।"
+    },
+    {
+      "id": 78,
+      "type": "numerical",
+      "question": "संतुलित समीकरण CuO(s) + 2HCl(aq) → CuCl₂(aq) + H₂O(l) में CuO की 1 इकाई से H₂O के कितने अणु बनते हैं? (In CuO + 2HCl → CuCl₂ + H₂O, how many H₂O molecules form from 1 CuO unit?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "CuO और 2HCl की अभिक्रिया से CuCl₂ की 1 इकाई और H₂O का 1 अणु बनता है।"
+    },
+    {
+      "id": 79,
+      "type": "numerical",
+      "question": "संतुलित समीकरण SO₂(g) + 2NaOH(aq) → Na₂SO₃(s) + H₂O(l) में SO₂ के 1 अणु के साथ NaOH के कितने अणु अभिक्रिया करते हैं? (In SO₂ + 2NaOH → Na₂SO₃ + H₂O, how many NaOH molecules react with 1 SO₂ molecule?)",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "संतुलित समीकरण के अनुसार SO₂ के 1 अणु के साथ NaOH के 2 अणु अभिक्रिया करते हैं।"
+    },
+    {
+      "id": 80,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2NaCl(s) + H₂SO₄(aq) → Na₂SO₄(aq) + 2HCl(g) में NaCl की 2 इकाइयों से HCl गैस के कितने अणु बनते हैं? (In 2NaCl + H₂SO₄ → Na₂SO₄ + 2HCl, how many HCl gas molecules form from 2 NaCl units?)",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "संतुलित समीकरण के अनुसार NaCl की 2 इकाइयों से HCl गैस के 2 अणु बनते हैं।"
+    },
+    {
+      "id": 81,
+      "type": "numerical",
+      "question": "क्लोर-क्षार समीकरण 2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + Cl₂(g) + H₂(g) में NaCl के 2 अणुओं से Cl₂ और H₂ के क्रमशः कितने अणु बनते हैं? (In 2NaCl + 2H₂O → 2NaOH + Cl₂ + H₂, how many Cl₂ and H₂ molecules form from 2 NaCl?)",
+      "options": {
+        "A": "1 Cl₂ और 1 H₂",
+        "B": "2 Cl₂ और 2 H₂",
+        "C": "1 Cl₂ और 2 H₂",
+        "D": "2 Cl₂ और 1 H₂"
+      },
+      "answer": "A",
+      "explanation": "2NaCl और 2H₂O के विद्युत अपघटन से 2NaOH, 1Cl₂ तथा 1H₂ बनते हैं।"
+    },
+    {
+      "id": 82,
+      "type": "numerical",
+      "question": "विरंजक चूर्ण निर्माण समीकरण Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O में Cl₂ के 1 अणु से CaOCl₂ की कितनी इकाई बनती है? (In Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O, how many CaOCl₂ units form per Cl₂ molecule?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "बुझे चूने के 1 सूत्र इकाई और Cl₂ के 1 अणु से CaOCl₂ की 1 इकाई व 1H₂O बनता है।"
+    },
+    {
+      "id": 83,
+      "type": "numerical",
+      "question": "बेकिंग सोडा निर्माण समीकरण NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃ में CO₂ के 1 अणु से NaHCO₃ की कितनी इकाई बनती है? (In NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃, how many NaHCO₃ units form per CO₂ molecule?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "संतुलित समीकरण में सभी अभिकारकों के 1-1 मोल/अणु से NH₄Cl की 1 इकाई और NaHCO₃ की 1 इकाई बनती है।"
+    },
+    {
+      "id": 84,
+      "type": "numerical",
+      "question": "संतुलित समीकरण 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂ में NaHCO₃ की 2 इकाइयों को गर्म करने पर CO₂ के कितने अणु बनते हैं? (In 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂, how many CO₂ molecules form on heating 2 NaHCO₃ units?)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "2NaHCO₃ के अपघटन से Na₂CO₃, H₂O और CO₂ का 1-1 अणु बनता है।"
+    },
+    {
+      "id": 85,
+      "type": "numerical",
+      "question": "धोने के सोडा Na₂CO₃·10H₂O में क्रिस्टलन जल के कितने अणु होते हैं? (How many molecules of water of crystallisation are present in washing soda Na₂CO₃·10H₂O?)",
+      "options": {
+        "A": "10",
+        "B": "5",
+        "C": "2",
+        "D": "7"
+      },
+      "answer": "A",
+      "explanation": "तालिका के अनुसार धोने के सोडा (Na₂CO₃·10H₂O) में क्रिस्टलन जल के 10 अणु होते हैं।"
+    },
+    {
+      "id": 86,
+      "type": "numerical",
+      "question": "नीला थोथा / तूतिया (CuSO₄·5H₂O) में क्रिस्टलन जल के कितने अणु होते हैं? (How many molecules of water of crystallisation are present in blue vitriol CuSO₄·5H₂O?)",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "2",
+        "D": "7"
+      },
+      "answer": "A",
+      "explanation": "कॉपर सल्फेट के जलयोजित क्रिस्टल CuSO₄·5H₂O में जल के 5 अणु होते हैं।"
+    },
+    {
+      "id": 87,
+      "type": "numerical",
+      "question": "जिप्सम (CaSO₄·2H₂O) और हरा कसीस (FeSO₄·7H₂O) में क्रिस्टलन जल के अणुओं की संख्या क्रमशः कितनी है? (What are the numbers of water of crystallisation molecules in gypsum and green vitriol respectively?)",
+      "options": {
+        "A": "2 और 7",
+        "B": "5 और 10",
+        "C": "7 और 2",
+        "D": "10 और 5"
+      },
+      "answer": "A",
+      "explanation": "जिप्सम (CaSO₄·2H₂O) में 2 तथा हरा कसीस (FeSO₄·7H₂O) में 7 क्रिस्टलन जल के अणु होते हैं।"
+    },
+    {
+      "id": 88,
+      "type": "numerical",
+      "question": "जिप्सम CaSO₄·2H₂O को 373 K पर गर्म करने पर जल के कितने अणुओं का त्याग होकर प्लास्टर ऑफ पेरिस बनता है? (How many water molecules are lost on heating CaSO₄·2H₂O at 373 K to form Plaster of Paris?)",
+      "options": {
+        "A": "3/2 (डेढ़) अणु",
+        "B": "2 अणु",
+        "C": "5 अणु",
+        "D": "10 अणु"
+      },
+      "answer": "A",
+      "explanation": "CaSO₄·2H₂O → CaSO₄·½H₂O + (3/2)H₂O समीकरण के अनुसार जल के 3/2 अणु निकलते हैं।"
+    },
+    {
+      "id": 89,
+      "type": "numerical",
+      "question": "समीकरण 2[CaSO₄·2H₂O] → 2CaSO₄·H₂O + 3H₂O में जिप्सम की 2 इकाइयों से जल के कितने अणु मुक्त होते हैं? (In 2[CaSO₄·2H₂O] → 2CaSO₄·H₂O + 3H₂O, how many water molecules are released from 2 gypsum units?)",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "1",
+        "D": "6"
+      },
+      "answer": "A",
+      "explanation": "जिप्सम की 2 सूत्र इकाइयों को गर्म करने पर जल के 3 अणु मुक्त होते हैं।"
+    },
+    {
+      "id": 90,
+      "type": "numerical",
+      "question": "प्लास्टर ऑफ पेरिस CaSO₄·½H₂O की जल से अभिक्रिया CaSO₄·½H₂O + (3/2)H₂O → CaSO₄·2H₂O में कितने जल अणु जुड़ते हैं? (How many water molecules combine in CaSO₄·½H₂O + (3/2)H₂O → CaSO₄·2H₂O?)",
+      "options": {
+        "A": "3/2 अणु",
+        "B": "1/2 अणु",
+        "C": "5 अणु",
+        "D": "7 अणु"
+      },
+      "answer": "A",
+      "explanation": "प्लास्टर ऑफ पेरिस (CaSO₄·½H₂O) जल के 3/2 अणुओं से जुड़कर कठोर जिप्सम (CaSO₄·2H₂O) बनाता है।"
+    },
+    {
+      "id": 91,
+      "type": "numerical",
+      "question": "मिट्टी के pH जाँच प्रयोग में 2 g मिट्टी के साथ जल की कितनी मात्रा मिलाई जाती है? (In the soil pH testing method, what volume of water is mixed with 2 g of soil?)",
+      "options": {
+        "A": "5 mL जल",
+        "B": "50 mL जल",
+        "C": "100 mL जल",
+        "D": "0.5 mL जल"
+      },
+      "answer": "A",
+      "explanation": "अध्याय में दी गई मिट्टी pH जाँच विधि के अनुसार परखनली में 2 g मिट्टी और 5 mL जल मिलाकर घोल बनाते हैं।"
+    },
+    {
+      "id": 92,
+      "type": "numerical",
+      "question": "आदर्श (उपजाऊ) मिट्टी का pH मान सामान्यतः किस परास में होता है? (In what pH range does ideal fertile soil generally lie?)",
+      "options": {
+        "A": "7 से 7.6 तक",
+        "B": "1 से 3 तक",
+        "C": "11 से 14 तक",
+        "D": "2 से 4 तक"
+      },
+      "answer": "A",
+      "explanation": "अच्छी उपज के लिए आदर्श मिट्टी का pH परास 7 से 7.6 तक होता है।"
+    },
+    {
+      "id": 93,
+      "type": "numerical",
+      "question": "सोडा-अम्ल अग्निशामक प्रयोग में धोवन बोतल में NaHCO₃ विलयन की कितनी मात्रा ली जाती है? (What volume of NaHCO₃ solution is taken in the wash bottle in the soda-acid fire extinguisher activity?)",
+      "options": {
+        "A": "लगभग 20 mL",
+        "B": "लगभग 200 mL",
+        "C": "लगभग 1 mL",
+        "D": "लगभग 1 लीटर"
+      },
+      "answer": "A",
+      "explanation": "विधि के अनुसार धोवन बोतल में लगभग 20 mL सोडियम हाइड्रोजन कार्बोनेट का विलयन लिया जाता है।"
+    },
+    {
+      "id": 94,
+      "type": "numerical",
+      "question": "धातु + अम्ल प्रयोग में परखनली में तनु H₂SO₄ की कितनी मात्रा ली जाती है? (What volume of dilute H₂SO₄ is taken in a test tube in the acid + metal activity?)",
+      "options": {
+        "A": "लगभग 5 mL",
+        "B": "लगभग 50 mL",
+        "C": "लगभग 100 mL",
+        "D": "लगभग 0.5 mL"
+      },
+      "answer": "A",
+      "explanation": "प्रयोग के अनुसार परखनली में लगभग 5 mL तनु H₂SO₄ लेकर जिंक के दानेदार टुकड़े डाले जाते हैं।"
+    },
+    {
+      "id": 95,
+      "type": "numerical",
+      "question": "Na₂CO₃ तथा NaHCO₃ की अभिक्रिया के प्रयोग में दोनों परखनलियों में ठोस की कितनी मात्रा और तनु HCl की कितनी मात्रा ली जाती है? (What amounts of solid and dil. HCl are taken in the Na₂CO₃ and NaHCO₃ reaction experiment?)",
+      "options": {
+        "A": "0.5 g ठोस और 2 mL तनु HCl",
+        "B": "50 g ठोस और 200 mL तनु HCl",
+        "C": "5 g ठोस और 50 mL तनु HCl",
+        "D": "0.01 g ठोस और 100 mL तनु HCl"
+      },
+      "answer": "A",
+      "explanation": "प्रयोग में परखनली A में 0.5 g Na₂CO₃ तथा B में 0.5 g NaHCO₃ लेकर 2 mL तनु HCl डाला जाता है।"
+    },
+    {
+      "id": 96,
+      "type": "numerical",
+      "question": "जल में अम्ल का विलयन विद्युत चालन प्रयोग में परिपथ में कितने वोल्ट की बैटरी का उपयोग किया गया है? (What voltage battery is used in the circuit for testing electrical conduction of acid solution?)",
+      "options": {
+        "A": "6 वोल्ट की बैटरी",
+        "B": "220 वोल्ट की बैटरी",
+        "C": "1.5 वोल्ट की बैटरी",
+        "D": "100 वोल्ट की बैटरी"
+      },
+      "answer": "A",
+      "explanation": "प्रयोग में 6 वोल्ट की बैटरी, बल्ब, स्विच और दो कीलों का परिपथ बनाया जाता है।"
+    },
+    {
+      "id": 97,
+      "type": "numerical",
+      "question": "प्रबल अम्ल व प्रबल क्षारक (जैसे NaCl, KNO₃) से बने लवण के जलीय विलयन का pH मान कितना होता है? (What is the pH value of a salt formed from a strong acid and strong base like NaCl, KNO₃?)",
+      "options": {
+        "A": "7",
+        "B": "7 से कम",
+        "C": "7 से अधिक",
+        "D": "2"
+      },
+      "answer": "A",
+      "explanation": "तालिका के अनुसार NaCl और KNO₃ का pH मान 7 होता है।"
+    },
+    {
+      "id": 98,
+      "type": "numerical",
+      "question": "AlCl₃, ZnSO₄ और CuSO₄ के लवणों के लिए pH मान की स्थिति क्या होती है? (What is the pH condition for salts AlCl₃, ZnSO₄, and CuSO₄?)",
+      "options": {
+        "A": "7 से कम",
+        "B": "7 से अधिक",
+        "C": "14 के बराबर",
+        "D": "10 के बराबर"
+      },
+      "answer": "A",
+      "explanation": "तालिका के अनुसार AlCl₃, ZnSO₄ और CuSO₄ का pH मान 7 से कम होता है।"
+    },
+    {
+      "id": 99,
+      "type": "numerical",
+      "question": "CH₃COONa और Na₂CO₃ के लवणों के लिए pH मान की स्थिति क्या होती है? (What is the pH condition for salts CH₃COONa and Na₂CO₃?)",
+      "options": {
+        "A": "7 से अधिक",
+        "B": "7 से कम",
+        "C": "1 के बराबर",
+        "D": "0 के बराबर"
+      },
+      "answer": "A",
+      "explanation": "तालिका के अनुसार सोडियम ऐसीटेट (CH₃COONa) और सोडियम कार्बोनेट (Na₂CO₃) का pH मान 7 से अधिक होता है।"
+    },
+    {
+      "id": 100,
+      "type": "numerical",
+      "question": "यदि किसी विलयन का pH = 10 है, तो वह pH स्केल के अनुसार किस वर्ग में आता है और उसका रंग कैसा दर्शाया गया है? (If a solution has pH = 10, which category and colour are shown on the pH scale table?)",
+      "options": {
+        "A": "क्षारीय; गहरा नीला (Dark Blue)",
+        "B": "अम्लीय; गाढ़ा लाल (Dark Red)",
+        "C": "उदासीन; हरा (Green)",
+        "D": "अम्लीय; पीला (Yellow)"
+      },
+      "answer": "A",
+      "explanation": "pH-Value और Colour तालिका के अनुसार pH 10 क्षारीय है और उसका रंग गहरा नीला (Dark Blue) दिखाया गया है।"
+    }
+  ]
+}
