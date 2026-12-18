@@ -44,6 +44,23 @@ def init_db():
             CREATE INDEX IF NOT EXISTS idx_payments_mobile_status
             ON payments(mobile, status)
         """)
+                # यह table पूरी वेबसाइट का Global Author Access Status रखने के लिए है।
+        # Author Login पर UNLOCKED और Logout पर LOCKED सेव होगा।
+        conn.execute("""
+            CREATE TABLE IF NOT EXISTS author_access (
+                id INTEGER PRIMARY KEY CHECK (id = 1),
+                access_status TEXT NOT NULL DEFAULT 'LOCKED',
+                updated_at TEXT NOT NULL
+            )
+        """)
+
+        # पहली बार Database बनने पर वेबसाइट को LOCKED स्थिति में रखता है।
+        # पहले से मौजूद Status को यह code नहीं बदलेगा।
+        conn.execute("""
+            INSERT OR IGNORE INTO author_access
+            (id, access_status, updated_at)
+            VALUES (1, 'LOCKED', ?)
+        """, (datetime.now(timezone.utc).isoformat(),))
 
 
 def register_student(mobile):
@@ -142,6 +159,42 @@ def review_payment(payment_id, approve, reviewer="Author"):
 
     return cursor.rowcount == 1
 
+# यह function Author Login या Logout के अनुसार Global Status बदलता है।
+def set_author_access(status):
 
+    # Status को uppercase में बदलता है।
+    status = str(status).upper()
+
+    # केवल LOCKED और UNLOCKED Status स्वीकार करता है।
+    if status not in ("LOCKED", "UNLOCKED"):
+        raise ValueError("Invalid Author Access Status")
+
+    # Database में पूरी वेबसाइट का Global Access Status अपडेट करता है।
+    with get_connection() as conn:
+        conn.execute(
+            """
+            UPDATE author_access
+            SET access_status = ?, updated_at = ?
+            WHERE id = 1
+            """,
+            (status, datetime.now(timezone.utc).isoformat())
+        )
+
+
+# यह function Database से वर्तमान Global Author Status प्राप्त करता है।
+def get_author_access():
+
+    # Database से Global Status पढ़ता है।
+    with get_connection() as conn:
+        result = conn.execute(
+            """
+            SELECT access_status
+            FROM author_access
+            WHERE id = 1
+            """
+        ).fetchone()
+
+    # Status न मिलने पर सुरक्षा के लिए LOCKED लौटाता है।
+    return result["access_status"] if result else "LOCKED"
 # Create database tables when this module is imported.
 init_db()

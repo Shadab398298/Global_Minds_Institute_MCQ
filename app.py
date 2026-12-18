@@ -378,12 +378,12 @@ for subject in SUBJECTS:
                 )
 
 
-# ---------------------------------
-# AUTHOR ACCESS & MCQ LOCK
-# ---------------------------------
+# ==========================================
+# GLOBAL AUTHOR LOGIN
+# Author Login Form दिखाने के लिए।
+# ==========================================
 
 st.divider()
-
 is_author = author_login()
 
 
@@ -459,17 +459,25 @@ with st.form("student_registration_form"):
             )
 
 
+# ==========================================
+# GLOBAL AUTHOR ACCESS & MCQ LOCK
+# Database के Global Status से MCQ नियंत्रित होंगे।
+# ==========================================
+
+# यदि Global Status LOCKED है तो MCQ बंद रहेंगे।
 if not is_author:
+
     st.warning("🔒 MCQ अभी Locked हैं।")
 
     st.info(
-        "तीनों Subjects के MCQ देखने के लिए "
-        "Author Password से Login करें।"
+        "MCQ देखने के लिए Author द्वारा Website Unlock करना आवश्यक है।"
     )
 
+    # आगे का MCQ code चलने से रोकता है।
     st.stop()
 
-st.success("✅ Author Access Granted — All Subjects Unlocked")
+# Global Status UNLOCKED होने पर MCQ उपलब्ध होंगे।
+st.success("✅ Website Unlocked — All Subjects MCQ Available")
 
 
 # ---------------------------------
