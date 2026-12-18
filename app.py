@@ -1,3 +1,4 @@
+
 import base64
 import json
 from pathlib import Path
@@ -512,3 +513,4 @@ if answered == len(questions):
 # ---------------------------------
 
 st.caption(f"© Global Minds Institute | {SITE_DOMAIN}")
+
